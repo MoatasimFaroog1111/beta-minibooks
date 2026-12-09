@@ -2,7 +2,7 @@
 import subprocess, sys, json, glob, os, time
 subprocess.run([sys.executable, "-m", "pip", "install", "-q", "-U", "diffusers>=0.32", "transformers", "accelerate", "bitsandbytes", "sentencepiece", "protobuf", "spandrel"], check=True)
 import torch
-from diffusers import FluxPipeline, FluxTransformer2DModel, BitsAndBytesConfig as DBnb
+
 from transformers import T5EncoderModel, BitsAndBytesConfig as TBnb
 from PIL import Image
 
@@ -21,7 +21,7 @@ REPO = "stabilityai/stable-diffusion-xl-base-1.0"
 from diffusers import StableDiffusionXLPipeline, DPMSolverMultistepScheduler
 pipe = StableDiffusionXLPipeline.from_pretrained(REPO, torch_dtype=torch.float16, variant="fp16", use_safetensors=True).to("cuda")
 pipe.scheduler = DPMSolverMultistepScheduler.from_config(pipe.scheduler.config, use_karras_sigmas=True)
-pipe.enable_vae_slicing()
+getattr(pipe.vae, "enable_slicing", lambda: None)()
 NEG = "text, letters, watermark, logo, signature, deformed hands, extra fingers, distorted face, cartoon, anime, illustration, low quality, blurry, oversaturated, modern clothing, cars from after 1940"
 print("sdxl loaded", round(time.time()-t0), flush=True)
 
