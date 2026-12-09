@@ -40,6 +40,8 @@ export default function Reader({ edition: e, unlocked, free, price, paypalClient
       </div>
       <Link href="/" className="absolute top-4 z-20 text-xs tracking-[0.3em] text-paper/60 uppercase start-5">Beta MiniBooks</Link>
 
+      {page > 0 && <button aria-label="Previous" onClick={() => go(page - 1)} className="absolute top-1/2 z-20 hidden h-12 w-12 -translate-y-1/2 items-center justify-center rounded-full bg-ink/70 text-2xl text-gold ring-1 ring-gold/40 hover:bg-gold hover:text-ink md:flex start-4">{e.lang === "ar" ? "→" : "←"}</button>}
+      {page < total - 1 && <button aria-label="Next" onClick={() => go(page + 1)} className="absolute top-1/2 z-20 hidden h-12 w-12 -translate-y-1/2 items-center justify-center rounded-full bg-ink/70 text-2xl text-gold ring-1 ring-gold/40 hover:bg-gold hover:text-ink md:flex end-4">{e.lang === "ar" ? "←" : "→"}</button>}
       <div ref={track} className="snap-x-book flex h-full overflow-x-auto">
         {/* Cover */}
         <section className="grain relative flex h-full w-full shrink-0 items-end">
@@ -67,7 +69,7 @@ export default function Reader({ edition: e, unlocked, free, price, paypalClient
                 {c.text.split(/\n+/).filter(Boolean).map((p, i) => <p key={i}>{p}</p>)}
               </div>
               {c.n === e.chapters.length && <p className="font-display mt-10 text-center text-2xl text-gold">— {t.end} —</p>}
-              <p className="mt-10 text-center text-xs tracking-widest text-paper/40 uppercase">{t.swipe} {e.lang === "ar" ? "←" : "→"}</p>
+              <button onClick={() => go(c.n + 1)} className="mx-auto mt-10 block rounded-full border border-gold/60 px-6 py-3 text-sm tracking-widest text-gold uppercase hover:bg-gold hover:text-ink">{c.n < visible.length || !unlocked ? t.next : t.end} {e.lang === "ar" ? "←" : "→"}</button>
             </article>
           </section>
         ))}
