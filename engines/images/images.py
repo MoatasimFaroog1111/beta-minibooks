@@ -27,9 +27,14 @@ print("sdxl loaded", round(time.time()-t0), flush=True)
 
 STYLE = ("cinematic film still, 1920s period drama, anamorphic lens, shallow depth of field, moody chiaroscuro lighting, "
          "rich film grain, Kodak Vision3 color grade, masterful composition, highly detailed, no text, no letters, no watermark")
-shots = SHOTS
+FIX = {
+ "ch1": "close-up of a marble cafe table in 1925 Paris, folded French newspaper and a small espresso cup, soft morning light, background softly blurred Paris rooftops, a single Eiffel Tower far in the distance",
+ "ch7": "exterior view looking up at a tall grey 1930s Manhattan stone building at dawn, a rope of knotted white bedsheets hanging down from an open high window along the facade",
+}
+ONLY = [k for k in FIX]  # set ONLY = [] to render every shot
+shots = [(n, FIX.get(n, p)) for n, p in SHOTS if not ONLY or n in ONLY]
 for i, (name, prompt) in enumerate(shots):
-    g = torch.Generator("cpu").manual_seed(1000 + i)
+    g = torch.Generator("cpu").manual_seed(2000 + i)
     img = pipe(prompt=f"{prompt}. {STYLE}", negative_prompt=NEG, height=1344, width=768 if name == "cover" else 1024,
                num_inference_steps=32, guidance_scale=6.0, generator=g).images[0]
     img.save(f"{out}/{name}_base.png")
