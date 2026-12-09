@@ -44,9 +44,9 @@ export default function Reader({ edition: e, unlocked, free, price, paypalClient
         {/* Cover */}
         <section className="grain relative flex h-full w-full shrink-0 items-end">
           {e.cover && <img src={e.cover} alt="" className="absolute inset-0 h-full w-full object-cover" />}
-          <div className="absolute inset-0 bg-gradient-to-t from-ink via-ink/50 to-transparent" />
-          <div className="relative mx-auto w-full max-w-3xl px-6 pb-16">
-            <p className="text-xs tracking-[0.35em] text-gold uppercase">{e.minutes} {t.min} · {t.free}</p>
+          <div className="absolute inset-0 bg-gradient-to-t from-ink via-ink/75 to-ink/10" />
+          <div className="relative mx-auto w-full max-w-3xl px-6 pb-16 [text-shadow:0_2px_12px_rgba(0,0,0,.85)]">
+            <p className="inline-block rounded bg-ink/70 px-2 py-1 text-xs tracking-[0.3em] text-gold uppercase">{e.minutes} {t.min} · {t.free}</p>
             <h1 className="font-display mt-4 text-5xl leading-[1.05] md:text-7xl">{e.title}</h1>
             <p className="mt-4 max-w-xl text-lg text-paper/80">{e.subtitle}</p>
             <p className="font-display mt-6 max-w-xl text-xl text-paper italic">“{e.hook}”</p>
