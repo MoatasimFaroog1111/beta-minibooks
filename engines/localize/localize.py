@@ -31,9 +31,9 @@ SYS=("أنت كاتب عربي محترف تكتب قصصًا وثائقية ب�
 BAD=re.compile(r"[A-Za-zЀ-ӿ一-鿿぀-ヿ]")
 def chat(p,max_new=1400,temp=0.6):
     m=[{"role":"system","content":SYS},{"role":"user","content":p}]
-    ids=tok.apply_chat_template(m,add_generation_prompt=True,return_tensors="pt").to(model.device)
-    out=model.generate(ids,max_new_tokens=max_new,do_sample=True,temperature=temp,top_p=0.9,repetition_penalty=1.1)
-    return tok.decode(out[0][ids.shape[1]:],skip_special_tokens=True).strip()
+    enc=tok.apply_chat_template(m,add_generation_prompt=True,return_tensors="pt",return_dict=True).to(model.device)
+    out=model.generate(**enc,max_new_tokens=max_new,do_sample=True,temperature=temp,top_p=0.9,repetition_penalty=1.1)
+    return tok.decode(out[0][enc["input_ids"].shape[1]:],skip_special_tokens=True).strip()
 def ok(t):
     paras=[p.strip() for p in t.split("\n") if p.strip()]
     dup=len(paras)!=len(set(paras))
