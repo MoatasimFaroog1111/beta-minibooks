@@ -1,0 +1,14 @@
+{
+  "id": "moatasim1111/beta-minibooks-images",
+  "title": "beta-minibooks-images",
+  "code_file": "images.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "machine_shape": "NvidiaTeslaT4",
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": ["moatasim1111/beta-minibooks-author"]
+}

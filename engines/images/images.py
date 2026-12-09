@@ -1,0 +1,60 @@
+# Beta MiniBooks - image engine. FLUX.1-schnell (Apache-2.0) in NF4 + Real-ESRGAN x4 (BSD-3) -> 4K masters.
+import subprocess, sys, json, glob, os, time
+subprocess.run([sys.executable, "-m", "pip", "install", "-q", "-U", "diffusers>=0.32", "transformers", "accelerate", "bitsandbytes", "sentencepiece", "protobuf", "spandrel"], check=True)
+import torch
+from diffusers import FluxPipeline, FluxTransformer2DModel, BitsAndBytesConfig as DBnb
+from transformers import T5EncoderModel, BitsAndBytesConfig as TBnb
+from PIL import Image
+
+src = glob.glob("/kaggle/input/**/book.json", recursive=True)[0]
+book = json.load(open(src))
+out = "/kaggle/working/img"; os.makedirs(out, exist_ok=True)
+t0 = time.time()
+
+REPO = "black-forest-labs/FLUX.1-schnell"
+q = dict(load_in_4bit=True, bnb_4bit_quant_type="nf4", bnb_4bit_compute_dtype=torch.float16)
+tr = FluxTransformer2DModel.from_pretrained(REPO, subfolder="transformer", quantization_config=DBnb(**q), torch_dtype=torch.float16)
+te = T5EncoderModel.from_pretrained(REPO, subfolder="text_encoder_2", quantization_config=TBnb(**q), torch_dtype=torch.float16)
+pipe = FluxPipeline.from_pretrained(REPO, transformer=tr, text_encoder_2=te, torch_dtype=torch.float16)
+pipe.enable_model_cpu_offload()
+print("flux loaded", round(time.time()-t0), flush=True)
+
+STYLE = ("cinematic film still, 1920s period drama, anamorphic lens, shallow depth of field, moody chiaroscuro lighting, "
+         "rich film grain, Kodak Vision3 color grade, masterful composition, highly detailed, no text, no letters, no watermark")
+shots = [("cover", book["outline"].get("cover_prompt") or f"{book['outline']['title']}: Eiffel Tower in 1925 Paris at dusk, an elegant con man in a fedora seen from behind, fog, gas lamps")]
+shots += [(f"ch{c['n']}", c["image_prompt"]) for c in book["outline"]["chapters"]]
+
+for i, (name, prompt) in enumerate(shots):
+    g = torch.Generator("cpu").manual_seed(1000 + i)
+    img = pipe(f"{prompt}. {STYLE}", height=1344, width=768 if name == "cover" else 1024,
+               num_inference_steps=4, guidance_scale=0.0, max_sequence_length=256, generator=g).images[0]
+    img.save(f"{out}/{name}_base.png")
+    print(name, round(time.time()-t0), "s", flush=True)
+
+del pipe, tr, te; torch.cuda.empty_cache()
+
+# 4x upscale -> ~3072-4096px masters
+import urllib.request, spandrel
+w = "/kaggle/working/RealESRGAN_x4plus.pth"
+urllib.request.urlretrieve("https://github.com/xinntao/Real-ESRGAN/releases/download/v0.1.0/RealESRGAN_x4plus.pth", w)
+up = spandrel.ModelLoader().load_from_file(w).cuda().half().eval()
+import numpy as np
+for f in sorted(glob.glob(f"{out}/*_base.png")):
+    x = torch.from_numpy(np.array(Image.open(f).convert("RGB"))).permute(2, 0, 1)[None].half().cuda() / 255
+    tiles = []
+    with torch.no_grad():  # tile vertically to fit T4 memory
+        H = x.shape[2]; step = 336
+        rows = [up(x[:, :, max(0, r-16):min(H, r+step+16)]) for r in range(0, H, step)]
+        parts = []
+        for k, (r, y) in enumerate(zip(range(0, H, step), rows)):
+            top = (r - max(0, r-16)) * 4
+            parts.append(y[:, :, top: top + min(step, H - r) * 4])
+        y = torch.cat(parts, 2)
+    arr = (y[0].clamp(0, 1).permute(1, 2, 0).float().cpu().numpy() * 255).astype("uint8")
+    name = os.path.basename(f).replace("_base.png", "")
+    big = Image.fromarray(arr); big.save(f"{out}/{name}_4k.jpg", quality=92)
+    web = big.copy(); web.thumbnail((1600, 1600), Image.LANCZOS); web.save(f"{out}/{name}.webp", quality=84)
+    print("up", name, big.size, flush=True)
+    os.remove(f)
+json.dump({"model": REPO, "license": "Apache-2.0", "upscaler": "Real-ESRGAN x4plus (BSD-3)", "seconds": round(time.time()-t0)}, open(f"{out}/provenance.json", "w"))
+print("DONE", round(time.time()-t0))
