@@ -1,0 +1,14 @@
+// Lets Cloudflare Workers Builds deploy from the repository root with the default "npx wrangler deploy".
+// The site itself lives in web/ (Next.js built for Workers with OpenNext).
+{
+  "$schema": "web/node_modules/wrangler/config-schema.json",
+  "name": "beta-minibooks",
+  "main": "web/.open-next/worker.js",
+  "account_id": "abb427284b2ed8e3316b6d65e3c68a8a",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "assets": { "directory": "web/.open-next/assets", "binding": "ASSETS" },
+  "workers_dev": true,
+  "observability": { "enabled": true },
+  "build": { "command": "cd web && npm ci && npx opennextjs-cloudflare build" }
+}
