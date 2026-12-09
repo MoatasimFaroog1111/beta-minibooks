@@ -38,22 +38,36 @@ def ok(t):
     paras=[p.strip() for p in t.split("\n") if p.strip()]
     dup=len(paras)!=len(set(paras))
     return (not BAD.search(t)) and (not dup) and len(t.split())>=120
+def fits(t,src):
+    w,sw=len(t.split()),len(src.split())
+    return (not BAD.search(t)) and "\n\n" not in t.strip() and 0.55*sw<=w<=1.5*sw+8
+def para(src,ctx):
+    # One English paragraph -> one Arabic paragraph. No fact sheet: the source is already fact-checked,
+    # and giving the model the whole story made it append later events (v2 review).
+    best=None
+    for a in range(5):
+        t=chat(f"""أسماء الأعلام بالعربية (بهذه الصيغة حرفيًا): {NAMES}
+سياق الفقرة السابقة (لا تكرره): {ctx}
+
+أعد كتابة الفقرة الإنجليزية التالية بالعربية الفصحى المعاصرة بأسلوب أدبي سينمائي، كأنها كُتبت بالعربية أصلًا.
+قواعد صارمة: فقرة واحدة فقط بنفس المعنى والطول تقريبًا. لا تضف أي حدث أو اسم أو رقم أو تفسير أو خاتمة. لا تكتب ما يحدث بعدها. لا حروف لاتينية. أعد الفقرة العربية فقط.
+
+الفقرة: {src}""",max_new=int(len(src.split())*4)+40,temp=0.5 if a<3 else 0.3).replace("\n"," ").strip().strip('"«»')
+        if fits(t,src): return t,True
+        if best is None or abs(len(t.split())-len(src.split()))<abs(len(best.split())-len(src.split())): best=t
+    return best,False
 res={"chapters":[]}
 for c in SRC["chapters"]:
-    best=None
-    for a in range(4):
-        t=chat(f"""ورقة الحقائق الموثقة (للمرجع فقط):\n{FACTS}\n\nأسماء الأعلام بالعربية (استخدمها بهذه الصيغة حرفيًا): {NAMES}\n
-اكتب بالعربية الفصحى المعاصرة الفصل {c['n']} من كتاب «الرجل الذي باع برج إيفل»، بأسلوب أدبي سينمائي مشوّق، كأنه كُتب بالعربية أصلًا.
-النص المصدر بالإنجليزية (التزم بأحداثه وحقائقه تمامًا ولا تضف شيئًا):\n{c['text']}\n
-اكتب 4-6 فقرات قصيرة يفصل بينها سطر فارغ. لا تكتب عنوانًا. لا تستخدم أي حرف لاتيني.""",temp=0.6 if a<2 else 0.4)
-        good=ok(t); print(c["n"],"attempt",a,"ok",good,len(t.split()),"w",round(time.time()-t0),flush=True)
-        if good: best=t; break
-        best=best or t
-    res["chapters"].append({"n":c["n"],"text":best,"auto_ok":ok(best)})
-meta=chat(f"""اكتب بالعربية: عنوانًا جذابًا، وعنوانًا فرعيًا، وجملة تشويق واحدة، و8 عناوين فصول قصيرة لهذا الكتاب. المصدر: {json.dumps({k:SRC[k] for k in ['title','subtitle','hook']})} الفصول: {[c['title'] for c in SRC['chapters']]}
-أعد JSON فقط بالشكل {{"title":"","subtitle":"","hook":"","chapter_titles":[]}}""",600,0.4)
-try: res["meta"]=json.loads(re.search(r"\{.*\}",meta,re.S).group(0))
-except Exception: res["meta_raw"]=meta
-res["generator"]={"model":MODEL,"license":"Apache-2.0","seconds":round(time.time()-t0)}
+    out=[];flags=[];ctx="(بداية الفصل)"
+    for src in [x.strip() for x in c["text"].split("\n") if x.strip()]:
+        t,f=para(src,ctx); out.append(t); flags.append(f); ctx=t
+    title=chat(f"ترجم عنوان الفصل التالي إلى عنوان عربي قصير وجذاب (كلمتان إلى خمس كلمات)، أعد العنوان فقط: {c['title']}",40,0.3).split("\n")[0].strip().strip('"«»')
+    res["chapters"].append({"n":c["n"],"title":title,"text":"\n\n".join(out),"auto_ok":all(flags),"para_flags":flags})
+    print(c["n"],title,"paras",len(out),"ok",sum(flags),"w",len(" ".join(out).split()),"src",len(c["text"].split()),round(time.time()-t0),flush=True)
+meta={}
+for k,lim in [("title",30),("subtitle",60),("hook",90)]:
+    meta[k]=chat(f"أعد كتابة النص التالي بالعربية الفصحى بأسلوب جذاب دون إضافة معلومات، أعد النص فقط: {SRC[k]}",lim,0.3).split("\n")[0].strip().strip('"«»')
+res["meta"]=meta
+res["generator"]={"model":MODEL,"license":"Apache-2.0","seconds":round(time.time()-t0),"method":"paragraph-by-paragraph v3"}
 json.dump(res,open("/kaggle/working/ar.json","w"),ensure_ascii=False,indent=1)
 print("DONE",round(time.time()-t0))
