@@ -1,7 +1,7 @@
 const BASE = process.env.PAYPAL_ENV === "live" ? "https://api-m.paypal.com" : "https://api-m.sandbox.paypal.com";
 
 async function accessToken() {
-  const id = process.env.PAYPAL_CLIENT_ID, sec = process.env.PAYPAL_CLIENT_SECRET;
+  const id = process.env.PAYPAL_CLIENT_ID || process.env.NEXT_PUBLIC_PAYPAL_CLIENT_ID, sec = process.env.PAYPAL_CLIENT_SECRET;
   if (!id || !sec) throw new Error("PayPal credentials missing");
   const r = await fetch(`${BASE}/v1/oauth2/token`, {
     method: "POST",
