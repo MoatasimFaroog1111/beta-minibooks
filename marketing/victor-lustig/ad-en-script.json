@@ -1,0 +1,43 @@
+{
+ "lang_code": "a",
+ "voice": "am_michael",
+ "speed": 0.95,
+ "lines": [
+  {
+   "say": "Paris. Nineteen twenty-five.",
+   "caption": "PARIS, 1925",
+   "image": "cover"
+  },
+  {
+   "say": "A con man reads that the Eiffel Tower costs a fortune to maintain.",
+   "caption": "A con man reads one newspaper story…",
+   "image": "ch1"
+  },
+  {
+   "say": "So he decides to sell it. For scrap.",
+   "caption": "…and decides to SELL the Eiffel Tower",
+   "image": "ch2"
+  },
+  {
+   "say": "The buyer pays. Then pays a bribe on top.",
+   "caption": "The buyer pays. Plus a bribe.",
+   "image": "ch3"
+  },
+  {
+   "say": "And he is too ashamed to ever call the police.",
+   "caption": "Too ashamed to call the police.",
+   "image": "ch4"
+  },
+  {
+   "say": "Later, he even fools Al Capone.",
+   "caption": "Later, he fools|AL CAPONE",
+   "image": "ch6"
+  },
+  {
+   "say": "This is a true story. Read the first chapters free. Link in bio.",
+   "caption": "A TRUE STORY|First chapters FREE|Link in bio",
+   "image": "cover",
+   "pause": 0.8
+  }
+ ]
+}
