@@ -21,7 +21,7 @@ export async function createOrder(slug: string, lang: string, title: string, pri
       intent: "CAPTURE",
       purchase_units: [{
         custom_id: slug, description: `MiniBook: ${title}`.slice(0, 127),
-        amount: { currency_code: "USD", value: price },
+        amount: { currency_code: "USD", value: price, breakdown: { item_total: { currency_code: "USD", value: price } } },
         items: [{ name: title.slice(0, 127), quantity: "1", category: "DIGITAL_GOODS", sku: `${slug}-${lang}`, unit_amount: { currency_code: "USD", value: price } }],
       }],
       payment_source: { paypal: { experience_context: { shipping_preference: "NO_SHIPPING", user_action: "PAY_NOW", brand_name: "Beta MiniBooks" } } },
