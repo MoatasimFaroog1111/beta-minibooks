@@ -6,7 +6,6 @@ import { verifyToken, cookieName } from "@/lib/unlock";
 import Reader from "@/components/Reader";
 
 // Reads the purchase cookie on every request.
-export const instant = false;
 
 type P = { params: Promise<{ lang: string; slug: string }> };
 

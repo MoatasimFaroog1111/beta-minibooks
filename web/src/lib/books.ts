@@ -1,5 +1,4 @@
-import fs from "node:fs";
-import path from "node:path";
+import BOOKS from "@/generated/books";
 
 export type Lang = "en" | "ar" | "fr" | "es";
 export const LANGS: Lang[] = ["en", "ar", "fr", "es"];
@@ -13,12 +12,9 @@ export type Edition = {
   cover?: string; minutes: number; chapters: Chapter[];
 };
 
-const ROOT = path.join(process.cwd(), "content", "books");
-
 export function listBooks(lang?: Lang): Edition[] {
-  if (!fs.existsSync(ROOT)) return [];
   const out: Edition[] = [];
-  for (const slug of fs.readdirSync(ROOT)) {
+  for (const slug of Object.keys(BOOKS)) {
     for (const l of LANGS) {
       if (lang && l !== lang) continue;
       const e = getEdition(slug, l);
@@ -30,9 +26,8 @@ export function listBooks(lang?: Lang): Edition[] {
 
 export function getEdition(slug: string, lang: Lang): Edition | null {
   if (!/^[a-z0-9-]+$/.test(slug) || !LANGS.includes(lang)) return null;
-  const f = path.join(ROOT, slug, `${lang}.json`);
-  if (!fs.existsSync(f)) return null;
-  const raw = JSON.parse(fs.readFileSync(f, "utf8"));
+  const raw = BOOKS[slug]?.[lang];
+  if (!raw) return null;
   const words = raw.chapters.reduce((s: number, c: Chapter) => s + c.text.split(/\s+/).length, 0);
   return { ...raw, slug, lang, minutes: Math.max(1, Math.round(words / 220)) };
 }
