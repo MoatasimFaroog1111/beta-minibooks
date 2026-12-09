@@ -52,7 +52,7 @@ export default function Reader({ edition: e, unlocked, free, price, paypalClient
             <h1 className="font-display mt-4 text-5xl leading-[1.05] md:text-7xl">{e.title}</h1>
             <p className="mt-4 max-w-xl text-lg text-paper/80">{e.subtitle}</p>
             <p className="font-display mt-6 max-w-xl text-xl text-paper italic">“{e.hook}”</p>
-            <button onClick={() => go(1)} className="mt-8 rounded-full bg-gold px-7 py-3 font-semibold text-ink">{t.read} →</button>
+            <button onClick={() => go(1)} className="mt-8 rounded-full bg-gold px-7 py-3 font-semibold text-ink">{t.read} {e.lang === "ar" ? "←" : "→"}</button>
           </div>
         </section>
 
