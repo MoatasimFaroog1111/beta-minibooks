@@ -26,7 +26,7 @@ export default async function BookPage({ params }: P) {
   return (
     <div dir={RTL[e.lang] ? "rtl" : "ltr"} lang={e.lang}>
       <Reader edition={{ ...e, chapters }} unlocked={unlocked} free={FREE_CHAPTERS} price={PRICE_USD}
-        paypalClientId={process.env.NEXT_PUBLIC_PAYPAL_CLIENT_ID ?? ""} />
+        paypalClientId={process.env.PAYPAL_CLIENT_ID || process.env.NEXT_PUBLIC_PAYPAL_CLIENT_ID || ""} />
     </div>
   );
 }
