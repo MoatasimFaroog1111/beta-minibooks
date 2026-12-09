@@ -1,4 +1,4 @@
-# Beta MiniBooks - image engine. FLUX.1-schnell (Apache-2.0) in NF4 + Real-ESRGAN x4 (BSD-3) -> 4K masters.
+# Beta MiniBooks - image engine. SDXL base 1.0 (OpenRAIL++, commercial OK) + Real-ESRGAN x4 (BSD-3) -> 4K masters.
 import subprocess, sys, json, glob, os, time
 subprocess.run([sys.executable, "-m", "pip", "install", "-q", "-U", "diffusers>=0.32", "transformers", "accelerate", "bitsandbytes", "sentencepiece", "protobuf", "spandrel"], check=True)
 import torch
@@ -17,25 +17,25 @@ SHOTS = [("cover", "Eiffel Tower in 1925 Paris at blue-hour dusk, fog, an elegan
 out = "/kaggle/working/img"; os.makedirs(out, exist_ok=True)
 t0 = time.time()
 
-REPO = "black-forest-labs/FLUX.1-schnell"
-q = dict(load_in_4bit=True, bnb_4bit_quant_type="nf4", bnb_4bit_compute_dtype=torch.float16)
-tr = FluxTransformer2DModel.from_pretrained(REPO, subfolder="transformer", quantization_config=DBnb(**q), torch_dtype=torch.float16)
-te = T5EncoderModel.from_pretrained(REPO, subfolder="text_encoder_2", quantization_config=TBnb(**q), torch_dtype=torch.float16)
-pipe = FluxPipeline.from_pretrained(REPO, transformer=tr, text_encoder_2=te, torch_dtype=torch.float16)
-pipe.enable_model_cpu_offload()
-print("flux loaded", round(time.time()-t0), flush=True)
+REPO = "stabilityai/stable-diffusion-xl-base-1.0"
+from diffusers import StableDiffusionXLPipeline, DPMSolverMultistepScheduler
+pipe = StableDiffusionXLPipeline.from_pretrained(REPO, torch_dtype=torch.float16, variant="fp16", use_safetensors=True).to("cuda")
+pipe.scheduler = DPMSolverMultistepScheduler.from_config(pipe.scheduler.config, use_karras_sigmas=True)
+pipe.enable_vae_slicing()
+NEG = "text, letters, watermark, logo, signature, deformed hands, extra fingers, distorted face, cartoon, anime, illustration, low quality, blurry, oversaturated, modern clothing, cars from after 1940"
+print("sdxl loaded", round(time.time()-t0), flush=True)
 
 STYLE = ("cinematic film still, 1920s period drama, anamorphic lens, shallow depth of field, moody chiaroscuro lighting, "
          "rich film grain, Kodak Vision3 color grade, masterful composition, highly detailed, no text, no letters, no watermark")
 shots = SHOTS
 for i, (name, prompt) in enumerate(shots):
     g = torch.Generator("cpu").manual_seed(1000 + i)
-    img = pipe(f"{prompt}. {STYLE}", height=1344, width=768 if name == "cover" else 1024,
-               num_inference_steps=4, guidance_scale=0.0, max_sequence_length=256, generator=g).images[0]
+    img = pipe(prompt=f"{prompt}. {STYLE}", negative_prompt=NEG, height=1344, width=768 if name == "cover" else 1024,
+               num_inference_steps=32, guidance_scale=6.0, generator=g).images[0]
     img.save(f"{out}/{name}_base.png")
     print(name, round(time.time()-t0), "s", flush=True)
 
-del pipe, tr, te; torch.cuda.empty_cache()
+del pipe; torch.cuda.empty_cache()
 
 # 4x upscale -> ~3072-4096px masters
 import urllib.request, spandrel
@@ -60,5 +60,5 @@ for f in sorted(glob.glob(f"{out}/*_base.png")):
     web = big.copy(); web.thumbnail((1600, 1600), Image.LANCZOS); web.save(f"{out}/{name}.webp", quality=84)
     print("up", name, big.size, flush=True)
     os.remove(f)
-json.dump({"model": REPO, "license": "Apache-2.0", "upscaler": "Real-ESRGAN x4plus (BSD-3)", "seconds": round(time.time()-t0)}, open(f"{out}/provenance.json", "w"))
+json.dump({"model": REPO, "license": "CreativeML OpenRAIL++-M (commercial use permitted)", "upscaler": "Real-ESRGAN x4plus (BSD-3)", "seconds": round(time.time()-t0)}, open(f"{out}/provenance.json", "w"))
 print("DONE", round(time.time()-t0))
