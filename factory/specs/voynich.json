@@ -1,0 +1,83 @@
+{
+ "slug": "voynich",
+ "title": "The Book No One Can Read",
+ "subtitle": "The true story of the Voynich manuscript, the most mysterious book in the world",
+ "hook": "For more than six hundred years, a small book of strange plants, stars and an unknown alphabet has defeated every scholar, emperor and codebreaker who opened it.",
+ "era": "15th to 20th century, candlelit libraries and Renaissance Prague",
+ "img_negative": "nudity, readable modern text, modern objects, faces in close-up",
+ "cover_prompt": "an ancient small vellum codex lying open on a dark oak desk by candlelight, pages covered in flowing unknown script and drawings of strange plants, dust in the air, deep shadows",
+ "sources": [
+  "Wikipedia: Voynich manuscript (and the Beinecke Library records it cites)"
+ ],
+ "names": {
+  "fr": "Voynich, Wilfrid Voynich, Georg Baresch, Athanasius Kircher, Jan Marek Marci, Rodolphe II, Roger Bacon, Villa Mondragone, Frascati, William Friedman, Elizebeth Friedman, Ethel Voynich, Hans P. Kraus, Yale, la bibliothèque Beinecke",
+  "es": "Voynich, Wilfrid Voynich, Georg Baresch, Athanasius Kircher, Jan Marek Marci, Rodolfo II, Roger Bacon, Villa Mondragone, Frascati, William Friedman, Elizebeth Friedman, Ethel Voynich, Hans P. Kraus, Yale, la Biblioteca Beinecke",
+  "ar": "مخطوطة فوينيتش، ويلفريد فوينيتش، جورج باريش، أثناسيوس كيرشر، يان ماريك مارسي، رودولف الثاني، روجر بيكون، فيلا موندراغوني، فراسكاتي، ويليام فريدمان، إليزبيث فريدمان، إثيل فوينيتش، هانز كراوس، جامعة ييل، مكتبة بينيكي"
+ },
+ "facts": "VERIFIED FACT SHEET — The Book No One Can Read (use ONLY these facts; do not add others)\nSource: Wikipedia: Voynich manuscript (and the Beinecke Library records it cites).\n1. The Voynich manuscript is a hand-written, illustrated book of about 240 vellum pages in an unknown script, written left to right, nicknamed 'Voynichese'. It contains roughly 38,000 words, about 9,000 of them unique. No one has ever demonstrably deciphered it.\n2. It measures about 23.5 by 16.2 cm. Most pages carry drawings: plants that cannot be clearly identified (the herbal section has 126 pages), circular diagrams with suns, moons, stars and zodiac signs, and pages of small stars. Some pages fold out. Gaps in the numbering show that some pages are missing.\n3. In 2009, researchers at the University of Arizona radiocarbon dated its vellum to between 1404 and 1438. Paint analysis found materials expected for that period of European history.\n4. Its first confirmed owner was Georg Baresch, a 17th-century alchemist in Prague, who called it a 'Sphynx' that had been 'taking up space uselessly in his library' for many years. In 1639 he wrote to the Jesuit scholar Athanasius Kircher in Rome, who claimed to have deciphered Egyptian hieroglyphs, and sent him copied samples. Baresch refused to give up the book itself.\n5. After Baresch died, the book passed to his friend Jan Marek Marci, rector of Charles University in Prague, who sent it to Kircher with a Latin letter dated 1665 or 1666. The letter said the former owner had worked on it with 'unflagging toil' and 'relinquished hope only with his life', and that 'such Sphinxes as these obey no one but their master, Kircher'.\n6. Marci's letter reported a story that Emperor Rudolf II had once bought the book for 600 ducats, and that some believed its author was the 13th-century friar Roger Bacon. A faint signature on the first page belongs to Jacobus Horcicky de Tepenecz, head of Rudolf's botanical gardens in Prague. Since the carbon dating, the Roger Bacon theory is largely discredited.\n7. The book then disappeared into Jesuit collections. It bears the bookplate of Petrus Beckx, head of the Jesuit order, whose library was moved to the Villa Mondragone, a country palace at Frascati near Rome. In 1903 the Jesuits, short of money, decided to sell some holdings discreetly. In 1912 the Polish book dealer Wilfrid Voynich acquired 30 of those manuscripts, including this one, which now bears his name.\n8. In 1921, William Romaine Newbold of the University of Pennsylvania claimed tiny markings inside the letters revealed Roger Bacon's secrets. In 1931 John Matthews Manly showed the method could produce almost anything, and the 'markings' were cracks in dried ink.\n9. Professional codebreakers from both World Wars tried and failed, including William Friedman, Elizebeth Friedman, John Tiltman and Prescott Currier. In the 1940s Friedman's team transcribed each line onto IBM punch cards. In 1962 Elizebeth Friedman called such statistical analyses 'doomed to utter frustration'.\n10. After Wilfrid Voynich died in 1930, his widow Ethel Voynich, author of the novel The Gadfly and daughter of mathematician George Boole, inherited it. She left it to her friend Anne Nill, who in 1961 sold it to the dealer Hans P. Kraus. Unable to find a buyer, Kraus donated it to Yale University in 1969, where it is catalogued as MS 408 in the Beinecke Rare Book and Manuscript Library.\n11. Theories include a cipher, an unknown natural language, a constructed language, shorthand, a hoax, or meaningless text. Some suspected Voynich himself forged it, but the carbon dating and Baresch's 1639 letter are widely considered to rule this out. None of the proposed solutions has been independently verified.\n12. Yale has made high-resolution scans available online since 2004 and published the entire manuscript in its digital library in 2020, so anyone in the world can now try to read it.",
+ "plan": [
+  {
+   "title": "The Sphinx in Prague",
+   "beats": "Prague, 1639: the alchemist Baresch and the book that occupies his shelf; the letter to Kircher in Rome; he will not let it go (facts 1, 4).",
+   "facts": [
+    1,
+    4
+   ],
+   "image": "a cluttered 17th-century alchemist's study in Prague at night, glass flasks, candle, an old leather book on the table, snow on a gothic window"
+  },
+  {
+   "title": "A Gift to the Master",
+   "beats": "Baresch dies; Marci sends the book to Kircher with a letter; the emperor's 600 ducats and the Roger Bacon legend (facts 5-6).",
+   "facts": [
+    5,
+    6
+   ],
+   "image": "a Baroque Roman scholar's library with towering bookshelves, a sealed letter and an old manuscript on a desk lit by a window, dust in sunbeams"
+  },
+  {
+   "title": "Pages From Nowhere",
+   "beats": "What is inside: unknown alphabet, plants no one can identify, stars and zodiac wheels, fold-out pages, missing pages (facts 1-2).",
+   "facts": [
+    1,
+    2
+   ],
+   "image": "close view of an ancient vellum page with drawings of a fantastical unidentified plant and flowing unknown handwriting in brown ink, warm candlelight"
+  },
+  {
+   "title": "The Villa Mondragone",
+   "beats": "Lost for centuries among Jesuit books; the bookplate of Petrus Beckx; 1912, the dealer Voynich at Frascati buys 30 manuscripts (fact 7).",
+   "facts": [
+    7
+   ],
+   "image": "a grand Italian Renaissance villa on a hill near Rome at golden hour, cypress trees, shuttered windows, a quiet library interior glimpsed through an open door"
+  },
+  {
+   "title": "The Codebreakers",
+   "beats": "Newbold's false triumph; Friedman, Tiltman and the wartime codebreakers; punch cards; 'doomed to utter frustration' (facts 8-9).",
+   "facts": [
+    8,
+    9
+   ],
+   "image": "a 1940s codebreaking office at night, desk lamp, stacks of punch cards, typewriter, papers covered in symbol charts, cigarette smoke haze, no faces"
+  },
+  {
+   "title": "Forgery or Treasure?",
+   "beats": "Was Voynich a forger? The 2009 carbon dating speaks: 1404–1438. The theories that remain (facts 3, 11).",
+   "facts": [
+    3,
+    11
+   ],
+   "image": "a modern laboratory bench with a tiny vellum sample under a microscope, cool blue light, test tubes, contrasted with an old book in the background"
+  },
+  {
+   "title": "MS 408",
+   "beats": "From Ethel Voynich to Anne Nill, to Kraus, to Yale in 1969; scans online for the whole world; the book still waits for its reader (facts 10, 12).",
+   "facts": [
+    10,
+    12
+   ],
+   "image": "the marble and translucent stone interior of a modern rare book library glowing amber, a single old book in a glass case under a spotlight"
+  }
+ ],
+ "seed": 3100
+}

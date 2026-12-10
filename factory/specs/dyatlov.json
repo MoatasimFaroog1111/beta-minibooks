@@ -1,0 +1,82 @@
+{
+ "slug": "dyatlov",
+ "title": "Nine on the Mountain",
+ "subtitle": "The true story of the Dyatlov Pass incident, the Soviet Union's most haunting mystery",
+ "hook": "In February 1959, nine experienced hikers cut their way out of their own tent and ran into the frozen dark. For sixty years, no one could say why.",
+ "era": "1959 Soviet Ural mountains in winter",
+ "img_negative": "bodies, corpses, blood, gore, injuries, faces in close-up, monsters, aliens, modern objects",
+ "cover_prompt": "a lone canvas tent half buried in snow on a bare mountain slope at night, torn open, wind blowing snow, a dark forest far below, cold blue moonlight",
+ "sources": [
+  "Wikipedia: Dyatlov Pass incident (and the 2019–2020 Russian investigation and the 2021 EPFL/ETH Zürich study it cites)"
+ ],
+ "names": {
+  "fr": "Igor Dyatlov, le col Dyatlov, l'Oural, Kholat Syakhl, Otorten, Ivdel, Vijaï, Iouri Ioudine, l'Institut polytechnique de l'Oural, Sverdlovsk, Mikhaïl Charavine, Andreï Kouriakov, l'EPFL, l'ETH Zurich",
+  "es": "Ígor Diátlov, el paso Diátlov, los Urales, Jolat Siajl, Otorten, Ivdel, Vizhái, Yuri Yudin, el Instituto Politécnico de los Urales, Sverdlovsk, Mijaíl Sharavin, Andréi Kuriakov, la EPFL, la ETH de Zúrich",
+  "ar": "إيغور دياتلوف، ممر دياتلوف، جبال الأورال، خولات سياخل، أوتورتن، إيفدل، فيجاي، يوري يودين، معهد الأورال للفنون التطبيقية، سفيردلوفسك، ميخائيل شارافين، أندريه كورياكوف، معهد EPFL، معهد ETH زيورخ"
+ },
+ "facts": "VERIFIED FACT SHEET — Nine on the Mountain (use ONLY these facts; do not add others)\nSource: Wikipedia: Dyatlov Pass incident (and the 2019–2020 Russian investigation and the 2021 EPFL/ETH Zürich study it cites).\n1. In 1959 Igor Dyatlov, a 23-year-old radio engineering student at the Ural Polytechnical Institute, led an experienced group of ski hikers, mostly fellow students, on a difficult winter trek across the northern Ural Mountains toward the mountain Gora Otorten.\n2. The group reached the town of Ivdel by train on 25 January 1959, took a lorry to Vizhai, the last inhabited village, on 26 January, and began the trek on 27 January.\n3. On 28 January one member, Yuri Yudin, turned back because of knee and joint pain. The remaining nine continued. Yudin was the only survivor; he died in 2013.\n4. Diaries and cameras found later allowed the route to be traced. On 31 January they cached spare food and equipment in a wooded valley. On 1 February, in snowstorms and poor visibility, they drifted west toward the top of Kholat Syakhl and pitched their tent on an open slope with no tree cover.\n5. Dyatlov had agreed to send a telegram to their sports club by 12 February. When none came, there was no immediate alarm, since delays were common. On 20 February the relatives demanded a rescue; volunteer students and teachers went first, later joined by the army, police, planes and helicopters.\n6. On 26 February searchers found the tent. Student Mikhail Sharavin said it 'was half torn down and covered with snow. It was empty, and all the group's belongings and shoes had been left behind.' The tent had been cut open from the inside.\n7. Nine sets of footprints, left by people in socks, a single shoe or barefoot, led downhill about 1.5 km toward the edge of a forest. There were no signs of anyone else on the mountain.\n8. All nine died on the night of 1 or 2 February 1959. Six died of hypothermia; three had serious injuries. Some were found near a large Siberian pine by the remains of a fire; the last four were found only in May, under deep snow in a ravine by a stream. The 1959 investigation concluded only that a 'compelling natural force' had caused the deaths.\n9. For decades the case fed theories: avalanche, winds, infrasound, military tests, even UFOs. Another hiking group reported strange orange spheres in the sky that night, but those reports emerged years later.\n10. In 2019 Russian authorities reopened the case. A review by the Investigative Committee found that the night had brought hurricane-force winds and temperatures down to −40 °C — conditions the 1959 investigators, arriving weeks later in better weather, had not considered.\n11. In 2020 the prosecutors concluded that an avalanche had most likely forced the hikers to flee the tent in darkness with inadequate clothing. Deputy prosecutor Andrey Kuryakov said: 'It was a heroic struggle. There was no panic, but they had no chance to save themselves under the circumstances.' By this account their actions were textbook: evacuate, seek shelter in the trees, light a fire, dig a snow cave.\n12. In 2021 scientists led by Alexander Puzrin of ETH Zürich and Johan Gaume of EPFL published a computer model showing that even a small snow-slab slide on the slope above the tent could explain its damage and the injuries. A nearby pass was named Dyatlov Pass in their memory, and a rock outcrop near the site serves as their memorial.",
+ "plan": [
+  {
+   "title": "The Last Village",
+   "beats": "Students, skis and laughter; Ivdel, Vizhai, the start of the trek; Yudin turns back (facts 1-3).",
+   "facts": [
+    1,
+    2,
+    3
+   ],
+   "image": "a small snowbound Soviet village at dawn in 1959, wooden houses, smoke from chimneys, an old lorry, skis leaning against a fence"
+  },
+  {
+   "title": "A Tent on the Slope",
+   "beats": "The cached supplies; the storm; the wrong turn toward Kholat Syakhl; a tent on bare snow (fact 4).",
+   "facts": [
+    4
+   ],
+   "image": "a group of tiny distant figures on skis crossing a white mountain slope in a snowstorm, low visibility, endless white, no faces"
+  },
+  {
+   "title": "Silence",
+   "beats": "12 February passes with no telegram; the families' alarm; the search begins (fact 5).",
+   "facts": [
+    5
+   ],
+   "image": "an empty 1950s telegraph office counter with a telegram form and a pen, a wall calendar showing February 1959, grey winter light through the window"
+  },
+  {
+   "title": "Cut From the Inside",
+   "beats": "26 February: the empty tent, the shoes left behind, the slashes, the footprints in socks leading downhill (facts 6-7).",
+   "facts": [
+    6,
+    7
+   ],
+   "image": "a torn and half-collapsed canvas tent in deep snow, a row of empty boots inside, footprints in the snow leading down toward a dark forest"
+  },
+  {
+   "title": "The Cedar and the Ravine",
+   "beats": "What the searchers found, told with care: the fire under the pine, the wait until May, the 'compelling natural force' (fact 8).",
+   "facts": [
+    8
+   ],
+   "image": "a huge solitary Siberian pine at the edge of a snowy forest, the black remains of a small campfire at its base, falling snow, dusk"
+  },
+  {
+   "title": "Sixty Years of Questions",
+   "beats": "Theories, orange lights in the sky, the reopened case and the brutal weather of that night (facts 9-10).",
+   "facts": [
+    9,
+    10
+   ],
+   "image": "a frozen night sky over snowy Ural mountains with faint glowing orange lights on the horizon, aurora-like haze, a dark ridge"
+  },
+  {
+   "title": "No Panic",
+   "beats": "The 2020 conclusion: avalanche; Kuryakov's words; the 2021 snow-slab model; the pass that bears his name (facts 11-12).",
+   "facts": [
+    11,
+    12
+   ],
+   "image": "a memorial rock outcrop on a snowy Ural mountain pass at sunrise, soft pink light on the snow, calm and peaceful, a small memorial plaque"
+  }
+ ],
+ "seed": 3400
+}

@@ -1,0 +1,82 @@
+{
+ "slug": "ibn-battuta",
+ "title": "The Man Who Walked the World",
+ "subtitle": "The true story of Ibn Battuta, the greatest traveller of the medieval world",
+ "hook": "He left Tangier at twenty-one to make a pilgrimage that should have taken sixteen months. He came home twenty-four years later, having crossed most of the known world.",
+ "era": "14th-century Islamic world, caravans, sailing ships and medieval cities",
+ "img_negative": "nudity, faces in close-up, depiction of the Prophet, religious figures' faces, gore, modern objects",
+ "cover_prompt": "a lone traveller with a camel silhouetted on a vast golden desert ridge at sunrise, a distant medieval walled city with minarets on the horizon, long shadows, epic scale",
+ "sources": [
+  "Wikipedia: Ibn Battuta (and the translations of the Rihla it cites)"
+ ],
+ "names": {
+  "fr": "Ibn Battûta, Tanger, La Mecque, Le Caire, Damas, Delhi, Muhammad ibn Tughluq, les Maldives, Calicut, Quanzhou (Zaitun), Hangzhou, la Peste noire, Fès, Grenade, Tombouctou, l'empire du Mali, Ibn Juzayy, la Rihla",
+  "es": "Ibn Battuta, Tánger, La Meca, El Cairo, Damasco, Delhi, Muhammad bin Tughluq, las Maldivas, Calicut, Quanzhou (Zaitún), Hangzhou, la Peste Negra, Fez, Granada, Tombuctú, el Imperio de Malí, Ibn Yuzayy, la Rihla",
+  "ar": "ابن بطوطة، طنجة، مكة المكرمة، القاهرة، دمشق، دلهي، السلطان محمد بن تغلق، جزر المالديف، قاليقوط، الزيتون (تشيوانتشو)، هانغتشو، الطاعون الأسود، فاس، غرناطة، تمبكتو، إمبراطورية مالي، ابن جزي، تحفة النظار في غرائب الأمصار وعجائب الأسفار"
+ },
+ "facts": "VERIFIED FACT SHEET — The Man Who Walked the World (use ONLY these facts; do not add others)\nSource: Wikipedia: Ibn Battuta (and the translations of the Rihla it cites).\n1. Ibn Battuta was born in Tangier, Morocco, on 24 February 1304, into a family of Islamic legal scholars (qadis). His name means 'son of a duckling'.\n2. On 14 June 1325, aged 21, he set out alone from Tangier on pilgrimage (hajj) to Mecca, a journey that ordinarily took about sixteen months. He wrote that he left 'as birds forsake their nests', and that parting from his still-living parents 'weighed sorely' on him. He would not return to Morocco for 24 years.\n3. He crossed North Africa, usually joining caravans because robbers were a constant danger, and travelled through Cairo and Damascus to Mecca. After the hajj he explored the Red Sea, Yemen and the East African coast, where he admired the city of Kilwa.\n4. He then sought service with Muhammad bin Tughluq, Sultan of Delhi, renowned as the wealthiest man in the Muslim world, who appointed him a qadi (judge). For six years he swung between living as a trusted favourite and falling under suspicion of treason.\n5. In 1341 the sultan put him in charge of an embassy to the Mongol emperor of China. On the way to the coast bandits attacked; separated from his companions he was robbed, kidnapped and nearly lost his life, yet within ten days he rejoined the group and sailed on to Calicut.\n6. In the Maldives he served as chief judge until political intrigues pushed him to resign. Leaving Sri Lanka his ship almost sank, and the vessel that rescued him was attacked by pirates.\n7. In 1345 he reached Quanzhou in China, which Muslims called 'Zaitun' (olive) — though he could not find a single olive there. He praised Chinese silk, porcelain and paper money, and called Hangzhou, on its lake among green hills, one of the largest cities he had ever seen.\n8. In 1348, back in Damascus, he learned that his father had died fifteen years earlier. The Black Death was sweeping the region; he reported that in Damascus the death toll reached 2,400 a day. In 1349 he returned to Tangier by way of Fez, only to discover that his mother had died a few months before.\n9. He did not stay still: he visited al-Andalus and Granada, and in February 1352 crossed the Sahara with a camel caravan. At Taghaza every building was made of slabs of salt; the crossing to Oualata took two months. He reached the capital of the Mali Empire and its king Mansa Suleyman, and travelled on toward Timbuktu and Gao.\n10. A message from the Sultan of Morocco ordered him home, and he arrived early in 1354. At the sultan's suggestion he dictated his story to the scholar Ibn Juzayy. The book is known as the Rihla; its title means 'A Masterpiece to Those Who Contemplate the Wonders of Cities and the Marvels of Travelling'.\n11. There is no sign he kept notes during his years of travel; he dictated from memory, and some descriptions were borrowed from earlier travellers such as Ibn Jubayr. Still, the Rihla is a precious account of the 14th-century world. He died in 1368 or 1369.\n12. He travelled around 117,000 km in about thirty years (1325–1354) — more than any other explorer before the modern age, far beyond Zheng He (about 50,000 km) and Marco Polo (about 24,000 km). His book was unknown in Europe until the early 19th century.",
+ "plan": [
+  {
+   "title": "As Birds Leave Their Nests",
+   "beats": "Tangier, 1325: a young scholar of 21 says goodbye to his parents and sets off alone for Mecca (facts 1-2).",
+   "facts": [
+    1,
+    2
+   ],
+   "image": "the white medieval city of Tangier at dawn above the sea, a young traveller with a staff and bundle on a road leading away, seen from behind, soft gold light"
+  },
+  {
+   "title": "The Road to Mecca",
+   "beats": "Caravans and robbers; Cairo and Damascus; the pilgrimage; the Red Sea and Kilwa (fact 3).",
+   "facts": [
+    3
+   ],
+   "image": "a long camel caravan crossing desert dunes at sunset toward a distant city of domes and minarets, dust in the golden air, no close faces"
+  },
+  {
+   "title": "The Sultan's Judge",
+   "beats": "Delhi and the richest ruler in the Muslim world; six years of favour and fear (fact 4).",
+   "facts": [
+    4
+   ],
+   "image": "a lavish 14th-century Indian sultan's palace courtyard with marble arches, silk canopies and gold lamps, an empty judge's cushion and scrolls, dramatic light"
+  },
+  {
+   "title": "Robbed on the Way to China",
+   "beats": "The embassy, the bandits, near death, ten days to catch up; the Maldives, the sinking ship and the pirates (facts 5-6).",
+   "facts": [
+    5,
+    6
+   ],
+   "image": "a wooden medieval sailing ship struggling in a storm on the Indian Ocean, torn sails, dark waves, a distant tropical island under lightning"
+  },
+  {
+   "title": "The City With No Olives",
+   "beats": "Zaitun and its missing olives; silk, porcelain, paper money; Hangzhou on its lake (fact 7).",
+   "facts": [
+    7
+   ],
+   "image": "a medieval Chinese harbour city with large junks with coloured sails and silk awnings, a calm lake and green hills behind, misty morning light"
+  },
+  {
+   "title": "The Year of the Plague",
+   "beats": "Damascus 1348: news of his father; the Black Death; home to Tangier and his mother's empty house (fact 8).",
+   "facts": [
+    8
+   ],
+   "image": "an empty medieval Damascus street at dusk under a heavy grey sky, closed wooden doors, a lone oil lamp, a sense of mourning, no bodies"
+  },
+  {
+   "title": "Houses of Salt",
+   "beats": "Across the Sahara: Taghaza, Oualata, Mali; the call home; the Rihla dictated; 117,000 km (facts 9-12).",
+   "facts": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "image": "an ancient desert settlement built of glittering salt slabs under a blazing sun, camels resting, a vast empty Sahara horizon"
+  }
+ ],
+ "seed": 3500
+}

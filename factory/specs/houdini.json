@@ -1,0 +1,82 @@
+{
+ "slug": "houdini",
+ "title": "The Man No Lock Could Hold",
+ "subtitle": "The true story of Harry Houdini, the greatest escape artist who ever lived",
+ "hook": "Police cells, chains, straitjackets, a sealed can of water — nothing could hold him. Then a few punches in a dressing room did what no lock ever could.",
+ "era": "1890s to 1920s vaudeville theatres",
+ "img_negative": "faces in close-up, gore, drowning bodies, modern objects",
+ "cover_prompt": "an ornate 1910s vaudeville theatre stage under a single spotlight, heavy chains and open padlocks lying on the boards, a tall glass water tank glowing blue, red velvet curtains, smoke",
+ "sources": [
+  "Wikipedia: Harry Houdini"
+ ],
+ "names": {
+  "fr": "Harry Houdini, Erik Weisz, Ehrich Weiss, Budapest, Appleton, New York, Robert-Houdin, Bess, Daily Mirror, l'Hippodrome de Londres, le cirque Busch, Berlin, Montréal, J. Gordon Whitehead, Detroit, Rosabelle",
+  "es": "Harry Houdini, Erik Weisz, Ehrich Weiss, Budapest, Appleton, Nueva York, Robert-Houdin, Bess, Daily Mirror, el Hipódromo de Londres, el circo Busch, Berlín, Montreal, J. Gordon Whitehead, Detroit, Rosabelle",
+  "ar": "هاري هوديني، إريك فايس، إيريش فايس، بودابست، أبلتون، نيويورك، روبير-هودان، بيس، صحيفة ديلي ميرور، مسرح هيبودروم في لندن، سيرك بوش، برلين، مونتريال، جوردون وايتهيد، ديترويت، روزابيل"
+ },
+ "facts": "VERIFIED FACT SHEET — The Man No Lock Could Hold (use ONLY these facts; do not add others)\nSource: Wikipedia: Harry Houdini.\n1. Harry Houdini was born Erik Weisz in Budapest on 24 March 1874, to a Jewish family; his father was Rabbi Mayer Sámuel Weisz. The family left Hungary to escape antisemitic discrimination and arrived in the United States on 3 July 1878, living first in Appleton, Wisconsin, where the name became Weiss and Erik became Ehrich.\n2. The family fell into poverty in Milwaukee and moved to New York. As a child Ehrich took several jobs and made his public debut at nine as a trapeze artist, calling himself 'Ehrich, the Prince of the Air'.\n3. He took the stage name Harry Houdini after the French magician Jean-Eugène Robert-Houdin, whose autobiography he read in 1890. He began his magic career in 1891 with little success, performing in dime museums and sideshows. His wife Bess worked as his stage assistant for the rest of his career.\n4. He became famous as Harry 'Handcuff' Houdini on a tour of Europe, challenging police forces to keep him locked up. He freed himself from jails, handcuffs, chains, ropes and straitjackets, often while hanging from a rope in sight of street crowds.\n5. In 1904 London's Daily Mirror challenged him to escape from special handcuffs it said had taken a Birmingham locksmith five years to make. On 17 March at the London Hippodrome, about 4,000 people and more than 100 journalists watched. After an hour and ten minutes he emerged free; carried on the shoulders of the cheering crowd, he broke down and wept. He called it one of the most difficult escapes of his career.\n6. In 1908 he introduced the Milk Can Escape: handcuffed and sealed inside an oversized milk can filled with water, he escaped behind a curtain while the audience was invited to hold their breath with him. Posters warned: 'Failure Means A Drowning Death'.\n7. Because of imitators, he replaced it with the Chinese Water Torture Cell, first performed in public at the Circus Busch in Berlin on 21 September 1912. His feet locked in stocks, he was lowered upside down into a glass-fronted tank of water, holding his breath for more than three minutes. He called it 'the Upside Down' and performed it until his death.\n8. He was also an aviator and became the first man to fly a powered aircraft in Australia, in 1910.\n9. He became the scourge of fake spiritualist mediums, attending séances in disguise with a reporter and a police officer to expose their tricks.\n10. On 22 October 1926, in his dressing room at the Princess Theatre in Montreal, a McGill University student, J. Gordon Whitehead, asked whether it was true that punches in the stomach did not hurt him, then struck him several hard blows before he could prepare. Houdini, lying on a couch with a broken ankle, performed in great pain that evening and did not seek medical help for two days.\n11. A doctor found a fever and acute appendicitis and advised immediate surgery; he refused and went on. At the Garrick Theater in Detroit on 24 October 1926, with a fever of 104 °F, he performed his last show. He died of peritonitis at Detroit's Grace Hospital on 31 October 1926 — Halloween — aged 52. Some historians think he already had appendicitis before the blows.\n12. Bess held a séance every Halloween for ten years after his death, hoping for a message from the man who had exposed false mediums. 'Rosabelle' had been their favourite song. In 1943 she said, 'ten years is long enough to wait for any man.'",
+ "plan": [
+  {
+   "title": "The Prince of the Air",
+   "beats": "From Budapest to Appleton to poverty in New York; a nine-year-old trapeze artist (facts 1-2).",
+   "facts": [
+    1,
+    2
+   ],
+   "image": "a poor 1880s New York tenement street at dusk, laundry lines, gas lamps, a small circus trapeze bar hanging in an empty courtyard"
+  },
+  {
+   "title": "A New Name",
+   "beats": "Robert-Houdin's autobiography; dime museums and sideshows; Bess (fact 3).",
+   "facts": [
+    3
+   ],
+   "image": "a dimly lit 1890s dime museum sideshow stage with a small painted backdrop, a magician's top hat and playing cards on a stool, a wooden box"
+  },
+  {
+   "title": "Lock Me Up",
+   "beats": "Handcuff Houdini in Europe: police cells, chains, straitjackets above crowded streets (fact 4).",
+   "facts": [
+    4
+   ],
+   "image": "an old European police jail cell with an open heavy iron door, discarded handcuffs and chains on the stone floor, a shaft of light"
+  },
+  {
+   "title": "The Mirror Cuffs",
+   "beats": "London 1904: 4,000 people, an hour and ten minutes, a man in tears on the crowd's shoulders (fact 5).",
+   "facts": [
+    5
+   ],
+   "image": "a packed Edwardian London theatre seen from the stage, thousands of audience silhouettes, a curtained cabinet in a spotlight, golden gaslight"
+  },
+  {
+   "title": "Failure Means Drowning",
+   "beats": "The Milk Can, the breath-holding audience, the Upside Down in Berlin 1912 (facts 6-7).",
+   "facts": [
+    6,
+    7
+   ],
+   "image": "a tall glass-fronted water tank on a dark stage glowing blue, wooden stocks clamped at the top, a curtain half drawn, a theatre audience in shadow"
+  },
+  {
+   "title": "The Ghost Hunter",
+   "beats": "The first flight in Australia; Houdini in disguise exposing fake mediums (facts 8-9).",
+   "facts": [
+    8,
+    9
+   ],
+   "image": "a 1920s séance room with a round table, candles, a trumpet and a tambourine, a man's shadow in a disguise hat at the doorway"
+  },
+  {
+   "title": "The Last Escape",
+   "beats": "Montreal, the punches; Detroit, the last show; Halloween 1926; ten years of séances and 'Rosabelle' (facts 10-12).",
+   "facts": [
+    10,
+    11,
+    12
+   ],
+   "image": "an empty 1920s theatre dressing room with a mirror ringed by bulbs, a couch, a crutch, a single red rose on the table, melancholy light"
+  }
+ ],
+ "seed": 3300
+}

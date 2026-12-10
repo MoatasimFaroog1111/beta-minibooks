@@ -1,0 +1,82 @@
+{
+ "slug": "titanic",
+ "title": "The Night the Unsinkable Sank",
+ "subtitle": "The true story of the Titanic's last night, from the first warning to the last rescue",
+ "hook": "She was the largest ship afloat, called unsinkable, carrying millionaires and emigrants toward a new life. At 11:40 pm on 14 April 1912, a lookout saw something in the dark.",
+ "era": "1912 Edwardian ocean liner on the North Atlantic",
+ "img_negative": "sinking people, drowning, bodies, faces in close-up, gore, modern ships, cartoon",
+ "cover_prompt": "a giant four-funnelled 1912 ocean liner gliding across a perfectly calm black Atlantic at night under countless stars, all portholes glowing gold, a pale iceberg faintly visible ahead",
+ "sources": [
+  "Wikipedia: Titanic (and the 1912 US and British inquiries it cites)"
+ ],
+ "names": {
+  "fr": "le Titanic, la White Star Line, Southampton, Cherbourg, Queenstown, New York, le commandant Edward Smith, Frederick Fleet, William Murdoch, Jack Phillips, Harold Bride, le Californian, Cyril Evans, le Carpathia, Arthur Rostron, Robert Ballard",
+  "es": "el Titanic, la White Star Line, Southampton, Cherburgo, Queenstown, Nueva York, el capitán Edward Smith, Frederick Fleet, William Murdoch, Jack Phillips, Harold Bride, el Californian, Cyril Evans, el Carpathia, Arthur Rostron, Robert Ballard",
+  "ar": "تايتانيك، شركة وايت ستار لاين، ساوثهامبتون، شيربورغ، كوينزتاون، نيويورك، القبطان إدوارد سميث، فريدريك فليت، ويليام مردوخ، جاك فيليبس، هارولد برايد، السفينة كاليفورنيان، سيريل إيفانز، السفينة كارباثيا، آرثر روسترون، روبرت بالارد"
+ },
+ "facts": "VERIFIED FACT SHEET — The Night the Unsinkable Sank (use ONLY these facts; do not add others)\nSource: Wikipedia: Titanic (and the 1912 US and British inquiries it cites).\n1. RMS Titanic, built in Belfast by Harland and Wolff for the White Star Line, was the largest ship afloat when she entered service. Watertight compartments and remotely closing doors gave her a reputation as 'unsinkable'.\n2. She carried some of the wealthiest people in the world and hundreds of emigrants seeking a new life in America. A third-class fare cost £7 5s; the most expensive first-class suites could cost up to £870. First class offered a gymnasium, swimming pool, Turkish bath and fine restaurants.\n3. Her maiden voyage began at noon on Wednesday 10 April 1912 from Southampton, calling at Cherbourg in France and Queenstown in Ireland, bound for New York. Minutes after leaving, her pull snapped the mooring cables of the liner New York, which swung toward her; a tug pulled it clear and a collision was narrowly avoided.\n4. Two Marconi wireless operators, Jack Phillips and Harold Bride, kept a 24-hour service, sending passengers' telegrams and receiving weather reports and ice warnings. The ship kept a high speed — about 22 knots — despite numerous ice warnings, as was common practice then.\n5. On the night of 14 April the nearby ship Californian, stopped for the night by ice, radioed: 'Hey old man, we're stopped for the night and surrounded by ice.' Phillips, busy clearing a backlog of messages with the Cape Race station, told its operator to stop transmitting.\n6. At 11:40 pm lookout Frederick Fleet spotted an iceberg directly ahead and alerted the bridge. First Officer William Murdoch ordered the ship steered around it and the engines stopped, but it was too late. The starboard side struck the iceberg; hull plates buckled and separated below the waterline. Five of the sixteen watertight compartments were heavily breached — too many for the ship to stay afloat.\n7. Titanic carried 20 lifeboats, four more than the regulations required, but not enough for everyone aboard. Eighteen were launched, filled on average to about 60% of capacity.\n8. Distress signals went out by wireless, rockets and Morse lamp. The ships that answered were too far away. The Californian, only a few miles away, saw the rockets but did not come; its wireless operator was asleep.\n9. Between 2:10 and 2:15 am the sinking suddenly accelerated, the lights flickered and went out, and the stern rose out of the water. The ship broke in two between the second and third funnels and sank in the early hours of 15 April 1912.\n10. Around 4 am the Carpathia, under Captain Arthur Rostron, arrived in response to the wireless calls and picked up the survivors. About 712 people survived; about 1,500 of the roughly 2,207 aboard died.\n11. The Carpathia reached New York's Pier 54 at 9:30 pm on 18 April, greeted by some 40,000 people waiting in heavy rain. The inquiries found the lifeboat rules out of date, and that the ship had been steaming too fast into a dangerous area. New laws required enough lifeboats and 24-hour radio watch on passenger ships, so that no distress call would be missed again.\n12. For decades people argued whether she sank in one piece. On 1 September 1985 a Franco-American expedition led by Jean-Louis Michel and Robert Ballard found the wreck, more than 3,700 metres down, confirming she had broken in two. The wreck is now protected as underwater cultural heritage.",
+ "plan": [
+  {
+   "title": "The Unsinkable",
+   "beats": "Belfast's giant; millionaires and emigrants; noon, 10 April, and the near-collision at Southampton (facts 1-3).",
+   "facts": [
+    1,
+    2,
+    3
+   ],
+   "image": "a giant four-funnelled 1912 ocean liner at a crowded Southampton quay, steam and flags, bright spring morning, small figures waving from far away"
+  },
+  {
+   "title": "The Wireless Room",
+   "beats": "Phillips and Bride; telegrams and ice warnings; full speed; 'Hey old man...' (facts 4-5).",
+   "facts": [
+    4,
+    5
+   ],
+   "image": "a 1912 ship's wireless room at night, brass Marconi equipment, headphones, a stack of message forms, a small lamp, sparks glowing"
+  },
+  {
+   "title": "11:40 PM",
+   "beats": "Fleet in the crow's nest; the iceberg; Murdoch's orders; the long scraping blow; five compartments (fact 6).",
+   "facts": [
+    6
+   ],
+   "image": "view from a ship's crow's nest at night over a calm black sea, a towering pale iceberg emerging from the darkness directly ahead, stars above"
+  },
+  {
+   "title": "Not Enough Boats",
+   "beats": "Twenty lifeboats, four more than the law asked; eighteen lowered, many half empty (fact 7).",
+   "facts": [
+    7
+   ],
+   "image": "wooden lifeboats hanging from davits on the deck of a great liner at night, deck lamps glowing, the sea far below, no faces"
+  },
+  {
+   "title": "Rockets in the Dark",
+   "beats": "Distress calls by wireless, rockets and lamp; the ships too far away; the Californian that watched (fact 8).",
+   "facts": [
+    8
+   ],
+   "image": "white distress rockets bursting over a dark Atlantic at night seen from far away, a tiny lit ship on the horizon, a second ship's silhouette in the foreground"
+  },
+  {
+   "title": "2:20 AM",
+   "beats": "The lights go out; the stern rises; the ship breaks and is gone, told with restraint (fact 9).",
+   "facts": [
+    9
+   ],
+   "image": "a great liner's stern silhouetted against a starry sky above a calm sea, lights extinguished, small lifeboats in the distance, solemn and quiet, no people visible"
+  },
+  {
+   "title": "Carpathia",
+   "beats": "4 am: the rescue; 40,000 in the rain at Pier 54; new laws; 1985, Ballard finds the wreck (facts 10-12).",
+   "facts": [
+    10,
+    11,
+    12
+   ],
+   "image": "a rescue steamship with lights on arriving at dawn among scattered ice floes and small lifeboats on a calm pink sea, hopeful light"
+  }
+ ],
+ "seed": 3600
+}

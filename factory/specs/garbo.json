@@ -1,0 +1,82 @@
+{
+ "slug": "garbo",
+ "title": "The Spy Who Invented an Army",
+ "subtitle": "The true story of Juan Pujol García, agent Garbo, the double agent who fooled Hitler",
+ "hook": "He never set foot in Britain, yet he sent Hitler's spymasters detailed reports from London — and invented twenty-seven spies who never existed.",
+ "era": "1940s World War II Lisbon, London and Normandy",
+ "img_negative": "swastikas, Nazi symbols, gore, faces in close-up, modern objects",
+ "cover_prompt": "a 1940s writing desk at night by a window over a blacked-out city, a typewriter, stacks of handwritten letters, a radio set with glowing valves, a fedora hat on the chair, cinematic shadows",
+ "sources": [
+  "Wikipedia: Juan Pujol García (and the MI5 histories it cites)"
+ ],
+ "names": {
+  "fr": "Juan Pujol García, Garbo, Alaric, Arabal, Lisbonne, Madrid, Londres, le MI5, le MI6, Tomás Harris, Desmond Bristow, la Normandie, le Pas-de-Calais, Hitler, la Croix de fer, Angola, Venezuela, Nigel West",
+  "es": "Juan Pujol García, Garbo, Alaric, Arabal, Lisboa, Madrid, Londres, el MI5, el MI6, Tomás Harris, Desmond Bristow, Normandía, el Paso de Calais, Hitler, la Cruz de Hierro, Angola, Venezuela, Nigel West",
+  "ar": "خوان بويول غارسيا، غاربو، ألاريك، أرابال، لشبونة، مدريد، لندن، جهاز MI5، جهاز MI6، توماس هاريس، ديزموند بريستو، نورماندي، باد كاليه، هتلر، الصليب الحديدي، أنغولا، فنزويلا، نايجل ويست"
+ },
+ "facts": "VERIFIED FACT SHEET — The Spy Who Invented an Army (use ONLY these facts; do not add others)\nSource: Wikipedia: Juan Pujol García (and the MI5 histories it cites).\n1. Juan Pujol García was born in Barcelona on 14 February 1912. After the Spanish Civil War he developed a loathing of totalitarianism and decided to spy for Britain to do something 'for the good of humanity'. The British Embassy in Madrid rejected his offer.\n2. Undeterred, he created a false identity as a fanatically pro-Nazi Spanish government official who could travel to London, and became a German agent. The Germans told him to go to Britain and recruit more agents. He even obtained a fake Spanish diplomatic passport by fooling a printer.\n3. Instead he moved to Lisbon and invented reports that appeared to come from London, using a tourist guide to Britain, reference books and magazines from the Lisbon Public Library, train timetables and cinema newsreels.\n4. Because he had never visited Britain he made mistakes, such as writing that a contact in Glasgow 'would do anything for a litre of wine' — not knowing the British did not use litres. He began inventing sub-agents who could be blamed for errors, such as a Liverpool agent who fell ill just before a major fleet movement.\n5. The British noticed that someone was misleading the Germans after the German navy wasted resources hunting a convoy that did not exist, reported by Pujol. In February 1942 he or his wife (accounts differ) contacted the Americans in Lisbon. He was moved to Britain on 24 April 1942.\n6. In Britain the MI5 officer Tomás Harris, a fluent Spanish speaker, became his handler. The British gave him the code name Garbo; the Germans called him Alaric and his network 'Arabal'. Together Harris and Pujol wrote 315 letters, averaging 2,000 words each, to a post-office box in Lisbon. In 1943 they invented a radio operator for faster messages.\n7. Eventually the Germans were funding a network of 27 agents — all fictitious.\n8. To keep his credibility, the British let Garbo warn the Germans about the Normandy invasion, but too late to matter. German radio operators were asked to listen through the night of 5/6 June 1944. When the call was made at 3 am, no reply came until 8 am. Garbo complained: 'I cannot accept excuses or negligence. Were it not for my ideals I would abandon the work.'\n9. On 9 June 1944, three days after D-Day, Garbo sent a message that was passed to Hitler and the German High Command, describing 75 divisions in Britain when there were only about 50, and supporting the fiction of a First US Army Group under General Patton. This helped persuade the Germans that the main attack would come at the Pas de Calais, so they kept large forces, including the Fifteenth Army, waiting there even after the invasion.\n10. As Alaric he received the Iron Cross Second Class on 29 July 1944, an award that required Hitler's personal authorisation; it was presented by radio. He later became a Member of the Order of the British Empire, receiving decorations from both sides of the war.\n11. After the war, with the help of MI5, he went to Angola and faked his death from malaria in 1949. He moved to Venezuela, where he lived in relative anonymity running a bookstore and gift shop.\n12. In 1984 the writer Rupert Allason (pen name Nigel West) tracked him down. Pujol met Prince Philip at Buckingham Palace and, on the 40th anniversary of D-Day, 6 June 1984, visited the beaches of Normandy to pay his respects to the dead. He died on 10 October 1988 and is buried in Choroní, Venezuela, by the Caribbean Sea.",
+ "plan": [
+  {
+   "title": "No Thank You",
+   "beats": "Madrid, 1941: a young Spaniard who hates tyranny offers to spy for Britain and is turned away; so he decides to become a German spy instead (facts 1-2).",
+   "facts": [
+    1,
+    2
+   ],
+   "image": "a 1940s Madrid street at dusk outside a grand embassy building with closed iron gates, a lone man's silhouette in a hat walking away, long shadows"
+  },
+  {
+   "title": "London, From Lisbon",
+   "beats": "The Lisbon library, the tourist guide, the newsreels; reports from a city he has never seen; the litre of wine (facts 3-4).",
+   "facts": [
+    3,
+    4
+   ],
+   "image": "a 1940s Lisbon public library reading room, a travel guidebook and a map of Britain open on a table, train timetables, warm afternoon light"
+  },
+  {
+   "title": "The Convoy That Never Was",
+   "beats": "The German navy hunts a phantom convoy; the British realise who is behind it; Lisbon 1942, the move to Britain (fact 5).",
+   "facts": [
+    5
+   ],
+   "image": "a grey Atlantic sea under storm clouds, empty horizon, a German warship's searchlight sweeping the water at night, no swastikas"
+  },
+  {
+   "title": "Twenty-Seven Ghosts",
+   "beats": "Tomás Harris; the code names Garbo and Alaric; 315 letters; the invented radio operator; 27 paid agents who do not exist (facts 6-7).",
+   "facts": [
+    6,
+    7
+   ],
+   "image": "a wartime London office at night, two chairs at a desk covered in handwritten letters and a radio transmitter, a wall chart with 27 pinned name cards, blackout curtains"
+  },
+  {
+   "title": "The Night Before",
+   "beats": "The night of 5/6 June 1944: the 3 am call, silence until 8 am, the furious complaint that made him more trusted (fact 8).",
+   "facts": [
+    8
+   ],
+   "image": "a 1940s radio transmitter glowing in a dark room at 3 am, a wall clock, headphones on the desk, rain on the window"
+  },
+  {
+   "title": "The Real Invasion Is Still Coming",
+   "beats": "9 June: the message to Hitler; 75 divisions and Patton's phantom army; the Fifteenth Army waits at Calais; the Iron Cross by radio and the MBE (facts 9-10).",
+   "facts": [
+    9,
+    10
+   ],
+   "image": "empty white cliffs and beaches of the Pas de Calais at dawn, coastal guns pointing at an empty sea, mist, no people"
+  },
+  {
+   "title": "Death in Angola",
+   "beats": "The faked death in 1949; a bookshop in Venezuela; found in 1984; Normandy beaches on the 40th anniversary; Choroní (facts 11-12).",
+   "facts": [
+    11,
+    12
+   ],
+   "image": "a quiet Normandy beach at sunrise with an old man's silhouette standing alone at the water's edge, gentle waves, soft golden light"
+  }
+ ],
+ "seed": 3200
+}
