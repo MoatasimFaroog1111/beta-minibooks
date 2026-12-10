@@ -1,0 +1,288 @@
+{
+ "slug": "voynich",
+ "reviewer": "Claude (editorial review)",
+ "fixes": [
+  {
+   "lang": "fr",
+   "where": "title",
+   "from": "Le Livre Que Personne Ne Peut Lire",
+   "to": "Le livre que personne ne sait lire"
+  },
+  {
+   "lang": "fr",
+   "where": 1,
+   "from": "C’était petit,",
+   "to": "Il était petit,"
+  },
+  {
+   "lang": "fr",
+   "where": 1,
+   "from": "un « Sphynx », un énigme",
+   "to": "un « Sphynx », une énigme"
+  },
+  {
+   "lang": "fr",
+   "where": 1,
+   "from": "Baresch recopia quelques pages d'exemples",
+   "to": "Baresch recopia quelques pages en guise d'échantillons"
+  },
+  {
+   "lang": "fr",
+   "where": 2,
+   "from": "sa Sphinge",
+   "to": "son Sphinx"
+  },
+  {
+   "lang": "fr",
+   "where": 2,
+   "from": "la vie précoce du livre",
+   "to": "les débuts de l’histoire du livre"
+  },
+  {
+   "lang": "fr",
+   "where": 2,
+   "from": "« un labeur inébranlable »",
+   "to": "« un labeur infatigable »"
+  },
+  {
+   "lang": "fr",
+   "where": 2,
+   "from": "« de telles Sphynxes n'obéissent qu'à leur maître, Kircher »",
+   "to": "« de tels Sphinx n'obéissent à personne d'autre qu'à leur maître, Kircher »"
+  },
+  {
+   "lang": "fr",
+   "where": 2,
+   "from": "rempli son cour",
+   "to": "rempli sa cour"
+  },
+  {
+   "lang": "fr",
+   "where": 3,
+   "from": "Pages d'Enfer",
+   "to": "Des pages venues de nulle part"
+  },
+  {
+   "lang": "fr",
+   "where": 3,
+   "from": "est pleinement dédiée",
+   "to": "est entièrement consacrée"
+  },
+  {
+   "lang": "fr",
+   "where": 3,
+   "from": "La Sphinge garda le silence.",
+   "to": "Le Sphinx garda le silence."
+  },
+  {
+   "lang": "fr",
+   "where": 4,
+   "from": "le cachet de bibliothèque",
+   "to": "l’ex-libris"
+  },
+  {
+   "lang": "fr",
+   "where": 6,
+   "from": "Fausse ou Trésor ?",
+   "to": "Faux ou trésor ?"
+  },
+  {
+   "lang": "fr",
+   "where": 6,
+   "from": "Peut-être n’avait-elle jamais eu de sens.",
+   "to": "Peut-être n’avait-il jamais eu de sens."
+  },
+  {
+   "lang": "fr",
+   "where": 6,
+   "from": "Un antiquaire spécialisé dans les livres rares",
+   "to": "Un marchand de livres rares"
+  },
+  {
+   "lang": "fr",
+   "where": 6,
+   "from": "ce datage",
+   "to": "cette datation"
+  },
+  {
+   "lang": "fr",
+   "where": 7,
+   "from": "Elle léguait le manuscrit",
+   "to": "Elle légua le manuscrit"
+  },
+  {
+   "lang": "fr",
+   "where": 7,
+   "from": "à un antiquaire spécialisé, Hans P. Kraus",
+   "to": "à un marchand de livres rares, Hans P. Kraus"
+  },
+  {
+   "lang": "fr",
+   "where": 7,
+   "from": "*The Gadfly*",
+   "to": "Le Taon (The Gadfly)"
+  },
+  {
+   "lang": "fr",
+   "where": 7,
+   "from": "à des décodeurs pendant la guerre",
+   "to": "aux décrypteurs des deux guerres"
+  },
+  {
+   "lang": "es",
+   "where": 1,
+   "from": "ocupaba espacio de forma «inútil» en su biblioteca",
+   "to": "«ocupaba inútilmente espacio» en su biblioteca"
+  },
+  {
+   "lang": "es",
+   "where": 1,
+   "from": "Pero no se desprendió de él.",
+   "to": "Pero no se dio por vencido."
+  },
+  {
+   "lang": "es",
+   "where": 1,
+   "from": "escribió a Roma, dirigido a uno",
+   "to": "escribió a Roma, a uno"
+  },
+  {
+   "lang": "es",
+   "where": 2,
+   "from": "su Sfinge",
+   "to": "su Esfinge"
+  },
+  {
+   "lang": "es",
+   "where": 2,
+   "from": "la Universidad de Carlos",
+   "to": "la Universidad Carolina"
+  },
+  {
+   "lang": "es",
+   "where": 2,
+   "from": "“sphinxes como estas obedecen a nadie más que a su maestro, Kircher”",
+   "to": "“esfinges como estas no obedecen a nadie más que a su amo, Kircher”"
+  },
+  {
+   "lang": "es",
+   "where": 2,
+   "from": "Si alguna de aquella historia era cierta",
+   "to": "Si algo de aquella historia era cierto"
+  },
+  {
+   "lang": "es",
+   "where": 3,
+   "from": "Contiene unos 38 000 palabras",
+   "to": "Contiene unas 38 000 palabras"
+  },
+  {
+   "lang": "es",
+   "where": 3,
+   "from": "libros herbales",
+   "to": "herbarios"
+  },
+  {
+   "lang": "es",
+   "where": 3,
+   "from": "así como con figuras de los signos zodiacales que solían mostrar con frecuencia",
+   "to": "así como de figuras de los signos zodiacales que mostraban con frecuencia"
+  },
+  {
+   "lang": "es",
+   "where": 3,
+   "from": "Pero nadie ha logrado demostrar que pueda leerse una sola línea.",
+   "to": "Pero nadie ha logrado demostrar que sabe leer una sola línea."
+  },
+  {
+   "lang": "es",
+   "where": 4,
+   "from": "La Villa de los Sueños",
+   "to": "La Villa Mondragone"
+  },
+  {
+   "lang": "es",
+   "where": 4,
+   "from": "la exlibris",
+   "to": "el exlibris"
+  },
+  {
+   "lang": "es",
+   "where": 5,
+   "from": "Los que rompieron el código",
+   "to": "Los descifradores"
+  },
+  {
+   "lang": "es",
+   "where": 5,
+   "from": "El primer hombre en anunciar",
+   "to": "El primero en anunciar"
+  },
+  {
+   "lang": "es",
+   "where": 5,
+   "from": "pequeños «marcados»",
+   "to": "pequeñas «marcas»"
+  },
+  {
+   "lang": "es",
+   "where": 5,
+   "from": "Entonces le tocó el turno a los profesionales.",
+   "to": "Entonces les tocó el turno a los profesionales."
+  },
+  {
+   "lang": "es",
+   "where": 6,
+   "from": "Falsedad o Tesoro?",
+   "to": "¿Falsificación o tesoro?"
+  },
+  {
+   "lang": "es",
+   "where": 6,
+   "from": "sabría exactamente cómo forjar uno",
+   "to": "sabría exactamente cómo falsificar uno"
+  },
+  {
+   "lang": "es",
+   "where": 6,
+   "from": "El pergaminado era medieval",
+   "to": "El pergamino era medieval"
+  },
+  {
+   "lang": "es",
+   "where": 6,
+   "from": "Juntos con la carta",
+   "to": "Junto con la carta"
+  },
+  {
+   "lang": "es",
+   "where": 6,
+   "from": "es ampliamente considerada como prueba concluyente de que el manuscrito no es una falsificación moderna de Voynich",
+   "to": "se considera ampliamente que descarta una falsificación moderna de Voynich"
+  },
+  {
+   "lang": "es",
+   "where": 7,
+   "from": "Paso a su viuda",
+   "to": "Pasó a su viuda"
+  },
+  {
+   "lang": "es",
+   "where": 7,
+   "from": "*The Gadfly*",
+   "to": "El tábano (The Gadfly)"
+  },
+  {
+   "lang": "es",
+   "where": 7,
+   "from": "en cualquier hora",
+   "to": "a cualquier hora"
+  },
+  {
+   "lang": "es",
+   "where": 7,
+   "from": "descifradores de códigos durante la guerra",
+   "to": "descifradores de las dos guerras mundiales"
+  }
+ ]
+}
