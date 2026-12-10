@@ -1,0 +1,5 @@
+{
+ "model": "stabilityai/stable-diffusion-xl-base-1.0",
+ "license": "CreativeML OpenRAIL++-M (commercial use permitted)",
+ "upscaler": "Real-ESRGAN x4plus (BSD-3)"
+}

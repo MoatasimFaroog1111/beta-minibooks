@@ -1,0 +1,258 @@
+{
+ "slug": "db-cooper",
+ "langs": [
+  "fr",
+  "es",
+  "ar"
+ ],
+ "reviewer": "Claude (editorial review)",
+ "images": "cover, ch1, ch7 regenerated and approved",
+ "edits": [
+  {
+   "lang": "fr",
+   "chapter": 0,
+   "before": "La veille de la Saint-Thomas en 1971",
+   "after": "La veille de Thanksgiving 1971"
+  },
+  {
+   "lang": "fr",
+   "chapter": 1,
+   "before": "la veille de l’Action de grâce",
+   "after": "la veille de Thanksgiving"
+  },
+  {
+   "lang": "fr",
+   "chapter": 1,
+   "before": "un billet aller pour le vol 305, courte escale de trente minutes",
+   "after": "un aller simple pour le vol 305, un saut de trente minutes"
+  },
+  {
+   "lang": "fr",
+   "chapter": 1,
+   "before": "une 7-Up",
+   "after": "du 7-Up"
+  },
+  {
+   "lang": "fr",
+   "chapter": 2,
+   "before": "J'ai une bombe.",
+   "after": "J'ai une bombe. »"
+  },
+  {
+   "lang": "fr",
+   "chapter": 2,
+   "before": "je veux que vous vous assuriez à côté de moi.",
+   "after": "je veux que vous vous asseyiez à côté de moi. »"
+  },
+  {
+   "lang": "fr",
+   "chapter": 2,
+   "before": "la mallette noire",
+   "after": "l’attaché-case noir"
+  },
+  {
+   "lang": "fr",
+   "chapter": 3,
+   "before": "Il voulait quatre parapentes.",
+   "after": "Il voulait quatre parachutes."
+  },
+  {
+   "lang": "fr",
+   "chapter": 3,
+   "before": "Quatre parapentes, pas un seul.",
+   "after": "Quatre parachutes, pas un seul."
+  },
+  {
+   "lang": "fr",
+   "chapter": 3,
+   "before": "la base aérienne de l’armée de l’Air de McChord",
+   "after": "la base aérienne de McChord"
+  },
+  {
+   "lang": "fr",
+   "chapter": 4,
+   "before": "jusqu’à l’allée pour le remettre à l’homme",
+   "after": "dans l’allée jusqu’à l’homme"
+  },
+  {
+   "lang": "fr",
+   "chapter": 4,
+   "before": "nombreux parmi eux n’ayant encore pleinement saisi ce qui s’était produit",
+   "after": "beaucoup commençant à peine à comprendre ce qui s’était produit"
+  },
+  {
+   "lang": "fr",
+   "chapter": 5,
+   "before": "la valise pleine d’argent",
+   "after": "le sac d’argent"
+  },
+  {
+   "lang": "fr",
+   "chapter": 5,
+   "before": "les marches arrières de l’appareil, celles situées à l’arrière du Boeing, avaient été dépliées",
+   "after": "l’escalier arrière de l’appareil avait été abaissé"
+  },
+  {
+   "lang": "fr",
+   "chapter": 5,
+   "before": "au sud-ouest du Washington",
+   "after": "au sud-ouest de l’État de Washington"
+  },
+  {
+   "lang": "fr",
+   "chapter": 5,
+   "before": "À peu près 20 h 13",
+   "after": "Vers 20 h 13"
+  },
+  {
+   "lang": "fr",
+   "chapter": 5,
+   "before": "les secouristes",
+   "after": "les enquêteurs"
+  },
+  {
+   "lang": "fr",
+   "chapter": 6,
+   "before": "la cravate boutonnée de Cooper",
+   "after": "la cravate à clip de Cooper"
+  },
+  {
+   "lang": "fr",
+   "chapter": 6,
+   "before": "dans l'obscurité glaciale d'une forêt?",
+   "after": "dans l'obscurité glaciale d'une forêt ?"
+  },
+  {
+   "lang": "fr",
+   "chapter": 6,
+   "before": "Est-il mort dans les arbres?",
+   "after": "Est-il mort dans les arbres ?"
+  },
+  {
+   "lang": "fr",
+   "chapter": 6,
+   "before": "sous un autre nom?",
+   "after": "sous un autre nom ?"
+  },
+  {
+   "lang": "fr",
+   "chapter": 7,
+   "before": "Il demeure le seul cas documenté d'hijacking aérien non résolu",
+   "after": "L'affaire demeure le seul cas documenté de piraterie aérienne non résolu"
+  },
+  {
+   "lang": "fr",
+   "chapter": 7,
+   "before": "entrainèrent",
+   "after": "entraînèrent"
+  },
+  {
+   "lang": "fr",
+   "chapter": 7,
+   "before": "demeure encore dans l'ombre",
+   "after": "demeurent encore dans l'ombre"
+  },
+  {
+   "lang": "fr",
+   "chapter": 1,
+   "before": "Billet aller-simple",
+   "after": "Un aller simple"
+  },
+  {
+   "lang": "es",
+   "chapter": 0,
+   "before": "Saltó al Noche",
+   "after": "Saltó a la Noche"
+  },
+  {
+   "lang": "es",
+   "chapter": 1,
+   "before": "Tenía unos cuarenta y cinco años, cabello oscuro",
+   "after": "Rondaba los cuarenta y cinco años y tenía el cabello oscuro"
+  },
+  {
+   "lang": "es",
+   "chapter": 1,
+   "before": "sostenía una carpeta negra",
+   "after": "llevaba un maletín negro"
+  },
+  {
+   "lang": "es",
+   "chapter": 1,
+   "before": "Se abordó al Boeing 727",
+   "after": "Subió al Boeing 727"
+  },
+  {
+   "lang": "es",
+   "chapter": 2,
+   "before": "lo guardó en su bolso",
+   "after": "la guardó en su bolso"
+  },
+  {
+   "lang": "es",
+   "chapter": 2,
+   "before": "la maleta negra",
+   "after": "el maletín negro"
+  },
+  {
+   "lang": "es",
+   "chapter": 3,
+   "before": "Le pareció bastante amable",
+   "after": "Parecía bastante amable"
+  },
+  {
+   "lang": "es",
+   "chapter": 3,
+   "before": "había hecho sus tareas",
+   "after": "había hecho los deberes"
+  },
+  {
+   "lang": "es",
+   "chapter": 5,
+   "before": "Echó el cerrojo tras de sí.",
+   "after": "Cerró la puerta tras de sí."
+  },
+  {
+   "lang": "es",
+   "chapter": 5,
+   "before": "Fue la última persona conocida que vio a D. B. Cooper.",
+   "after": "Fue la última persona de la que se sabe que lo vio."
+  },
+  {
+   "lang": "es",
+   "chapter": 5,
+   "before": "Aproximadamente las 8:00 p.m.",
+   "after": "Hacia las 8:00 p. m."
+  },
+  {
+   "lang": "es",
+   "chapter": 5,
+   "before": "las escaleras traseras del avión, los peldaños ubicados en la parte posterior, habían sido bajadas",
+   "after": "la escalerilla trasera del avión había sido bajada"
+  },
+  {
+   "lang": "es",
+   "chapter": 7,
+   "before": "estaba arando la arena",
+   "after": "estaba rastrillando la arena"
+  },
+  {
+   "lang": "es",
+   "chapter": 7,
+   "before": "La hallazgo",
+   "after": "El hallazgo"
+  },
+  {
+   "lang": "es",
+   "chapter": 7,
+   "before": "Permanece como el único caso",
+   "after": "Sigue siendo el único caso"
+  },
+  {
+   "lang": "ar",
+   "chapter": "all",
+   "before": "ALLaM translation (title replaced by story text, duplicated ch4 paragraph, missing parachute instructions, wrong times 6:64/8:20/11:12, \"balloons\", \"abandoned hut\", seat 18-A, alcohol brand named)",
+   "after": "full editorial rewrite from approved English, Arabic-reader rule applied (generic \"drink\")"
+  }
+ ]
+}
