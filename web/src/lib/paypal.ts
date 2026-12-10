@@ -1,20 +1,24 @@
-const BASE = process.env.PAYPAL_ENV === "live" ? "https://api-m.paypal.com" : "https://api-m.sandbox.paypal.com";
+// Read at request time (Workers populate env per request) and trim stray spaces/newlines pasted with the values.
+const env = (k: string) => (process.env[k] ?? "").trim().replace(/^["']|["']$/g, "");
+export const paypalMode = () => (env("PAYPAL_ENV").toLowerCase() === "live" ? "live" : "sandbox");
+const base = () => (paypalMode() === "live" ? "https://api-m.paypal.com" : "https://api-m.sandbox.paypal.com");
+export const paypalClientId = () => env("PAYPAL_CLIENT_ID") || env("NEXT_PUBLIC_PAYPAL_CLIENT_ID");
 
-async function accessToken() {
-  const id = process.env.PAYPAL_CLIENT_ID || process.env.NEXT_PUBLIC_PAYPAL_CLIENT_ID, sec = process.env.PAYPAL_CLIENT_SECRET;
+export async function accessToken() {
+  const id = paypalClientId(), sec = env("PAYPAL_CLIENT_SECRET");
   if (!id || !sec) throw new Error("PayPal credentials missing");
-  const r = await fetch(`${BASE}/v1/oauth2/token`, {
+  const r = await fetch(`${base()}/v1/oauth2/token`, {
     method: "POST",
     headers: { Authorization: `Basic ${Buffer.from(`${id}:${sec}`).toString("base64")}`, "Content-Type": "application/x-www-form-urlencoded" },
     body: "grant_type=client_credentials", cache: "no-store",
   });
-  if (!r.ok) throw new Error(`PayPal auth failed ${r.status}`);
+  if (!r.ok) throw new Error(`PayPal auth failed ${r.status} (${paypalMode()})`);
   return (await r.json()).access_token as string;
 }
 
 export async function createOrder(slug: string, lang: string, title: string, price: string) {
   const t = await accessToken();
-  const r = await fetch(`${BASE}/v2/checkout/orders`, {
+  const r = await fetch(`${base()}/v2/checkout/orders`, {
     method: "POST",
     headers: { Authorization: `Bearer ${t}`, "Content-Type": "application/json", "PayPal-Request-Id": crypto.randomUUID() },
     body: JSON.stringify({
@@ -37,12 +41,12 @@ export type Capture = { ok: boolean; slug?: string; orderId: string; amount?: st
 export async function captureOrder(orderId: string, expectedPrice: string): Promise<Capture> {
   if (!/^[A-Z0-9]{10,30}$/.test(orderId)) return { ok: false, orderId, reason: "bad order id" };
   const t = await accessToken();
-  let r = await fetch(`${BASE}/v2/checkout/orders/${orderId}/capture`, {
+  let r = await fetch(`${base()}/v2/checkout/orders/${orderId}/capture`, {
     method: "POST", headers: { Authorization: `Bearer ${t}`, "Content-Type": "application/json", "PayPal-Request-Id": `cap-${orderId}` },
   });
   let j = await r.json();
   if (!r.ok && j?.details?.[0]?.issue === "ORDER_ALREADY_CAPTURED") {
-    r = await fetch(`${BASE}/v2/checkout/orders/${orderId}`, { headers: { Authorization: `Bearer ${t}` } });
+    r = await fetch(`${base()}/v2/checkout/orders/${orderId}`, { headers: { Authorization: `Bearer ${t}` } });
     j = await r.json();
   }
   if (!r.ok) return { ok: false, orderId, reason: `capture ${r.status}` };
