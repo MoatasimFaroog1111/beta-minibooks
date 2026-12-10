@@ -1,0 +1,57 @@
+{
+ "title": "The Spy Who Invented an Army",
+ "subtitle": "The true story of Juan Pujol García, agent Garbo, the double agent who fooled Hitler",
+ "hook": "He sent Hitler's spymasters detailed reports from Britain before he had ever set foot there — and invented twenty-seven spies who never existed.",
+ "cover": "/books/garbo/cover.webp",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "No, Thank You",
+   "text": "Juan Pujol García was born in Barcelona on 14 February 1912. He lived through the Spanish Civil War, and he came out of it with a deep loathing of totalitarian rule, of any regime that crushed people beneath it.\n\nNow a new war was spreading across Europe. Pujol decided that he wanted to do something, in his own words, \"for the good of humanity.\" He would spy for Britain.\n\nHe went to the British Embassy in Madrid and offered his services. The answer was polite and firm. No, thank you.\n\nMost people would have stopped there. Pujol did not. If the British would not take him as a spy, he would make himself so valuable that they could not refuse. And the way to do that, he decided, was to go to work for the other side.",
+   "image": "/books/garbo/ch1.webp"
+  },
+  {
+   "n": 2,
+   "title": "London, From Lisbon",
+   "text": "Pujol invented a new self: a fanatically pro-Nazi Spanish government official who could travel to London. The German intelligence service believed him. They accepted him as their agent and gave him his mission: go to Britain and recruit more spies.\n\nHe even obtained a fake Spanish diplomatic passport, by fooling a printer into making it.\n\nBut Pujol did not go to Britain. He went to Lisbon, in neutral Portugal, and from there he began sending the Germans reports that appeared to come from London.\n\nHe had never been to Britain. So he built it from paper. He used a tourist guide to the country, reference books and magazines from the Lisbon Public Library, railway timetables and cinema newsreels. From these, he wrote a Britain detailed enough to convince the men in Berlin.",
+   "image": "/books/garbo/ch2.webp"
+  },
+  {
+   "n": 3,
+   "title": "A Litre of Wine",
+   "text": "A man describing a country he has never seen will make mistakes, and Pujol made them.\n\nIn one report he wrote that a contact in Glasgow \"would do anything for a litre of wine.\" He did not know that the British did not measure in litres. Somehow the Germans did not notice.\n\nTo protect himself, Pujol began inventing sub-agents, imaginary people who could be blamed when things went wrong. When he missed a major fleet movement, it was the fault of his agent in Liverpool, who had fallen ill just before it happened.\n\nMeanwhile, the British noticed something strange. The German navy had wasted its resources hunting a convoy that did not exist. Someone was feeding the Germans false information, and the British wanted to know who.",
+   "image": "/books/garbo/ch3.webp"
+  },
+  {
+   "n": 4,
+   "title": "Agent Garbo",
+   "text": "In February 1942, Pujol, or his wife (accounts differ), went to the Americans in Lisbon. This time, the British listened. On 24 April 1942, Pujol was brought to Britain.\n\nHis handler there was an MI5 officer named Tomás Harris, who spoke fluent Spanish. The British gave Pujol a code name: Garbo. The Germans had their own name for him, Alaric, and they called his network \"Arabal.\"\n\nTogether, Harris and Pujol wrote 315 letters to a post-office box in Lisbon, each averaging around 2,000 words. They were long, rich and full of detail, and every one of them was a lie built to sound like the truth. In 1943 they invented a radio operator so that messages could travel faster.\n\nIn the end, the Germans were paying for a network of twenty-seven agents. Every single one of them was fictional.",
+   "image": "/books/garbo/ch4.webp"
+  },
+  {
+   "n": 5,
+   "title": "The Night of the Invasion",
+   "text": "By 1944 the Allies were preparing to invade France. To keep Garbo's credibility, the British let him warn the Germans that the landings in Normandy were coming, but too late for the warning to change anything.\n\nGerman radio operators had been told to listen through the night of 5 to 6 June 1944. At 3 am, Garbo's message was sent. No reply came. The Germans did not answer until 8 am.\n\nGarbo was furious, or pretended to be. \"I cannot accept excuses or negligence,\" he complained. \"Were it not for my ideals I would abandon the work.\"\n\nTo the Germans, it looked as if their best agent had tried to save them and they had failed him. His standing had never been higher. And that was exactly what the British needed for what came next.",
+   "image": "/books/garbo/ch5.webp"
+  },
+  {
+   "n": 6,
+   "title": "The Second Invasion",
+   "text": "On 9 June 1944, three days after D-Day, Garbo sent his most important message. It was passed all the way to Hitler and the German High Command.\n\nIt described 75 divisions in Britain, when there were only about 50. And it supported the great fiction of the war: a First US Army Group under General Patton, waiting to strike. Normandy, the message suggested, was only the beginning. The main attack would come at the Pas de Calais.\n\nThe Germans believed it. They kept large forces, including the Fifteenth Army, waiting at the Pas de Calais even after the invasion had begun, for an attack that never came.\n\nOn 29 July 1944, the Germans awarded Alaric the Iron Cross Second Class, an honour that required Hitler's personal authorisation. It was presented by radio. The British later made him a Member of the Order of the British Empire. Juan Pujol García had been decorated by both sides of the war.",
+   "image": "/books/garbo/ch6.webp"
+  },
+  {
+   "n": 7,
+   "title": "The Man Who Disappeared",
+   "text": "After the war, Pujol had one more deception to perform. With the help of MI5, he went to Angola, and in 1949 he faked his own death from malaria.\n\nHe moved to Venezuela, where he lived in relative anonymity, running a bookstore and gift shop. For decades, almost no one knew that the quiet shopkeeper had helped to change the course of the war.\n\nIn 1984, the writer Rupert Allason, who wrote as Nigel West, tracked him down. Pujol came back into the light. He met Prince Philip at Buckingham Palace. And on 6 June 1984, the fortieth anniversary of D-Day, he visited the beaches of Normandy to pay his respects to the dead.\n\nJuan Pujol García died on 10 October 1988. He is buried in Choroní, Venezuela, by the Caribbean Sea: the spy who invented an army, and who helped real armies win.",
+   "image": "/books/garbo/ch7.webp"
+  }
+ ],
+ "provenance": {
+  "author_model": "Qwen/Qwen3-32B (Apache-2.0)",
+  "translation_model": null,
+  "images": "SDXL base 1.0 (OpenRAIL++)",
+  "factsheet": "factory/specs/garbo.json",
+  "editor": "editorial review, see editorial/garbo-en.json"
+ }
+}

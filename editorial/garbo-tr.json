@@ -1,0 +1,179 @@
+{
+ "slug": "garbo",
+ "langs": [
+  "fr",
+  "es",
+  "ar"
+ ],
+ "reviewer": "Claude (editorial review)",
+ "edits": [
+  {
+   "lang": "fr",
+   "chapter": 0,
+   "before": "qui a brouillé Hitler",
+   "after": "qui a berné Hitler"
+  },
+  {
+   "lang": "fr",
+   "chapter": 1,
+   "before": "en tant que espion",
+   "after": "comme espion"
+  },
+  {
+   "lang": "fr",
+   "chapter": 2,
+   "before": "Il avait été accepté comme leur agent et lui avait été confiée sa mission",
+   "after": "Il l’accepta comme agent et lui confia sa mission"
+  },
+  {
+   "lang": "fr",
+   "chapter": 2,
+   "before": "Le service allemand de renseignement l’avait cru.",
+   "after": "Le service de renseignement allemand le crut."
+  },
+  {
+   "lang": "fr",
+   "chapter": 2,
+   "before": "Juan Pujol García avait inventé",
+   "after": "Pujol s’inventa"
+  },
+  {
+   "lang": "fr",
+   "chapter": 2,
+   "before": "et d'Arabal, il commença",
+   "after": "et de là, il commença"
+  },
+  {
+   "lang": "fr",
+   "chapter": 2,
+   "before": "du réseau public de Lisbonne",
+   "after": "de la bibliothèque publique de Lisbonne"
+  },
+  {
+   "lang": "fr",
+   "chapter": 3,
+   "before": "une escorte qui n'existait pas",
+   "after": "un convoi qui n'existait pas"
+  },
+  {
+   "lang": "fr",
+   "chapter": 5,
+   "before": "D'ici 1944",
+   "after": "En 1944"
+  },
+  {
+   "lang": "fr",
+   "chapter": 5,
+   "before": "j’abandonnerais le travail.",
+   "after": "j’abandonnerais le travail. »"
+  },
+  {
+   "lang": "fr",
+   "chapter": 5,
+   "before": "qu'ils l'avaient trahi",
+   "after": "qu'ils l'avaient laissé tomber"
+  },
+  {
+   "lang": "fr",
+   "chapter": 6,
+   "before": "un groupe d'armées américaines sous le commandement du général Patton, prêtes à frapper",
+   "after": "le Premier groupe d'armées américain du général Patton, prêt à frapper"
+  },
+  {
+   "lang": "fr",
+   "chapter": 6,
+   "before": "dont l’Armée quinzième",
+   "after": "dont la XVe armée"
+  },
+  {
+   "lang": "fr",
+   "chapter": 6,
+   "before": "Les Allemands y croyaient.",
+   "after": "Les Allemands y crurent."
+  },
+  {
+   "lang": "fr",
+   "chapter": 7,
+   "before": "encore un mensonge à perpétuer",
+   "after": "encore une mise en scène à réussir"
+  },
+  {
+   "lang": "fr",
+   "chapter": 7,
+   "before": "Il repose au cimetière de Choroní, en Venezuela",
+   "after": "Il repose à Choroní, au Venezuela"
+  },
+  {
+   "lang": "es",
+   "chapter": 3,
+   "before": "una escuadra que no existía",
+   "after": "un convoy que no existía"
+  },
+  {
+   "lang": "es",
+   "chapter": 4,
+   "before": "Su contactor allí",
+   "after": "Su oficial de enlace allí"
+  },
+  {
+   "lang": "es",
+   "chapter": 4,
+   "before": "fue llevado a Inglaterra",
+   "after": "fue llevado a Gran Bretaña"
+  },
+  {
+   "lang": "es",
+   "chapter": 5,
+   "before": "ellos lo habían fallado",
+   "after": "ellos le habían fallado"
+  },
+  {
+   "lang": "es",
+   "chapter": 6,
+   "before": "un Grupo de Ejércitos Americano bajo el mando del general Patton",
+   "after": "el Primer Grupo de Ejércitos de Estados Unidos, al mando del general Patton"
+  },
+  {
+   "lang": "es",
+   "chapter": 6,
+   "before": "la Normandía",
+   "after": "Normandía"
+  },
+  {
+   "lang": "es",
+   "chapter": 6,
+   "before": "la Quinceava Armada",
+   "after": "el XV Ejército"
+  },
+  {
+   "lang": "es",
+   "chapter": 6,
+   "before": "Fue entregado por radio",
+   "after": "Le fue entregada por radio"
+  },
+  {
+   "lang": "es",
+   "chapter": 6,
+   "before": "miembro del Orden",
+   "after": "miembro de la Orden"
+  },
+  {
+   "lang": "es",
+   "chapter": 7,
+   "before": "una mentira más por encabezar",
+   "after": "un engaño más por montar"
+  },
+  {
+   "lang": "es",
+   "chapter": 7,
+   "before": "anónimidad",
+   "after": "anonimato"
+  },
+  {
+   "lang": "ar",
+   "chapter": "all",
+   "before": "ALLaM translation",
+   "after": "editorial Arabic edition written from approved English; \"litre of wine\" → \"لتر من الشراب\" per Arabic-reader rule"
+  }
+ ]
+}
