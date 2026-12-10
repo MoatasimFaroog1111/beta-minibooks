@@ -1,0 +1,401 @@
+{
+ "slug": "mary-celeste",
+ "langs": [
+  "fr",
+  "es",
+  "ar"
+ ],
+ "reviewer": "Claude (editorial review)",
+ "edits": [
+  {
+   "lang": "fr",
+   "chapter": 1,
+   "before": "Jolie Coupe",
+   "after": "En parfait état"
+  },
+  {
+   "lang": "fr",
+   "chapter": 1,
+   "before": "son coque",
+   "after": "sa coque"
+  },
+  {
+   "lang": "fr",
+   "chapter": 1,
+   "before": "dans la baie de Gaspé",
+   "after": "en Nouvelle-Écosse"
+  },
+  {
+   "lang": "fr",
+   "chapter": 1,
+   "before": "une solide brigue",
+   "after": "un solide brick-goélette"
+  },
+  {
+   "lang": "fr",
+   "chapter": 1,
+   "before": "une excellente traversée.",
+   "after": "une excellente traversée. »"
+  },
+  {
+   "lang": "fr",
+   "chapter": 2,
+   "before": "une autre brise de New York prit la même route",
+   "after": "un autre brick-goélette quitta New York sur une route semblable"
+  },
+  {
+   "lang": "fr",
+   "chapter": 2,
+   "before": "se recroiseront au milieu de l'océan, d'une manière dont aucun marin ne s'oubliera jamais",
+   "after": "se croiseraient de nouveau au milieu de l'océan, d'une manière qu'aucun marin n'oublierait jamais"
+  },
+  {
+   "lang": "fr",
+   "chapter": 3,
+   "before": "l'homme d'équipage de la Dei Gratia",
+   "after": "la vigie de la Dei Gratia"
+  },
+  {
+   "lang": "fr",
+   "chapter": 3,
+   "before": "le second maître",
+   "after": "le lieutenant"
+  },
+  {
+   "lang": "fr",
+   "chapter": 3,
+   "before": "pagayèrent",
+   "after": "ramèrent"
+  },
+  {
+   "lang": "fr",
+   "chapter": 4,
+   "before": "environ un mètre de trente centimètres d’eau",
+   "after": "un peu plus d’un mètre d’eau"
+  },
+  {
+   "lang": "fr",
+   "chapter": 5,
+   "before": "Quelque part aux Açores donc",
+   "after": "Quelque part près des Açores"
+  },
+  {
+   "lang": "fr",
+   "chapter": 5,
+   "before": "centaines de miles",
+   "after": "centaines de milles"
+  },
+  {
+   "lang": "fr",
+   "chapter": 6,
+   "before": "amena le *Mary Celeste*",
+   "after": "amena la *Mary Celeste*"
+  },
+  {
+   "lang": "fr",
+   "chapter": 6,
+   "before": "Le personnel avait-il fait une mutinerie ?",
+   "after": "L’équipage s’était-il mutiné ?"
+  },
+  {
+   "lang": "fr",
+   "chapter": 7,
+   "before": "La Vieille Embarcation Vide",
+   "after": "La chaloupe vide"
+  },
+  {
+   "lang": "fr",
+   "chapter": 7,
+   "before": "peut-être après un coup de vent ou un tourbillon marin",
+   "after": "peut-être après une trombe marine"
+  },
+  {
+   "lang": "fr",
+   "chapter": 7,
+   "before": "auraient effrayé l’équipage jusqu’à le jeter dans la embarcation",
+   "after": "auraient effrayé l’équipage et l’auraient poussé vers l’embarcation"
+  },
+  {
+   "lang": "fr",
+   "chapter": 7,
+   "before": "pouvait laisser aucune",
+   "after": "pouvait ne laisser aucune"
+  },
+  {
+   "lang": "fr",
+   "chapter": 7,
+   "before": "un escroquerie",
+   "after": "une escroquerie"
+  },
+  {
+   "lang": "es",
+   "chapter": 1,
+   "before": "Herencia de Corte",
+   "after": "En perfecto estado"
+  },
+  {
+   "lang": "es",
+   "chapter": 1,
+   "before": "Se descargó la carga en la bodega",
+   "after": "Se cargó en la bodega el cargamento"
+  },
+  {
+   "lang": "es",
+   "chapter": 1,
+   "before": "una robusta bergantina",
+   "after": "un robusto bergantín goleta"
+  },
+  {
+   "lang": "es",
+   "chapter": 1,
+   "before": "suficiente mayor",
+   "after": "lo bastante mayor"
+  },
+  {
+   "lang": "es",
+   "chapter": 4,
+   "before": "unos 1,10 metros de agua",
+   "after": "algo más de un metro de agua"
+  },
+  {
+   "lang": "es",
+   "chapter": 4,
+   "before": "En la cubierta yaciendo",
+   "after": "En la cubierta yacía"
+  },
+  {
+   "lang": "es",
+   "chapter": 4,
+   "before": "La única balsa salvavidas del barco",
+   "after": "El único bote salvavidas del barco"
+  },
+  {
+   "lang": "es",
+   "chapter": 4,
+   "before": "mediante la balsa salvavidas",
+   "after": "en el bote salvavidas"
+  },
+  {
+   "lang": "es",
+   "chapter": 6,
+   "before": "comenzaron los juicios sobre el rescate",
+   "after": "comenzaron las audiencias sobre el salvamento"
+  },
+  {
+   "lang": "es",
+   "chapter": 7,
+   "before": "La Balsa Vacía",
+   "after": "El bote vacío"
+  },
+  {
+   "lang": "es",
+   "chapter": 7,
+   "before": "Benjamín Briggs, Sarah, la pequeña Sofía",
+   "after": "Benjamin Briggs, Sarah, la pequeña Sophia"
+  },
+  {
+   "lang": "es",
+   "chapter": 7,
+   "before": "un falso alarma",
+   "after": "una falsa alarma"
+  },
+  {
+   "lang": "es",
+   "chapter": 7,
+   "before": "quizás después de un chorro de agua",
+   "after": "quizás después de una tromba marina"
+  },
+  {
+   "lang": "es",
+   "chapter": 7,
+   "before": "subir a la balsa salvavidas",
+   "after": "subir al bote salvavidas"
+  },
+  {
+   "lang": "es",
+   "chapter": 7,
+   "before": "podría dejar absolutamente ninguna marca",
+   "after": "podía no dejar ninguna marca"
+  },
+  {
+   "lang": "es",
+   "chapter": 7,
+   "before": "la mala pronunciación de \"Mary Celeste\" como \"Marie Celeste\"",
+   "after": "la grafía errónea \"Marie Celeste\""
+  },
+  {
+   "lang": "ar",
+   "chapter": 1,
+   "before": "تقليم جميل",
+   "after": "في أحسن حال"
+  },
+  {
+   "lang": "ar",
+   "chapter": 1,
+   "before": "سفينة برمائية قوية",
+   "after": "سفينة شراعية متينة من طراز البريغانتين"
+  },
+  {
+   "lang": "ar",
+   "chapter": 1,
+   "before": "1701 برميل من الكحول",
+   "after": "1701 برميل من الكحول الصناعي"
+  },
+  {
+   "lang": "ar",
+   "chapter": 1,
+   "before": "ابنتهما صوفي التي",
+   "after": "ابنتهما صوفيا التي"
+  },
+  {
+   "lang": "ar",
+   "chapter": 1,
+   "before": "\"سفينتنا في منظر رائع، وأتمنى أن تكون رحلتنا ممتعة.",
+   "after": "\"سفينتنا في أحسن حال، وأرجو أن تكون رحلتنا موفّقة\"."
+  },
+  {
+   "lang": "ar",
+   "chapter": 2,
+   "before": "إلى والدتها",
+   "after": "إلى والدة زوجها"
+  },
+  {
+   "lang": "ar",
+   "chapter": 2,
+   "before": "وما إن حلّ الطقس حتى واجهتها عواصف عاتية",
+   "after": "وسرعان ما ساء الطقس"
+  },
+  {
+   "lang": "ar",
+   "chapter": 2,
+   "before": "\"ديي جراتيا\"",
+   "after": "\"دي غراتيا\""
+  },
+  {
+   "lang": "ar",
+   "chapter": 2,
+   "before": "أوليفر ديفواه",
+   "after": "أوليفر ديفو"
+  },
+  {
+   "lang": "ar",
+   "chapter": 3,
+   "before": "سفينة بلا قبطان",
+   "after": "سفينة بلا ربّان"
+  },
+  {
+   "lang": "ar",
+   "chapter": 3,
+   "before": "\"ديي غراتيا\"",
+   "after": "\"دي غراتيا\""
+  },
+  {
+   "lang": "ar",
+   "chapter": 3,
+   "before": "والزميل الثاني",
+   "after": "والضابط الثاني"
+  },
+  {
+   "lang": "ar",
+   "chapter": 3,
+   "before": "تسلّلوا على متن السفينة. لم يأتي أحد لاستقبالهم. لم يُجب صوتٌ على ندائاتهم.",
+   "after": "صعدا إلى متن السفينة. لم يأتِ أحد لاستقبالهما، ولم يُجب صوتٌ على نداءاتهما."
+  },
+  {
+   "lang": "ar",
+   "chapter": 4,
+   "before": "على سطح السفينة، تحرَّكت السفينة ببطء، حيث وقف ديفو على متنها. بدت بعض الأشرعة مرفوعة جزئيًا، بينما تمزَّقَت أخرى، وتضرَّرَت التجهيزات، وتعلَّقت الحبال بجانب السفينة إلى البحر. وقفَت فتحتان مفتوحتان، واختفى قارب النجاة الوحيد على متنها.",
+   "after": "كان غطاء البوصلة قد انخلع من مكانه وزجاجها محطّم. وفي العنبر وجدا نحو متر من الماء، وهي كمية كبيرة لكنها لا تكفي لإغراق السفينة. وعلى السطح كان هناك قضيب سبر مرتجل، من النوع الذي يُستخدم لقياس الماء في العنبر، متروكًا حيث أسقطه أحدهم."
+  },
+  {
+   "lang": "ar",
+   "chapter": 4,
+   "before": "مكانٌ لكلِّ شيء",
+   "after": "كلّ شيء في مكانه"
+  },
+  {
+   "lang": "ar",
+   "chapter": 4,
+   "before": "عبر سطح السفينة ببطء، كان ديفو.",
+   "after": "سار ديفو ببطء على سطح السفينة."
+  },
+  {
+   "lang": "ar",
+   "chapter": 4,
+   "before": "البراميل الـ 1701 من الكحول",
+   "after": "البراميل الـ 1701 من الكحول الصناعي"
+  },
+  {
+   "lang": "ar",
+   "chapter": 5,
+   "before": "المدخل الأخير",
+   "after": "التدوين الأخير"
+  },
+  {
+   "lang": "ar",
+   "chapter": 5,
+   "before": "في كابين القبطان",
+   "after": "في قمرة القبطان"
+  },
+  {
+   "lang": "ar",
+   "chapter": 5,
+   "before": "في أرخبيل الأزورس",
+   "after": "في جزر الأزور"
+  },
+  {
+   "lang": "ar",
+   "chapter": 5,
+   "before": "ولا أحدَ يُقلّم الأشرعة",
+   "after": "ولا أحدَ يضبط الأشرعة"
+  },
+  {
+   "lang": "ar",
+   "chapter": 6,
+   "before": "ما هو التكريم الذي يستحقه المنقذون",
+   "after": "ما المكافأة التي يستحقها المنقذون"
+  },
+  {
+   "lang": "ar",
+   "chapter": 6,
+   "before": "المحامي العام",
+   "after": "المدعي العام"
+  },
+  {
+   "lang": "ar",
+   "chapter": 7,
+   "before": "بنجامين بريغز، وسارة الصغيرة، وصوفيا، والسبعة رجال من الطاقم",
+   "after": "بنجامين بريغز وزوجته سارة وابنتهما الصغيرة صوفيا، ولا عن رجال الطاقم السبعة"
+  },
+  {
+   "lang": "ar",
+   "chapter": 7,
+   "before": "بسبب مياه العاصفة",
+   "after": "ربما بعد إعصار مائي"
+  },
+  {
+   "lang": "ar",
+   "chapter": 7,
+   "before": "براميل الكحول",
+   "after": "براميل الكحول الصناعي"
+  },
+  {
+   "lang": "ar",
+   "chapter": 7,
+   "before": "يمكن لمثل هذا الانفجار أن يترك آثارًا حارقة ضئيلة جدًا",
+   "after": "مثل هذا الانفجار قد لا يترك أي آثار حروق على الإطلاق"
+  },
+  {
+   "lang": "ar",
+   "chapter": 7,
+   "before": "فانتشرت حول العالم تهجئة خاطئة للاسم \"ماريه سيليست\"",
+   "after": "فانتشر اسم السفينة حول العالم بتهجئة خاطئة هي Marie Celeste"
+  },
+  {
+   "lang": "ar",
+   "chapter": 7,
+   "before": "لكن البحر لم يُرجعها أبدًا",
+   "after": "لكن البحر لم يُرجعهم أبدًا"
+  }
+ ]
+}

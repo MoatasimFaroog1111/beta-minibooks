@@ -52,7 +52,7 @@ def pull_to(slug, dest):
         shutil.rmtree(dest, ignore_errors=True); dest.parent.mkdir(parents=True, exist_ok=True); tmp.rename(dest); note(f"pulled rework {dest.relative_to(HERE)}"); return True
     note(f"pull rework {slug}: no book.json"); return False
 
-def auto():
+def auto(once=False):
     while True:
         st = state(); busy = []
         for j in rework_jobs():
@@ -71,7 +71,9 @@ def auto():
         specs = sorted(p.stem for p in (HERE / "specs").glob("*.json"))   # re-read: specs can be added while it runs
         st = state(); todo = [s for s in specs if not (HERE / "out" / s / "book.json").exists()]
         if not todo:
-            if (HERE / "QUEUE_OPEN").exists() or busy or any(not (HERE / "out" / j["slug"] / j["tag"] / "book.json").exists() for j in rework_jobs()): time.sleep(180); continue   # more specs still being written
+            if (HERE / "QUEUE_OPEN").exists() or busy or any(not (HERE / "out" / j["slug"] / j["tag"] / "book.json").exists() for j in rework_jobs()):
+                if once: return
+                time.sleep(180); continue   # more specs still being written
             note("ALL DONE"); return
         running = list(busy)
         for s in todo:
@@ -87,9 +89,10 @@ def auto():
         put(st)
         if not running and all(st.get(s, {}).get("failed", 0) >= 2 for s in todo if not (HERE / "out" / s / "book.json").exists()):
             note("stopped: remaining books failed twice"); return
+        if once: return
         time.sleep(180)
 
 if __name__ == "__main__":
     a = sys.argv[1:]
-    {"auto": lambda: auto(), "push": lambda: push(a[1], a[2].split(",") if len(a) > 2 else None),
+    {"auto": lambda: auto(), "tick": lambda: auto(once=True), "push": lambda: push(a[1], a[2].split(",") if len(a) > 2 else None),
      "pull": lambda: pull(a[1]), "status": lambda: [print(s.stem, status(s.stem)) for s in sorted((HERE / "specs").glob("*.json"))]}[a[0]]()
