@@ -1,0 +1,57 @@
+{
+ "title": "The Book No One Can Read",
+ "subtitle": "The true story of the Voynich manuscript, the most mysterious book in the world",
+ "hook": "For more than six hundred years, a small book of strange plants, stars and an unknown alphabet has defeated every scholar, emperor and codebreaker who opened it.",
+ "cover": "/books/voynich/cover.webp",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "The Sphinx in Prague",
+   "text": "The candlelight flickered against the spines of Baresch’s books, casting long shadows across the wooden floor of his study in Prague. Among the orderly rows stood one volume that defied order—a book wrapped in worn leather, its pages filled with a script like nothing else. Georg Baresch, alchemist and collector of curiosities, had come to call it his personal sphinx. It sat on his shelf, ignored yet unignored, accumulating dust and mystique alike.\n\nHe had acquired it long ago, its origin already obscure. Its pages bore strange illustrations—plants, stars, and celestial diagrams—and a language no one recognized. He tried to unlock its meaning, but the effort yielded only frustration. In 1639, he penned a letter to Athanasius Kircher, the famed scholar in Rome, enclosing copies of its pages. “It has taken up space uselessly in my library,” he admitted, yet made clear he would not surrender the original.\n\nStill, the book remained in Prague, waiting.",
+   "image": "/books/voynich/ch1.webp"
+  },
+  {
+   "n": 2,
+   "title": "A Gift to the Master",
+   "text": "Georg Baresch died in 1640, leaving behind a library filled with curiosities, among them the enigmatic book. His friend Jan Marek Marci, rector of Charles University and an avid collector of rare texts, took possession of it. Marci was no stranger to the pursuit of knowledge—his study overflowed with ancient treatises, alchemical formulas, and coded letters. Yet this book was different. It carried the weight of a mystery that had outlived its first keeper.\n\nIn 1665 or 1666, Marci finally acted. He wrapped the manuscript carefully and sent it to Rome with a Latin letter addressed to Athanasius Kircher, the Jesuit scholar whose reputation for deciphering the indecipherable had reached far beyond Italy. Marci’s letter spoke of Baresch’s relentless work on the book and hinted at its legendary origins: Emperor Rudolf II had supposedly paid 600 ducats for it, and some whispered that Roger Bacon himself had penned its words.\n\nKircher received the letter and the book, his mind already racing with possibilities. But the past had buried more than just the pages.",
+   "image": "/books/voynich/ch2.webp"
+  },
+  {
+   "n": 3,
+   "title": "Pages From Nowhere",
+   "text": "Kircher opened the bundle with reverence, expecting gold leaf or alchemical symbols. Instead, he held a book unlike any he’d seen—a strange script curled across its pages like tendrils of smoke, looping and branching without rhythm or pattern. Each word seemed to reject the logic of language itself. \n\nSome pages teemed with drawings—plants twisted in impossible ways, roots curling skyward, petals stacked atop stems like inverted umbrellas. Others swirled with constellations, zodiac signs orbiting in concentric circles, the sun and moon locked in silent duels around unseen centers. A few sheets folded out entirely, revealing celestial maps or anatomies too precise to be fanciful yet too alien to be real.\n\nStill more pages were blank or torn away, their absence carving hollow spaces into the whole. The book breathed gaps, as if something had been removed—or never completed. No scholar could say what the plants were or how they grew. No astronomer could place the stars exactly. The text remained unreadable, and Kircher, for all his learning, felt only the weight of unknowing. \n\nHe closed the book gently. Whatever secrets it held, they would not yield easily.",
+   "image": "/books/voynich/ch3.webp"
+  },
+  {
+   "n": 4,
+   "title": "The Villa Mondragone",
+   "text": "The dust of centuries hung thick in the shadowed halls of Villa Mondragone. Perched atop a hill near Rome, the palatial estate had long sheltered the private library of the Jesuit order. Stacks of parchment and leather-bound volumes lined its walls—silent, patient, and countless. Among them lay the Voynich manuscript, unremarkable save for its odd script and curious illustrations, its presence known only through a faded bookplate bearing the name of Petrus Beckx, once head of the Jesuit order.\n\nBy 1912, the Villa’s storied library had grown too vast to sustain. The Jesuits, pressed by financial need, discreetly parted with portions of their collection. That year, a Polish bookseller named Wilfrid Voynich arrived at Frascati, seeking rare manuscripts. He found thirty, wrapped in protective cloth, their provenance steeped in quiet mystery.\n\nAmong them was the book that would soon bear his name.",
+   "image": "/books/voynich/ch4.webp"
+  },
+  {
+   "n": 5,
+   "title": "The Codebreakers",
+   "text": "The manuscript crossed continents again in 1921 when William Romaine Newbold, a professor at the University of Pennsylvania, declared he had cracked the code. Using a magnifying lens, he claimed to detect microscopic markings within the letters—tiny letters within letters—that revealed Roger Bacon’s lost wisdom. His announcement electrified the few who followed the case. But the thrill did not last. \n\nJohn Matthews Manly, a philologist, demonstrated how the same method could yield any message desired. Under scrutiny, Newbold’s “hidden text” turned out to be ink blisters and paper flaws. The triumph proved hollow, another dead end in a long trail of false hopes.\n\nMeanwhile, professional cryptographers took their turns. William Friedman, Elizebeth Friedman, John Tiltman—all veterans of wartime codebreaking—worked in silence. In the 1940s, Friedman’s team fed every line of the manuscript into IBM punch cards, hunting patterns in machine code. Nothing emerged.\n\nElizebeth Friedman, after decades of effort, summed up the struggle in 1962: “Such statistical analyses,” she wrote, “are doomed to utter frustration.”",
+   "image": "/books/voynich/ch5.webp"
+  },
+  {
+   "n": 6,
+   "title": "Forgery or Treasure?",
+   "text": "In 2009, a radiocarbon test pinned the Voynich manuscript’s origins to between 1404 and 1438. The vellum bore no signs of later tampering. The ink, the pigments—all matched Europe’s medieval palette. The question of Wilfrid Voynich as forger faded under the weight of science.\n\nYet mystery remained. Was it a cipher? A lost language? A constructed script? Or perhaps something wholly different? Every theory floated, unanchored. Some saw hidden layers beneath the surface—tiny indentations, microscopic symbols. Others argued it was a linguistic mirage, a system too alien to recognize. All paths led nowhere.\n\nNo one could say what lay within. Not codebreakers, not linguists, not even the machines built to decode the world’s most guarded secrets. The manuscript defied all logic, yet followed none.\n\nAnd still, it waited.",
+   "image": "/books/voynich/ch6.webp"
+  },
+  {
+   "n": 7,
+   "title": "MS 408",
+   "text": "Ethel Voynich, widow of the bookseller and author of *The Gadfly*, kept the strange manuscript after Wilfrid’s death in 1930. By the time she passed it along to her friend Anne Nill in 1961, the book had become more relic than curiosity. Nill, unable to sell it when she tried in 1961, handed it over to the rare-book dealer Hans P. Kraus. He, too, faced silence from collectors. In 1969, unable to find a buyer, Kraus made a final gesture: he donated the manuscript to Yale University’s Beinecke Library.\n\nThere, it rests today as MS 408. In 2004, high-resolution scans began to appear online. By 2020, every page was accessible in Yale’s digital library—a gift to the world. Scholars, hobbyists, and dreamers alike can now scroll through its pages from anywhere, tracing the contours of plants they cannot name, following the stars no chart recognizes.\n\nAnd still, it waits.\n\nThe Book No One Can Read continues to hold its secret, open but unreadable, offering no answers—only the quiet promise of discovery.",
+   "image": "/books/voynich/ch7.webp"
+  }
+ ],
+ "provenance": {
+  "author_model": "Qwen/Qwen3-32B (Apache-2.0)",
+  "translation_model": null,
+  "images": "SDXL base 1.0 (OpenRAIL++)",
+  "factsheet": "factory/specs/voynich.json",
+  "editor": "editorial review, see editorial/voynich-en.json"
+ }
+}

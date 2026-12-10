@@ -1,0 +1,57 @@
+{
+ "title": "El libro que nadie puede leer",
+ "subtitle": "La verdadera historia del manuscrito Voynich, el libro más misterioso del mundo",
+ "hook": "Durante más de seiscientos años, un pequeño libro lleno de plantas extrañas, estrellas y un alfabeto desconocido ha vencido a cada erudito, emperador y criptógrafo que lo abrió.",
+ "cover": "/books/voynich/cover.webp",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "La Esfinge en Praga",
+   "text": "En el siglo XVII, en Praga, un alquimista llamado Georg Baresch poseía un libro que no podía leer.\n\nEra pequeño, del tamaño aproximado de un cuaderno moderno, y estaba escrito a mano sobre vitela, la fina piel preparada que usaban los copistas antes de que el papel se hiciera común. Sus alrededor de 240 páginas estaban cubiertas con un texto fluido, escrito de izquierda a derecha, que no coincidía con ningún alfabeto conocido por nadie. La mayoría de las páginas llevaban también dibujos: plantas que parecían casi familiares pero que no se podían nombrar, círculos llenos de soles, lunas y estrellas, y páginas abarrotadas de pequeñas estrellas.\n\nGeorg Baresch no tenía la menor idea de quién lo había escrito ni de qué trataba. Durante años permaneció en sus estanterías. Lo llamó una «Esfinge», un misterio que ocupaba espacio de forma «inútil» en su biblioteca.\n\nPero no se desprendió de él. En 1639 escribió a Roma, dirigido a uno de los eruditos más celebrados de la época: el jesuita Athanasius Kircher, quien afirmaba haber descifrado los jeroglíficos del antiguo Egipto. Si alguien podía leer a la Esfinge, era sin duda Kircher.\n\nBaresch copió algunas páginas y las envió. El libro en sí lo conservó. Kircher podía aplicar su erudición a las copias, pero el original permanecería en Praga.\n\nEl misterio traspasó Europa. La respuesta no regresó.",
+   "image": "/books/voynich/ch1.webp"
+  },
+  {
+   "n": 2,
+   "title": "Un regalo para el maestro",
+   "text": "Georg Baresch nunca resolvió su Sfinge. Al morir, el libro pasó a su amigo Jan Marek Marci, rector de la Universidad de Carlos en Praga.\n\nMarci sabía adónde pertenecía. En 1665 o 1666, envió el propio libro a Athanasius Kircher en Roma, acompañado de una carta en latín. Esa carta aún sobrevive y nos revela casi todo lo que conocemos sobre la primera vida del libro.\n\nMarci escribió que el anterior dueño había trabajado en el libro con “incansable laboriosidad”, y había “renunciado a la esperanza solo con su vida”. Dijo creer que “sphinxes como estas obedecen a nadie más que a su maestro, Kircher”.\n\nLa carta también contaba una historia. Se decía que el emperador Rodolfo II, el gobernante que había llenado su corte en Praga de eruditos, artistas y rarezas, había comprado el libro por 600 ducados, una suma considerable. Y algunos sostenían que su autor era Roger Bacon, un fraile inglés del siglo XIII famoso por su saber.\n\nHabía otra pista en el mismo libro. En la primera página se puede aún distinguir una firma tenue. Pertenece a Jacobus Horcicky de Tepenecz, el hombre que administraba los jardines botánicos de Rodolfo en Praga.\n\nUn emperador, un jardinero real, quizás un fraile medieval. Era una historia magnífica. Si alguna de aquella historia era cierta, nadie podía decirlo.",
+   "image": "/books/voynich/ch2.webp"
+  },
+  {
+   "n": 3,
+   "title": "Páginas de Nadie",
+   "text": "¿Qué era exactamente lo que Marci había enviado a Roma?\n\nEl libro mide aproximadamente 23,5 por 16,2 centímetros. Contiene unos 38 000 palabras, de las cuales alrededor de 9 000 son distintas entre sí. Más tarde, los eruditos dieron a su extraño sistema de escritura un apodo: «voynichés».\n\nLa sección más extensa, de 126 páginas, está llena de plantas. Cada una se dibuja con cuidado, con raíces, hojas y flores, rodeadas por líneas de texto, como en los libros herbales de la época que describían las plantas y sus usos. Sin embargo, las propias plantas no pueden identificarse claramente.\n\nOtras páginas están llenas de diagramas circulares de soles, lunas y estrellas, así como con figuras de los signos zodiacales que solían mostrar con frecuencia los calendarios y almanaques medievales. Algunas páginas se pliegan hacia afuera formando hojas más grandes. Otras están cubiertas de diminutas estrellas, cada una acompañada por un breve fragmento de texto.\n\nLas páginas llevaron numeración hace mucho tiempo, pero hay saltos en la secuencia; algunas faltan, y nadie sabe qué contenían.\n\nCada página está escrita con la misma mano firme y decidida, como si el autor supiera exactamente lo que quería decir. Pero nadie ha logrado demostrar que pueda leerse una sola línea.\n\nSi Kircher encontró alguna vez una respuesta, no la registró. La Esfinge guardó su silencio.",
+   "image": "/books/voynich/ch3.webp"
+  },
+  {
+   "n": 4,
+   "title": "La Villa de los Sueños",
+   "text": "Tras llegar a Roma, el libro desapareció de la vista durante más de doscientos años.\n\nSe perdió entre las colecciones de la orden jesuítica. En su interior se halla la exlibris de Petrus Beckx, quien más tarde sería jefe de los jesuitas. Su biblioteca fue trasladada finalmente a la Villa Mondragone, un imponente palacio campestre en Frascati, en las colinas cercanas a Roma.\n\nAllí, entre miles de volúmenes antiguos, la Esfinge aguardaba.\n\nEn 1903, los jesuitas, aquejados por la escasez de fondos, decidieron vender en silencio y con discreción parte de sus bienes.\n\nEn 1912, un librero polaco llamado Wilfrid Voynich adquirió treinta manuscritos de aquella colección. Uno de ellos era el libro con el texto ilegible y las plantas imposibles.\n\nDesde ese momento llevó su nombre, y lo ha llevado desde entonces: el manuscrito Voynich.\n\nUn libro que había permanecido en silencio sobre las estanterías de Praga y Roma estaba a punto de convertirse en el rompecabezas más famoso del mundo.",
+   "image": "/books/voynich/ch4.webp"
+  },
+  {
+   "n": 5,
+   "title": "Los que rompieron el código",
+   "text": "El primer hombre en anunciar una solución fue un profesor.\n\nEn 1921, William Romaine Newbold, de la Universidad de Pensilvania, declaró que había descifrado el código. Según afirmó, bajo aumento, se podían ver pequeños signos dentro de las letras, y esos signos revelaban los secretos de Roger Bacon.\n\nFue un acontecimiento sensacional, pero no duró. En 1931, John Matthews Manly demostró que el método de Newbold podía usarse para obtener casi cualquier mensaje deseado; además, aquellos pequeños «marcados» no eran más que grietas en la tinta seca.\n\nEntonces le tocó el turno a los profesionales. Algunos de los criptógrafos más destacados de ambas guerras mundiales pusieron a prueba su habilidad sobre el manuscrito: William Friedman, Elizebeth Friedman, John Tiltman, Prescott Currier. Eran personas que habían descifrado códigos secretos de naciones enteras.\n\nEn la década de 1940, el equipo de Friedman transcribió cada línea del manuscrito en tarjetas perforadas de IBM, para que las máquinas pudieran contar y comparar sus palabras. Fue uno de los primeros intentos de abordar un misterio con ayuda del cómputo.\n\nNada resultó de ello. En 1962, Elizebeth Friedman escribió que tales análisis estadísticos estaban \"destinados a una frustración absoluta\".\n\nEl libro que había vencido a un alquimista y a un erudito jesuita acababa de vencer ahora a los mejores descifradores del siglo veinte.",
+   "image": "/books/voynich/ch5.webp"
+  },
+  {
+   "n": 6,
+   "title": "Falsedad o Tesoro?",
+   "text": "Si nadie podía leerlo, quizás no había nada que leer.\n\nA lo largo de los años, se acumularon las sugerencias. Podría ser un cifrado, un idioma conocido oculto tras un código secreto. Podría ser un idioma natural que desde entonces ha desaparecido, o uno inventado, o algún tipo de abreviatura. Podría ser una broma, escrita para parecer significativa. Podría haber sido sin sentido desde el principio.\n\nOtros incluso sospecharon de Wilfrid Voynich mismo. Un comerciante de libros raros, decían, sabría exactamente cómo forjar uno.\n\nEn 2009, la ciencia dio su respuesta. Investigadores de la Universidad de Arizona dataron con carbono el pergamino y descubrieron que se fabricó entre 1404 y 1438. El análisis de los pigmentos reveló materiales propios de esa etapa de la historia europea.\n\nEl pergaminado era medieval, así como la pintura. Juntos con la carta de Georg Baresch de 1639, esta datación es ampliamente considerada como prueba concluyente de que el manuscrito no es una falsificación moderna de Voynich. También desacredita en gran medida la antigua teoría según la cual Roger Bacon, que vivió en el siglo XIII, habría sido su autor.\n\nEso respondía una pregunta y dejaba todas las demás en suspenso. El libro es auténtico y antiguo. Pero si contiene un cifrado, un idioma perdido o simplemente nada, ninguna propuesta de solución ha logrado ser confirmada independientemente.",
+   "image": "/books/voynich/ch6.webp"
+  },
+  {
+   "n": 7,
+   "title": "MS 408",
+   "text": "Wilfrid Voynich murió en 1930 sin llegar a saber qué decía su libro.\n\nPaso a su viuda, Ethel Voynich. Ella era escritora, autora de la novela *The Gadfly*, y hija del matemático George Boole. Dejó el manuscrito a su amiga Anne Nill, quien en 1961 lo vendió al librero de libros raros Hans P. Kraus.\n\nKraus esperaba poder venderlo, pero ningún comprador apareció. En 1969 se lo entregó a la Universidad de Yale.\n\nTodavía está allí hoy, en la Biblioteca Beinecke de Libros Raros y Manuscritos, catalogado bajo un número sencillo: MS 408.\n\nYale comenzó a poner imágenes de alta resolución del manuscrito a disposición en línea en 2004. En 2020 lo publicó completo en su biblioteca digital.\n\nEso significa que un misterio que alguna vez reposaba solo en una estantería de un alquimista en Praga puede ahora ser explorado por cualquiera en el mundo, desde un teléfono o una computadora portátil, en cualquier hora del día o de la noche.\n\nDurante seis siglos, el libro ha vencido a un alquimista, a un erudito famoso, a la leyenda de un emperador, a profesores y a descifradores de códigos durante la guerra. Sus páginas están abiertas para todos ahora.\n\nY aún espera al lector que finalmente pueda comprenderlo.",
+   "image": "/books/voynich/ch7.webp"
+  }
+ ],
+ "provenance": {
+  "author_model": "Qwen/Qwen3-32B (Apache-2.0)",
+  "translation_model": "Qwen/Qwen3-32B (Apache-2.0)",
+  "images": "SDXL base 1.0 (OpenRAIL++)",
+  "factsheet": "factory/specs/voynich.json",
+  "editor": "editorial review, see editorial/voynich-tr.json"
+ }
+}
