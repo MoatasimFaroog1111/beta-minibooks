@@ -1,0 +1,263 @@
+{
+ "slug": "dyatlov",
+ "langs": [
+  "fr",
+  "es",
+  "ar"
+ ],
+ "reviewer": "Claude (editorial review)",
+ "edits": [
+  {
+   "lang": "fr",
+   "chapter": 0,
+   "before": "l'incident du Dyatlov",
+   "after": "l'incident du col Dyatlov"
+  },
+  {
+   "lang": "fr",
+   "chapter": 2,
+   "before": "dans un cache",
+   "after": "dans une cache"
+  },
+  {
+   "lang": "fr",
+   "chapter": 2,
+   "before": "Emportés par la tempête, le groupe dévia vers l’ouest de leur itinéraire",
+   "after": "Dans la tempête, le groupe dévia vers l’ouest de son itinéraire"
+  },
+  {
+   "lang": "fr",
+   "chapter": 3,
+   "before": "exigeèrent",
+   "after": "exigèrent"
+  },
+  {
+   "lang": "fr",
+   "chapter": 4,
+   "before": "La tente était à moitié démontée",
+   "after": "« La tente était à moitié effondrée"
+  },
+  {
+   "lang": "fr",
+   "chapter": 4,
+   "before": "tous les affaires",
+   "after": "toutes les affaires"
+  },
+  {
+   "lang": "fr",
+   "chapter": 4,
+   "before": "avaient été laissées derrière.",
+   "after": "avaient été laissées sur place. »"
+  },
+  {
+   "lang": "fr",
+   "chapter": 4,
+   "before": "en sandale",
+   "after": "avec une seule chaussure"
+  },
+  {
+   "lang": "fr",
+   "chapter": 4,
+   "before": "Après une cinquantaine de mètres",
+   "after": "Après environ cinq cents mètres"
+  },
+  {
+   "lang": "fr",
+   "chapter": 5,
+   "before": "Le Cèdre et la Gorge",
+   "after": "Le Pin et la Ravine"
+  },
+  {
+   "lang": "fr",
+   "chapter": 5,
+   "before": "nuit du 1 ou du 2",
+   "after": "nuit du 1er ou du 2"
+  },
+  {
+   "lang": "fr",
+   "chapter": 6,
+   "before": "qu'années plus tard",
+   "after": "que des années plus tard"
+  },
+  {
+   "lang": "fr",
+   "chapter": 7,
+   "before": "dans ces circonstances.",
+   "after": "dans ces circonstances. »"
+  },
+  {
+   "lang": "es",
+   "chapter": 0,
+   "before": "del incidente de Dyatlov Pass",
+   "after": "del incidente del paso Diátlov"
+  },
+  {
+   "lang": "es",
+   "chapter": 0,
+   "before": "cortaron sus propias tiendas de campaña",
+   "after": "cortaron su propia tienda de campaña"
+  },
+  {
+   "lang": "es",
+   "chapter": 2,
+   "before": "en una cacha",
+   "after": "en un escondite"
+  },
+  {
+   "lang": "es",
+   "chapter": 2,
+   "before": "Kholat Syakhl",
+   "after": "Jolat Siajl"
+  },
+  {
+   "lang": "es",
+   "chapter": 2,
+   "before": "Fue la última tienda que acamparían.",
+   "after": "Fue su último campamento."
+  },
+  {
+   "lang": "es",
+   "chapter": 4,
+   "before": "La tienda estaba medio desmontada",
+   "after": "\"La tienda estaba medio derrumbada"
+  },
+  {
+   "lang": "es",
+   "chapter": 4,
+   "before": "habían sido dejados atrás.",
+   "after": "habían sido dejados atrás\"."
+  },
+  {
+   "lang": "es",
+   "chapter": 4,
+   "before": "a unos kilómetros y medio",
+   "after": "a un kilómetro y medio"
+  },
+  {
+   "lang": "es",
+   "chapter": 5,
+   "before": "El cedro y el barranco",
+   "after": "El pino y el barranco"
+  },
+  {
+   "lang": "es",
+   "chapter": 7,
+   "before": "se enterraron en la nieve",
+   "after": "cavaron en la nieve"
+  },
+  {
+   "lang": "ar",
+   "chapter": 0,
+   "before": "لحادث دياتلوف باس",
+   "after": "لحادثة ممر دياتلوف"
+  },
+  {
+   "lang": "ar",
+   "chapter": 0,
+   "before": "خرج تسعة متسلقين متمرسين من خيمتهم وهربوا",
+   "after": "شقّ تسعة متنزهين متمرسين خيمتهم من الداخل وفرّوا"
+  },
+  {
+   "lang": "ar",
+   "chapter": 1,
+   "before": "مدينة إيدل",
+   "after": "مدينة إيفدل"
+  },
+  {
+   "lang": "ar",
+   "chapter": 1,
+   "before": "سيعود إلى وطنه",
+   "after": "سيعود إلى بيته"
+  },
+  {
+   "lang": "ar",
+   "chapter": 2,
+   "before": "في الثاني من فبراير، انطلقوا",
+   "after": "في الأول من فبراير، انطلقوا"
+  },
+  {
+   "lang": "ar",
+   "chapter": 2,
+   "before": "كان هذا هو المعسكر الأخير الذي سيقيمون فيه أبدًا.",
+   "after": "كان ذلك آخر مخيم أقاموه."
+  },
+  {
+   "lang": "ar",
+   "chapter": 3,
+   "before": "هناك تسعة شباب بعيدون عن منازلهم منذ زمن، في مكان ما خارج الحدود.",
+   "after": "في مكان ما في تلك البراري، كان هناك تسعة شباب كان يُفترض أن يعودوا إلى بيوتهم منذ زمن."
+  },
+  {
+   "lang": "ar",
+   "chapter": 4,
+   "before": "الجرح الداخلي",
+   "after": "شُقّت من الداخل"
+  },
+  {
+   "lang": "ar",
+   "chapter": 4,
+   "before": "اكتشف الطالب ميخائيل شارافين خيمةً",
+   "after": "اكتشف الطالب ميخائيل شارافين الخيمة"
+  },
+  {
+   "lang": "ar",
+   "chapter": 4,
+   "before": "في الليلة الشديدة البرودة، ظهرت تسعة أزواج",
+   "after": "ومن الخيمة امتدت تسعة صفوف"
+  },
+  {
+   "lang": "ar",
+   "chapter": 5,
+   "before": "الأرز والوادي",
+   "after": "الصنوبرة والوادي"
+  },
+  {
+   "lang": "ar",
+   "chapter": 5,
+   "before": "عُثر عليهم عند حافة الغابة، تحت شجرة سيبيرية ضخمة",
+   "after": "عُثر على بعضهم عند حافة الغابة، تحت شجرة صنوبر سيبيرية ضخمة"
+  },
+  {
+   "lang": "ar",
+   "chapter": 5,
+   "before": "\"قوة طبيعية ساحقة\"",
+   "after": "\"قوة طبيعية قاهرة\""
+  },
+  {
+   "lang": "ar",
+   "chapter": 6,
+   "before": "مركبات فضائية غير معروفة",
+   "after": "أطباق طائرة"
+  },
+  {
+   "lang": "ar",
+   "chapter": 6,
+   "before": "ليلة الثاني من فبراير",
+   "after": "ليلة الأول من فبراير"
+  },
+  {
+   "lang": "ar",
+   "chapter": 7,
+   "before": "الهدوء سيد الموقف",
+   "after": "بلا ذعر"
+  },
+  {
+   "lang": "ar",
+   "chapter": 7,
+   "before": "أجبرتهم انهيار ثلجي",
+   "after": "أجبرهم انهيار ثلجي"
+  },
+  {
+   "lang": "ar",
+   "chapter": 7,
+   "before": "قال النائب العام أندريه كورياكوف",
+   "after": "قال نائب المدعي العام أندريه كورياكوف"
+  },
+  {
+   "lang": "ar",
+   "chapter": 7,
+   "before": "بالقرب من الممر الجبلي، يحمل الآن اسم \"ممر دياتلوف\"، تقف صخرة بارزة كذكرى للفريق الذي واجه تلك الليلة المشؤومة.",
+   "after": "ويحمل ممر جبلي قريب اليوم اسم \"ممر دياتلوف\"، وعلى مقربة من موقع مخيمهم الأخير تقف صخرة بارزة نُصبًا تذكاريًا لهم."
+  }
+ ]
+}

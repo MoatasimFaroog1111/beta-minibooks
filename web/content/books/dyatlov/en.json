@@ -1,0 +1,57 @@
+{
+ "title": "Nine on the Mountain",
+ "subtitle": "The true story of the Dyatlov Pass incident, the Soviet Union's most haunting mystery",
+ "hook": "In February 1959, nine experienced hikers cut their way out of their own tent and ran into the frozen dark. For sixty years, no one could say why.",
+ "cover": "/books/dyatlov/cover.webp",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "The Last Village",
+   "text": "In the winter of 1959, Igor Dyatlov was twenty-three years old, a radio engineering student at the Ural Polytechnical Institute in Sverdlovsk — and an experienced leader of hard expeditions. That January he gathered a group of skiers, most of them fellow students, for a difficult winter trek across the northern Ural Mountains. Their goal was a mountain called Gora Otorten.\n\nOn 25 January they arrived by train at Ivdel, a town in the north of the province. The next day a lorry carried them on to Vizhai, the last inhabited village to the north. Beyond it there were no roads, only forest, snow and mountains.\n\nOn 27 January they set off on skis.\n\nThe next day, one of them stopped. Yuri Yudin had been suffering from pain in his knees and joints, and he could not go on. He said goodbye and turned back.\n\nThe other nine continued north. Yudin did not know it yet, but he would be the only one of them to come home.",
+   "image": "/books/dyatlov/ch1.webp"
+  },
+  {
+   "n": 2,
+   "title": "A Tent on the Slope",
+   "text": "Diaries and photographs found later allow us to follow the group almost day by day.\n\nOn 31 January they reached the edge of the high country and prepared for the climb. In a wooded valley they hid spare food and equipment in a cache, to collect on the way back. They would travel lighter over the pass.\n\nOn 1 February they set out to cross it. The weather turned against them. Snow fell and the wind rose, and visibility dropped until the slope and the sky seemed to merge. In the storm the group drifted west of their route, toward the top of a mountain called Kholat Syakhl.\n\nWhen they realised their mistake, they stopped. They pitched their large tent on an open slope, with no trees around it to shelter them from the wind.\n\nIt was the last camp they would ever make. Their diaries end here.",
+   "image": "/books/dyatlov/ch2.webp"
+  },
+  {
+   "n": 3,
+   "title": "Silence",
+   "text": "Before leaving, Dyatlov had promised to send a telegram to their sports club as soon as the group returned to Vizhai. It was expected no later than 12 February.\n\nThe date came and went, and no telegram arrived. At first nobody was alarmed. Winter expeditions were often delayed by a few days, and Dyatlov had even told Yudin that the trip might take longer than planned.\n\nBut the days kept passing in silence.\n\nOn 20 February the hikers' relatives demanded a rescue. The head of the institute sent the first search groups — volunteer students and teachers who knew the mountains. Soon the army and the police joined them, with planes and helicopters sweeping over the endless white forests of the northern Urals.\n\nSomewhere out there were nine young people who should have been home long ago. The searchers did not yet know where to look — or what they would find.",
+   "image": "/books/dyatlov/ch3.webp"
+  },
+  {
+   "n": 4,
+   "title": "Cut From the Inside",
+   "text": "On 26 February, a student named Mikhail Sharavin found the tent on the slope of Kholat Syakhl.\n\n\"The tent was half torn down and covered with snow,\" he later said. \"It was empty, and all the group's belongings and shoes had been left behind.\"\n\nInvestigators examined the canvas. It had been cut open — from the inside.\n\nSomething had made nine experienced hikers slash their way out of their own shelter in the middle of a freezing night, leaving their boots and warm clothes behind.\n\nLeading away from the tent were nine sets of footprints. They had been left by people in socks, in a single shoe, or barefoot. The tracks went downhill toward the edge of a forest about a kilometre and a half away. After some five hundred metres, the snow had covered them.\n\nThere was no sign of anyone else on the mountain. Only the nine.",
+   "image": "/books/dyatlov/ch4.webp"
+  },
+  {
+   "n": 5,
+   "title": "The Cedar and the Ravine",
+   "text": "The search went on through the snow. In the end, all nine were found. They had died on the night of 1 or 2 February 1959.\n\nSome were found at the edge of the forest, beneath a large Siberian pine, beside the remains of a small fire. Others were found on the slope between the trees and the tent. The last four were not found until May, when the snow began to melt, deep in a ravine near a stream.\n\nSix of the hikers had died of hypothermia — of the cold. Three had serious injuries.\n\nThe investigators of 1959 could not explain what had happened. Their final report concluded only that a \"compelling natural force\" had caused the deaths.\n\nIt was not an answer. It was an admission that there was none. And into that silence, over the following decades, rushed one theory after another.",
+   "image": "/books/dyatlov/ch5.webp"
+  },
+  {
+   "n": 6,
+   "title": "Sixty Years of Questions",
+   "text": "For more than sixty years the case fed endless speculation. An avalanche? Hurricane winds? Sound waves that caused panic? Secret military tests? Some people even spoke of UFOs.\n\nAnother group of hikers, about fifty kilometres to the south, reported seeing strange orange spheres in the sky on the night of the tragedy. But those reports only came to light years later, and they were never part of the original investigation.\n\nIn 2019, at the request of the families, Russian authorities reopened the case. This time investigators — one of them an experienced mountaineer — looked at something the first team had missed: the weather.\n\nThe night of 1 February had brought a snowstorm, winds of up to hurricane force and temperatures as low as −40 °C. The investigators of 1959 had arrived weeks later, when the weather had much improved. They had never seen the mountain as the hikers saw it.",
+   "image": "/books/dyatlov/ch6.webp"
+  },
+  {
+   "n": 7,
+   "title": "No Panic",
+   "text": "In 2020, the prosecutors gave their conclusion. Most likely, an avalanche had forced the hikers to leave their tent suddenly, in darkness and poor visibility, without proper clothing. They then died of the cold.\n\nDeputy prosecutor Andrey Kuryakov said: \"It was a heroic struggle. There was no panic, but they had no chance to save themselves under the circumstances.\"\n\nSeen this way, what they did made sense. They got away from the danger, took shelter among the trees, lit a fire and dug into the snow — exactly what experienced mountaineers are trained to do.\n\nIn 2021, scientists led by Alexander Puzrin of ETH Zürich and Johan Gaume of EPFL published a computer model. It showed that even a small slab of snow sliding down the slope above the tent could explain the damage to the tent and the injuries.\n\nA mountain pass nearby now bears the name Dyatlov Pass. Not far from the site of their last camp, a rock outcrop stands as their memorial.",
+   "image": "/books/dyatlov/ch7.webp"
+  }
+ ],
+ "provenance": {
+  "author_model": "Qwen/Qwen3-32B (Apache-2.0)",
+  "translation_model": null,
+  "images": "SDXL base 1.0 (OpenRAIL++)",
+  "factsheet": "factory/specs/dyatlov.json",
+  "editor": "editorial review, see editorial/dyatlov-en.json"
+ }
+}
