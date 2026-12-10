@@ -1,0 +1,216 @@
+{
+ "slug": "houdini",
+ "langs": [
+  "fr",
+  "es",
+  "ar"
+ ],
+ "reviewer": "Claude (editorial review)",
+ "images": "ch2, ch6 redrawn without people and approved",
+ "edits": [
+  {
+   "lang": "fr",
+   "chapter": 0,
+   "before": "L'histoire vraie d'Houdini",
+   "after": "L'histoire vraie de Harry Houdini"
+  },
+  {
+   "lang": "fr",
+   "chapter": 0,
+   "before": "une bouteille d'eau scellée",
+   "after": "un bidon d'eau scellé"
+  },
+  {
+   "lang": "fr",
+   "chapter": 1,
+   "before": "quitta l’Hongrie",
+   "after": "quitta la Hongrie"
+  },
+  {
+   "lang": "fr",
+   "chapter": 1,
+   "before": "que petit Erik",
+   "after": "que le petit Erik"
+  },
+  {
+   "lang": "fr",
+   "chapter": 1,
+   "before": "dès son adolescence",
+   "after": "dès l'enfance"
+  },
+  {
+   "lang": "fr",
+   "chapter": 1,
+   "before": "À à peine neuf ans",
+   "after": "À neuf ans à peine"
+  },
+  {
+   "lang": "fr",
+   "chapter": 1,
+   "before": "suspendu à la tyrolienne",
+   "after": "au trapèze"
+  },
+  {
+   "lang": "fr",
+   "chapter": 3,
+   "before": "Verrouillez-moi",
+   "after": "Enfermez-moi"
+  },
+  {
+   "lang": "fr",
+   "chapter": 3,
+   "before": "il s'évadait en pendu au bout",
+   "after": "il s'évadait pendu au bout"
+  },
+  {
+   "lang": "fr",
+   "chapter": 3,
+   "before": "le spectateur le plus commenté",
+   "after": "l’artiste le plus commenté"
+  },
+  {
+   "lang": "fr",
+   "chapter": 4,
+   "before": "Les Poignets de Miroir",
+   "after": "Les Menottes du Mirror"
+  },
+  {
+   "lang": "fr",
+   "chapter": 4,
+   "before": "Pouvait Houdini s’en libérer ?",
+   "after": "Houdini pouvait-il s’en libérer ?"
+  },
+  {
+   "lang": "fr",
+   "chapter": 4,
+   "before": "La foule l’hissa",
+   "after": "La foule le hissa"
+  },
+  {
+   "lang": "fr",
+   "chapter": 4,
+   "before": "Il ne devait plus jamais l’oublier, car il l’appellerait plus tard l’un des évasions",
+   "after": "Il la qualifierait plus tard d’une des évasions"
+  },
+  {
+   "lang": "fr",
+   "chapter": 5,
+   "before": "l'évasion de la cuve à lait",
+   "after": "l'évasion du bidon de lait"
+  },
+  {
+   "lang": "fr",
+   "chapter": 5,
+   "before": "dans une cuve surdimensionnée",
+   "after": "dans un bidon de lait géant"
+  },
+  {
+   "lang": "fr",
+   "chapter": 5,
+   "before": "Mort Par Noyade.",
+   "after": "Mort Par Noyade. »"
+  },
+  {
+   "lang": "fr",
+   "chapter": 7,
+   "before": "l’orteil de la cheville cassé",
+   "after": "la cheville cassée"
+  },
+  {
+   "lang": "fr",
+   "chapter": 7,
+   "before": "datait avant les coups",
+   "after": "avait commencé avant les coups"
+  },
+  {
+   "lang": "fr",
+   "chapter": 7,
+   "before": "n’importe quel homme.",
+   "after": "n’importe quel homme. »"
+  },
+  {
+   "lang": "es",
+   "chapter": 1,
+   "before": "Ehrich trabajaba varios oficios",
+   "after": "Ehrich tuvo varios trabajos"
+  },
+  {
+   "lang": "es",
+   "chapter": 1,
+   "before": "dio su primera aparición pública, columpiándose sobre una cuerda floja",
+   "after": "hizo su primera aparición pública, en el trapecio"
+  },
+  {
+   "lang": "es",
+   "chapter": 2,
+   "before": "Erich Weiss tomó",
+   "after": "Ehrich tomó"
+  },
+  {
+   "lang": "es",
+   "chapter": 3,
+   "before": "enciérrame y me escaparé",
+   "after": "\"enciérrenme y me escaparé\""
+  },
+  {
+   "lang": "es",
+   "chapter": 4,
+   "before": "Los Pulsos del Espejo",
+   "after": "Las esposas del Mirror"
+  },
+  {
+   "lang": "es",
+   "chapter": 4,
+   "before": "unos 4.000 personas",
+   "after": "unas 4.000 personas"
+  },
+  {
+   "lang": "es",
+   "chapter": 5,
+   "before": "la Escapada de la Tinaja. Amanecillado, era sellado dentro de una tinaja excesivamente grande",
+   "after": "la Escapada de la Lechera. Esposado, era sellado dentro de una lechera gigante"
+  },
+  {
+   "lang": "es",
+   "chapter": 5,
+   "before": "una muerte ahogándose",
+   "after": "una muerte por ahogamiento"
+  },
+  {
+   "lang": "es",
+   "chapter": 5,
+   "before": "la Celda de Agua China",
+   "after": "la Celda China de Tortura de Agua"
+  },
+  {
+   "lang": "es",
+   "chapter": 5,
+   "before": "atrapados en una jaula",
+   "after": "sujetos en un cepo"
+  },
+  {
+   "lang": "es",
+   "chapter": 5,
+   "before": "\"la Cabeza para Abajo\"",
+   "after": "\"Boca Abajo\""
+  },
+  {
+   "lang": "es",
+   "chapter": 7,
+   "before": "con la pierna rota",
+   "after": "con el tobillo roto"
+  },
+  {
+   "lang": "es",
+   "chapter": 7,
+   "before": "fiebre de 104 grados",
+   "after": "fiebre de 104 °F"
+  },
+  {
+   "lang": "ar",
+   "chapter": "all",
+   "before": "ALLaM translation (wrong first name, \"clown\" for magician, \"tightrope\", \"Mirror bracelets\", \"holiday\" for Upside Down, left foot injury, theatre name)",
+   "after": "full editorial rewrite from approved English"
+  }
+ ]
+}
