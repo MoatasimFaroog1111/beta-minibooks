@@ -6,18 +6,170 @@
  "era": "1870s",
  "img_negative": "modern ships, engines, cars, electric lights, people's faces in close-up",
  "cover_prompt": "a lone two-masted 19th-century brigantine drifting on a grey Atlantic swell under torn partial sails, empty deck, low storm light, mist",
- "sources": ["Wikipedia: Mary Celeste (and its cited works: Begg 2007; Hicks 2004; Hastings 1934)"],
- "names": {"fr": "Mary Celeste, Benjamin Briggs, Sarah Briggs, Sophia, Arthur, Dei Gratia, David Morehouse, Oliver Deveau, John Wright, Gibraltar, Gênes, les Açores, Santa Maria, Arthur Conan Doyle, Haïti",
-           "es": "Mary Celeste, Benjamin Briggs, Sarah Briggs, Sophia, Arthur, Dei Gratia, David Morehouse, Oliver Deveau, John Wright, Gibraltar, Génova, las Azores, Santa María, Arthur Conan Doyle, Haití",
-           "ar": "ماري سيليست، بنجامين بريغز، سارة بريغز، صوفيا، آرثر، داي غراتيا، ديفيد مورهاوس، أوليفر ديفو، جون رايت، جبل طارق، جنوة، جزر الأزور، سانتا ماريا، آرثر كونان دويل، هايتي"},
+ "sources": [
+  "Wikipedia: Mary Celeste (and its cited works: Begg 2007; Hicks 2004; Hastings 1934)"
+ ],
+ "names": {
+  "fr": "Mary Celeste, Benjamin Briggs, Sarah Briggs, Sophia, Arthur, Dei Gratia, David Morehouse, Oliver Deveau, John Wright, Gibraltar, Gênes, les Açores, Santa Maria, Arthur Conan Doyle, Haïti",
+  "es": "Mary Celeste, Benjamin Briggs, Sarah Briggs, Sophia, Arthur, Dei Gratia, David Morehouse, Oliver Deveau, John Wright, Gibraltar, Génova, las Azores, Santa María, Arthur Conan Doyle, Haití",
+  "ar": "ماري سيليست، بنجامين بريغز، سارة بريغز، صوفيا، آرثر، داي غراتيا، ديفيد مورهاوس، أوليفر ديفو، جون رايت، جبل طارق، جنوة، جزر الأزور، سانتا ماريا، آرثر كونان دويل، هايتي"
+ },
  "facts": "VERIFIED FACT SHEET — the Mary Celeste (use ONLY these facts; do not add others)\nSource: Wikipedia 'Mary Celeste' and the histories it cites (Begg; Hicks; Hastings).\n1. Mary Celeste was a merchant brigantine built in Spencers Island, Nova Scotia, launched in 1861 as Amazon; renamed Mary Celeste under American ownership in 1868.\n2. Captain Benjamin Briggs, born 1835 in Wareham, Massachusetts, a devout Christian, owned a share of the ship. In October 1872 he took command for a voyage from New York to Genoa, Italy.\n3. His wife Sarah and their two-year-old daughter Sophia sailed with him; their school-aged son Arthur stayed home with his grandmother. There were seven crew, including first mate Albert Richardson; four seamen were Germans from the Frisian Islands, later described as 'peaceable and first-class sailors'.\n4. The cargo was 1,701 barrels of alcohol, loaded at Pier 50 on New York's East River. On November 3 Briggs wrote to his mother: 'our vessel is in beautiful trim and I hope we shall have a fine passage.'\n5. The ship left the pier on November 5, 1872, waited off Staten Island for better weather, and entered the Atlantic on November 7. Sarah's last letter asked her mother-in-law to tell Arthur she would remember anything on the voyage he would like to hear.\n6. The Canadian brigantine Dei Gratia (Captain David Morehouse, first mate Oliver Deveau) left New York for Gibraltar eight days later on a similar route.\n7. On December 4, 1872, between the Azores and Portugal, Dei Gratia sighted a ship moving erratically, with no one on deck and no answer to signals. Deveau and second mate John Wright rowed over: it was the Mary Celeste, deserted.\n8. What they found: sails partly set and some torn away, rigging damaged with ropes hanging over the side; two hatches open; the single lifeboat missing; the compass housing knocked out of place with its glass broken; about three and a half feet of water in the hold — significant but not alarming; a makeshift sounding rod abandoned on deck.\n9. The cargo of alcohol was intact, there was plenty of food and water, and personal belongings were left behind. Most ship's papers and the captain's navigational instruments were gone. No sign of fire or violence: the evidence pointed to an orderly departure by the lifeboat.\n10. The last log entry was 8 am on November 25, placing the ship near Santa Maria Island in the Azores — nearly 400 nautical miles from where it was found.\n11. Dei Gratia sailed the ship to Gibraltar. At the salvage hearings (from December 17, 1872), the Attorney General, Frederick Solly-Flood, was convinced of a crime; an inspector reported cuts on the bow and possible traces of blood. Theories of mutiny, piracy and insurance fraud were examined; no convincing evidence was found, but suspicion kept the salvage award relatively low.\n12. Nobody who had been aboard — Briggs, Sarah, Sophia or the crew — was ever seen or heard from again.\n13. Proposed explanations include a false alarm about water in the hold (perhaps after a waterspout) and fumes or a small explosion from the alcohol barrels prompting Briggs to order everyone into the lifeboat, after which the ship drifted away; a 2006 experiment showed such a blast could leave no scorch marks. None has been proven.\n14. In 1884 Arthur Conan Doyle wrote a short story based on the mystery, which popularized the misspelling 'Marie Celeste'. In 1885 a later captain deliberately wrecked the ship on a reef off Haiti in an insurance fraud.\n",
  "plan": [
-  {"title": "Beautiful Trim", "beats": "New York, November 1872: Briggs, his ship, his wife and baby daughter, the son left behind, the alcohol cargo, his confident letter (facts 1-4).", "facts": [1,2,3,4], "image": "a 19th-century brigantine moored at a wooden New York East River pier in autumn 1872, barrels stacked on the dock, misty morning, gas lamps, no people in close-up"},
-  {"title": "Into the Atlantic", "beats": "The wait off Staten Island, Sarah's last letter for Arthur, the departure into the Atlantic; the Dei Gratia following eight days later (facts 5-6).", "facts": [5,6], "image": "an ink-written letter and a child's small wooden toy on a ship's cabin table lit by an oil lamp, 1870s, through a porthole the grey sea"},
-  {"title": "A Ship Without a Helmsman", "beats": "December 4: the Dei Gratia spots a ship moving erratically, no one on deck, no reply; Deveau and Wright row across (fact 7).", "facts": [7], "image": "view from a 19th-century ship's deck toward a distant brigantine with ragged sails on a heaving grey sea, two sailors lowering a rowboat"},
-  {"title": "Everything in Its Place", "beats": "What the boarders found aboard: damage, open hatches, missing lifeboat, broken compass, water in the hold, sounding rod; but cargo, food and belongings intact; papers and instruments gone (facts 8-9).", "facts": [8,9], "image": "an abandoned 1870s ship's cabin, wet floor, a sheathed sword under a bunk, scattered personal items, grey light through a skylight"},
-  {"title": "The Last Entry", "beats": "The log's final line on November 25 near Santa Maria; the ship sailed on alone for some 400 nautical miles (fact 10).", "facts": [10], "image": "an open leather-bound ship's logbook with faded handwriting on a wooden chart table, brass dividers, candle stub, 1870s, shallow focus, no readable text"},
-  {"title": "The Court at Gibraltar", "beats": "Gibraltar hearings: Solly-Flood's certainty of a crime, cuts on the bow, possible blood; mutiny, piracy, fraud examined; nothing proven; low award (fact 11).", "facts": [11], "image": "the Rock of Gibraltar at dusk seen from the harbour, 1870s sailing ships at anchor, warm lamplight on the waterfront"},
-  {"title": "The Empty Lifeboat", "beats": "Nobody was ever found; the leading theories — false alarm, alcohol fumes or a small explosion, a drifting ship leaving a lifeboat behind — none proven; Conan Doyle's story and the ship's ignoble end off Haiti; land the ending on the family that never came home (facts 12-14).", "facts": [12,13,14], "image": "a small wooden rowboat alone on a vast dark ocean at dawn, far away a sailing ship disappearing into mist"}
- ]
+  {
+   "title": "Beautiful Trim",
+   "beats": "New York, November 1872: Briggs, his ship, his wife and baby daughter, the son left behind, the alcohol cargo, his confident letter (facts 1-4).",
+   "facts": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "image": "a 19th-century brigantine moored at a wooden New York East River pier in autumn 1872, barrels stacked on the dock, misty morning, gas lamps, no people in close-up"
+  },
+  {
+   "title": "Into the Atlantic",
+   "beats": "The wait off Staten Island, Sarah's last letter for Arthur, the departure into the Atlantic; the Dei Gratia following eight days later (facts 5-6).",
+   "facts": [
+    5,
+    6
+   ],
+   "image": "an ink-written letter and a child's small wooden toy on a ship's cabin table lit by an oil lamp, 1870s, through a porthole the grey sea"
+  },
+  {
+   "title": "A Ship Without a Helmsman",
+   "beats": "December 4: the Dei Gratia spots a ship moving erratically, no one on deck, no reply; Deveau and Wright row across (fact 7).",
+   "facts": [
+    7
+   ],
+   "image": "view from a 19th-century ship's deck toward a distant brigantine with ragged sails on a heaving grey sea, two sailors lowering a rowboat"
+  },
+  {
+   "title": "Everything in Its Place",
+   "beats": "What the boarders found aboard: damage, open hatches, missing lifeboat, broken compass, water in the hold, sounding rod; but cargo, food and belongings intact; papers and instruments gone (facts 8-9).",
+   "facts": [
+    8,
+    9
+   ],
+   "image": "an abandoned 1870s ship's cabin, wet floor, a sheathed sword under a bunk, scattered personal items, grey light through a skylight"
+  },
+  {
+   "title": "The Last Entry",
+   "beats": "The log's final line on November 25 near Santa Maria; the ship sailed on alone for some 400 nautical miles (fact 10).",
+   "facts": [
+    10
+   ],
+   "image": "an open leather-bound ship's logbook with faded handwriting on a wooden chart table, brass dividers, candle stub, 1870s, shallow focus, no readable text"
+  },
+  {
+   "title": "The Court at Gibraltar",
+   "beats": "Gibraltar hearings: Solly-Flood's certainty of a crime, cuts on the bow, possible blood; mutiny, piracy, fraud examined; nothing proven; low award (fact 11).",
+   "facts": [
+    11
+   ],
+   "image": "the Rock of Gibraltar at dusk seen from the harbour, 1870s sailing ships at anchor, warm lamplight on the waterfront"
+  },
+  {
+   "title": "The Empty Lifeboat",
+   "beats": "Nobody was ever found; the leading theories — false alarm, alcohol fumes or a small explosion, a drifting ship leaving a lifeboat behind — none proven; Conan Doyle's story and the ship's ignoble end off Haiti; land the ending on the family that never came home (facts 12-14).",
+   "facts": [
+    12,
+    13,
+    14
+   ],
+   "image": "a small wooden rowboat alone on a vast dark ocean at dawn, far away a sailing ship disappearing into mist"
+  }
+ ],
+ "en_edition": {
+  "title": "The Ship That Sailed Without Them",
+  "subtitle": "The true mystery of the Mary Celeste",
+  "hook": "In 1872 a ship was found sailing the Atlantic with its cargo intact, its food stocked — and not one living soul aboard.",
+  "chapters": [
+   {
+    "n": 1,
+    "title": "Beautiful Trim",
+    "text": "The Mary Celeste lay at Pier 50 on New York's East River, her hull dark against the soot-stained skyline. She had been launched in Nova Scotia in 1861 under another name, Amazon, and renamed under American ownership. Now she was a sturdy brigantine, her masts tall, her rigging tight as a violin string. Captain Benjamin Briggs, who owned a share in her, ran his eyes along her frame with quiet satisfaction.\n\nInto the hold went the cargo: 1,701 barrels of alcohol, stacked in neat rows, bound for Genoa in Italy. Briggs was taking more than cargo. His wife Sarah would sail with him, and their two-year-old daughter Sophia. Their son Arthur, old enough for school, would stay at home with his grandmother.\n\nSeven crewmen signed on, among them the first mate, Albert Richardson, and four German seamen from the Frisian Islands, later remembered as peaceable and first-class sailors.\n\nOn November 3, Benjamin sat at his desk, pen scratching across paper. \"Our vessel is in beautiful trim,\" he wrote to his mother, \"and I hope we shall have a fine passage.\"",
+    "qa_unsupported": [
+     "Built in Nova Scotia and newly christened under American ownership",
+     "He had spent years earning command of her",
+     "Inside the hold, workers rolled the final barrels of Napa Valley brandy across the planks",
+     "Alcohol was volatile, but it was also valuable, and this shipment would make or break the voyage",
+     "She had written her mother-in-law a final note earlier that morning—something for Arthur to remember her by"
+    ]
+   },
+   {
+    "n": 2,
+    "title": "Into the Atlantic",
+    "text": "On November 5, 1872, the Mary Celeste left the pier. The weather turned against her almost at once, and she waited off Staten Island, rocking at anchor while Captain Briggs watched the sky.\n\nSarah used the delay to write one more letter, to her mother-in-law. She asked her to tell Arthur that she would remember anything on the voyage he would like to hear about. It was a mother's promise to a little boy left on shore.\n\nOn November 7 the sky cleared. The Mary Celeste slipped out into the open Atlantic, and New York faded into the mist behind her.\n\nEight days later, another brigantine left New York on a similar route: the Canadian ship Dei Gratia, under Captain David Morehouse, with Oliver Deveau as first mate, bound for Gibraltar. No one aboard either ship could know that their paths would cross again, in the middle of the ocean, in a way no sailor would ever forget.",
+    "qa_unsupported": [
+     "The wind had picked up along the harbor, tugging at the Mary Celeste’s taut rigging as she rocked gently at anchor off the southern tip of Staten Island.",
+     "Captain Briggs stood at the rail, coat flapping, eyes fixed on the sky. Rain clouds loomed in the east. They would wait for better winds.",
+     "Sarah clutched Sophia tightly beneath the canvas awning, shielding her daughter from the chill.",
+     "The note she’d penned that morning sat folded in her pocket, addressed to Arthur.",
+     "*Tell him I’ll remember whatever he wants*, she’d written.",
+     "By dawn, the sea had smoothed itself.",
+     "The Mary Celeste slipped free of the mooring lines and pushed into the open waters of the Atlantic.",
+     "Behind her, New York faded into the mist.",
+     "Eight days later, the Canadian brigantine Dei Gratia cast off from the same wharf, bound southward."
+    ]
+   },
+   {
+    "n": 3,
+    "title": "A Ship Without a Helmsman",
+    "text": "On December 4, 1872, somewhere between the Azores and the coast of Portugal, the lookout on the Dei Gratia saw a ship on the horizon. Something about her was wrong. She was moving erratically, as if no one were steering. There was no one on deck. Signals went unanswered.\n\nCaptain Morehouse watched her through the haze. At the rail, Oliver Deveau studied her lines. The two ships came closer, and the stranger kept her silence.\n\nDeveau and the second mate, John Wright, lowered a boat and rowed across the grey swell. As they drew near, they could read the name on her stern. It was the Mary Celeste — the ship that had left New York eight days ahead of them.\n\nThey climbed aboard. No one came to meet them. No voice answered their calls. The only sounds were the creak of timber and the wind in the loose rigging.",
+    "qa_unsupported": [
+     "Its sails hung unevenly",
+     "No signal flags, no answering horn.",
+     "It moved with a list, as if tossed by unseen hands.",
+     "At the rail, first mate Oliver Deveau narrowed his eyes. “That’s no storm damage,” he muttered.",
+     "Their oars cut slow arcs through the water, the wind dead against them.",
+     "The air smelled of salt and something older—wood soaked, tar dried, and the faint musk of human absence.",
+     "The Dei Gratia loomed behind them, tethered now to the only ghost-ship the sea had ever shown them."
+    ]
+   },
+   {
+    "n": 4,
+    "title": "Everything in Its Place",
+    "text": "Deveau moved slowly across the deck. Some sails were still partly set; others had been torn away. Rigging was damaged, and ropes trailed over the side into the sea. Two hatches stood open. The ship's single lifeboat was gone.\n\nThe compass housing had been knocked out of place, its glass broken. In the hold, they found about three and a half feet of water — a significant amount, but not enough to sink her. On deck lay a makeshift sounding rod, the kind used to measure water in the hold, abandoned where someone had dropped it.\n\nYet the 1,701 barrels of alcohol were intact. There was plenty of food and fresh water. The crew's belongings were still there. Most of the ship's papers were missing, and so were the captain's navigational instruments.\n\nThere was no sign of fire. No sign of a fight. Everything pointed to an orderly departure by the lifeboat. Whatever had made them leave, they had gone calmly — and they had never come back.",
+    "qa_unsupported": []
+   },
+   {
+    "n": 5,
+    "title": "The Last Entry",
+    "text": "In the captain's cabin, Deveau found the log. The last entry had been written at 8 am on November 25. It placed the Mary Celeste near Santa Maria Island in the Azores.\n\nThat was nearly 400 nautical miles from where the Dei Gratia had found her.\n\nFor more than a week, then, the ship had sailed on alone. No hand at the wheel, no voice giving orders, no one to trim the sails. She had crossed hundreds of miles of open Atlantic with her cargo, her food and her water, carrying nothing but the belongings of the people who had left her.\n\nSomewhere near the Azores, the story of Captain Briggs, his family and his crew had stopped. The ship's story had simply continued without them.\n\nMorehouse made his decision. The Mary Celeste would not be left to drift. His men would sail her to Gibraltar, and the sea's strangest question would go with them.",
+    "qa_unsupported": [
+     "The last line in the logbook was neat, deliberate, almost serene.",
+     "*November 25. Lat. 38° 30' N., Lon. 27° W. Fine weather.*",
+     "It was signed *B. Briggs*, the ink still fresh enough to smudge beneath a gloved finger.",
+     "A child’s shoe lay near the galley door, left mid-step.",
+     "Even the mess tin beside the captain’s bunk gleamed clean, as though he’d finished eating before the decision came."
+    ]
+   },
+   {
+    "n": 6,
+    "title": "The Court at Gibraltar",
+    "text": "The Dei Gratia brought the Mary Celeste into Gibraltar, and on December 17, 1872, the salvage hearings began. The question was simple: what reward did her rescuers deserve? The answer would prove far from simple.\n\nThe Attorney General, Frederick Solly-Flood, was convinced that a crime had been committed. An inspector reported cuts on the bow and what might be traces of blood. Had the crew mutinied? Had pirates boarded her? Was it a plot to defraud the insurers?\n\nEach theory was examined, one after another. None was supported by convincing evidence. The cargo had not been stolen. There was no sign of violence aboard.\n\nBut suspicion lingered over the courtroom. In the end, the men of the Dei Gratia received a salvage award that was relatively low — the price, perhaps, of having found a mystery that no one could explain. The Mary Celeste had yielded no answers, only a silence deeper than the Atlantic itself.",
+    "qa_unsupported": [
+     "The courtroom in Gibraltar was crowded with men who made their livings from the sea.",
+     "He spoke of a crime committed, citing cuts along the Mary Celeste’s bow and possible traces of blood.",
+     "An inspector confirmed the damage but offered no proof of foul play.",
+     "Witnesses spoke of calmness, of a vessel that seemed to drift apart from its people."
+    ]
+   },
+   {
+    "n": 7,
+    "title": "The Empty Lifeboat",
+    "text": "Benjamin Briggs, Sarah, little Sophia and the seven men of the crew were never seen or heard from again.\n\nPeople have searched for an explanation ever since. One theory is a false alarm: a sudden fear that the ship was taking on water, perhaps after a waterspout, made the captain order everyone into the lifeboat. Another is that fumes, or a small explosion, from the barrels of alcohol frightened them into the boat — and the ship sailed off without them. In 2006 an experiment showed that such a blast could leave no scorch marks at all. But none of these explanations has ever been proven.\n\nIn 1884, a young writer named Arthur Conan Doyle wrote a short story based on the mystery. It spread the misspelling \"Marie Celeste\" around the world. A year later, in 1885, a later captain deliberately wrecked the ship on a reef off Haiti in an insurance fraud.\n\nOn shore, a boy named Arthur waited for the stories his mother had promised him. The sea never gave them back.",
+    "qa_unsupported": [
+     "The lifeboat was gone—empty, or so it seemed—but not a trace of it remained in the water or along the decks.",
+     "It had vanished like breath in fog.",
+     "A British scientist later tested the theory: alcohol vapors, ignited, could scatter men from the deck without leaving a mark, only memory.",
+     "But no one remembered.",
+     "By then, the real ship had already met its end—not with a storm, but with a lie.",
+     "In 1885, another captain ran her onto a reef in Haiti for money, her bones scattered like the lives she once bore.",
+     "Their story was written in silence, in empty cabins, and in the cold arithmetic of lost accounts."
+    ]
+   }
+  ]
+ }
 }
