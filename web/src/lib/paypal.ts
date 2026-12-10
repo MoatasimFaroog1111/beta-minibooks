@@ -4,15 +4,17 @@ export const paypalMode = () => (env("PAYPAL_ENV").toLowerCase() === "live" ? "l
 const base = () => (paypalMode() === "live" ? "https://api-m.paypal.com" : "https://api-m.sandbox.paypal.com");
 export const paypalClientId = () => env("PAYPAL_CLIENT_ID") || env("NEXT_PUBLIC_PAYPAL_CLIENT_ID");
 
-export async function accessToken() {
+export const paypalEnvRaw = () => env("PAYPAL_ENV");
+export async function accessToken(mode: "live" | "sandbox" = paypalMode()) {
   const id = paypalClientId(), sec = env("PAYPAL_CLIENT_SECRET");
   if (!id || !sec) throw new Error("PayPal credentials missing");
-  const r = await fetch(`${base()}/v1/oauth2/token`, {
+  const url = mode === "live" ? "https://api-m.paypal.com" : "https://api-m.sandbox.paypal.com";
+  const r = await fetch(`${url}/v1/oauth2/token`, {
     method: "POST",
     headers: { Authorization: `Basic ${Buffer.from(`${id}:${sec}`).toString("base64")}`, "Content-Type": "application/x-www-form-urlencoded" },
     body: "grant_type=client_credentials", cache: "no-store",
   });
-  if (!r.ok) throw new Error(`PayPal auth failed ${r.status} (${paypalMode()})`);
+  if (!r.ok) throw new Error(`PayPal auth failed ${r.status} (${mode})`);
   return (await r.json()).access_token as string;
 }
 
