@@ -1,0 +1,29 @@
+{
+ "slug": "titanic",
+ "lang": "en",
+ "reviewer": "Claude (editorial review)",
+ "reason": "model invented or distorted details not in the fact sheet",
+ "removed": [
+  "launch into the River Lagan (not in sources)",
+  "\"the New York liner\" (it was the liner named New York)",
+  "Murdoch \"turned hard to port, wrenching the wheel\" and \"rang the engines to reverse\" (fact: ordered steered around and engines stopped)",
+  "\"Chief Officer Moody and Captain Smith\" chart-table scene with the chief engineer (invented)",
+  "oars snapping, ropes tangling (invented)",
+  "CQD/SOS anecdote, Carpathia \"thirty miles\", Mount Temple \"forty-five\" (not in sheet)",
+  "\"screams of steel or the cries of the dying\" (tone)",
+  "\"three thousand meters\" (fact: more than 3,700 m)",
+  "\"soundless crack\", \"debris in the morning\" (invented)"
+ ],
+ "added": [
+  "Cherbourg and Queenstown calls",
+  "Californian message text verbatim",
+  "lifeboats ~60% average fill",
+  "Morse lamp and rockets",
+  "inquiry findings and new laws",
+  "wreck protected as underwater cultural heritage"
+ ],
+ "images": {
+  "ch3": "iceberg drawn floating in the sky — redrawn at water level",
+  "ch4": "garbled lettering on lifeboat — redrawn without text"
+ }
+}

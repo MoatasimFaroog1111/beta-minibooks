@@ -1,0 +1,24 @@
+{
+ "slug": "voynich",
+ "lang": "en",
+ "reviewer": "Claude (editorial review)",
+ "reason": "model invented details not in the fact sheet",
+ "removed": [
+  "candlelit study / \"worn leather\" binding",
+  "Kircher opening the bundle and his reactions (not documented)",
+  "\"anatomies\" and \"blank or torn\" pages (sheet: missing pages via numbering gaps)",
+  "\"by 1912 the library had grown too vast\" (sheet: 1903 Jesuits short of money decided to sell)",
+  "manuscripts \"wrapped in protective cloth\"",
+  "\"tiny indentations, microscopic symbols\" theory (that was Newbold, debunked)",
+  "Anne Nill \"unable to sell when she tried in 1961\" (she sold it to Kraus in 1961)",
+  "\"ink blisters and paper flaws\" (sheet: cracks in dried ink)"
+ ],
+ "added": [
+  "vellum, 240 pages, 38,000 words / 9,000 unique, size",
+  "Horcicky signature",
+  "Roger Bacon theory discredited by dating",
+  "Prescott Currier",
+  "Ethel Voynich daughter of George Boole",
+  "zodiac described as calendar illustrations only, no astrological claims"
+ ]
+}

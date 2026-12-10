@@ -63,5 +63,22 @@
    "es"
   ],
   "tag": "tr"
+ },
+ {
+  "slug": "titanic",
+  "stages": [
+   "fr",
+   "es",
+   "img"
+  ],
+  "tag": "tr"
+ },
+ {
+  "slug": "voynich",
+  "stages": [
+   "fr",
+   "es"
+  ],
+  "tag": "tr"
  }
 ]
