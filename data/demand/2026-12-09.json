@@ -1,0 +1,1705 @@
+{
+ "date": "2026-12-09",
+ "window": [
+  "2026-08-12",
+  "2026-12-09"
+ ],
+ "method": [
+  "Scores candidate true stories by measured reader interest in the four target languages,",
+  "using Wikimedia pageview statistics (public, free): last-90-day views per language,",
+  "30-day trend vs the previous 90 days, and whether each language has an article",
+  "(a proxy for local familiarity and for source material to fact-check against)."
+ ],
+ "weights": {
+  "en": 0.35,
+  "ar": 0.25,
+  "fr": 0.2,
+  "es": 0.2
+ },
+ "ranking": [
+  {
+   "slug": "titanic",
+   "title": "Titanic",
+   "genre": "disaster",
+   "score": 4.816,
+   "demand": 4.917,
+   "momentum": -0.168,
+   "coverage": 4,
+   "langs": {
+    "en": {
+     "article": "Titanic",
+     "v90": 524366,
+     "trend": 1.01,
+     "hot": false
+    },
+    "ar": {
+     "article": "آر إم إس تيتانيك",
+     "v90": 10754,
+     "trend": 0.79,
+     "hot": false
+    },
+    "fr": {
+     "article": "Titanic",
+     "v90": 64373,
+     "trend": 0.99,
+     "hot": false
+    },
+    "es": {
+     "article": "RMS Titanic",
+     "v90": 53191,
+     "trend": 0.77,
+     "hot": false
+    }
+   }
+  },
+  {
+   "slug": "mary-celeste",
+   "title": "Mary Celeste",
+   "genre": "mystery",
+   "score": 4.691,
+   "demand": 4.097,
+   "momentum": 0.491,
+   "coverage": 4,
+   "langs": {
+    "en": {
+     "article": "Mary Celeste",
+     "v90": 119609,
+     "trend": 1.94,
+     "hot": true
+    },
+    "ar": {
+     "article": "ماري سليست",
+     "v90": 1501,
+     "trend": 1.74,
+     "hot": false
+    },
+    "fr": {
+     "article": "Mary Celeste",
+     "v90": 7062,
+     "trend": 0.81,
+     "hot": false
+    },
+    "es": {
+     "article": "Mary Celeste",
+     "v90": 6011,
+     "trend": 1.13,
+     "hot": false
+    }
+   }
+  },
+  {
+   "slug": "voynich-manuscript",
+   "title": "Voynich manuscript",
+   "genre": "mystery",
+   "score": 4.582,
+   "demand": 4.791,
+   "momentum": -0.349,
+   "coverage": 4,
+   "langs": {
+    "en": {
+     "article": "Voynich manuscript",
+     "v90": 398086,
+     "trend": 0.64,
+     "hot": false
+    },
+    "ar": {
+     "article": "مخطوطة فوينيتش",
+     "v90": 6721,
+     "trend": 0.7,
+     "hot": false
+    },
+    "fr": {
+     "article": "Manuscrit de Voynich",
+     "v90": 27756,
+     "trend": 1.09,
+     "hot": false
+    },
+    "es": {
+     "article": "Manuscrito Voynich",
+     "v90": 85059,
+     "trend": 0.71,
+     "hot": false
+    }
+   }
+  },
+  {
+   "slug": "db-cooper",
+   "title": "D. B. Cooper",
+   "genre": "mystery",
+   "score": 4.568,
+   "demand": 4.544,
+   "momentum": 0.039,
+   "coverage": 4,
+   "langs": {
+    "en": {
+     "article": "D. B. Cooper",
+     "v90": 353029,
+     "trend": 0.97,
+     "hot": false
+    },
+    "ar": {
+     "article": "دي. بي. كوبر",
+     "v90": 2893,
+     "trend": 0.81,
+     "hot": false
+    },
+    "fr": {
+     "article": "D. B. Cooper",
+     "v90": 11655,
+     "trend": 1.26,
+     "hot": false
+    },
+    "es": {
+     "article": "D. B. Cooper",
+     "v90": 41614,
+     "trend": 1.07,
+     "hot": false
+    }
+   }
+  },
+  {
+   "slug": "mata-hari",
+   "title": "Mata Hari",
+   "genre": "espionage",
+   "score": 4.551,
+   "demand": 4.393,
+   "momentum": 0.263,
+   "coverage": 4,
+   "langs": {
+    "en": {
+     "article": "Mata Hari",
+     "v90": 162487,
+     "trend": 1.31,
+     "hot": false
+    },
+    "ar": {
+     "article": "ماتا هاري",
+     "v90": 1114,
+     "trend": 0.83,
+     "hot": false
+    },
+    "fr": {
+     "article": "Mata Hari",
+     "v90": 39765,
+     "trend": 1.4,
+     "hot": false
+    },
+    "es": {
+     "article": "Mata Hari",
+     "v90": 27517,
+     "trend": 1.26,
+     "hot": false
+    }
+   }
+  },
+  {
+   "slug": "dyatlov-pass",
+   "title": "Dyatlov Pass incident",
+   "genre": "mystery",
+   "score": 4.523,
+   "demand": 4.523,
+   "momentum": 0.0,
+   "coverage": 4,
+   "langs": {
+    "en": {
+     "article": "Dyatlov Pass incident",
+     "v90": 242152,
+     "trend": 0.7,
+     "hot": false
+    },
+    "ar": {
+     "article": "حادثة معبر دياتلوف",
+     "v90": 3797,
+     "trend": 1.22,
+     "hot": false
+    },
+    "fr": {
+     "article": "Affaire du col Dyatlov",
+     "v90": 12332,
+     "trend": 0.85,
+     "hot": false
+    },
+    "es": {
+     "article": "Incidente del paso Diátlov",
+     "v90": 42485,
+     "trend": 1.23,
+     "hot": false
+    }
+   }
+  },
+  {
+   "slug": "lawrence-of-arabia",
+   "title": "T. E. Lawrence",
+   "genre": "adventure",
+   "score": 4.44,
+   "demand": 4.631,
+   "momentum": -0.317,
+   "coverage": 4,
+   "langs": {
+    "en": {
+     "article": "T. E. Lawrence",
+     "v90": 287741,
+     "trend": 0.95,
+     "hot": false
+    },
+    "ar": {
+     "article": "توماس إدوارد لورنس",
+     "v90": 13210,
+     "trend": 0.87,
+     "hot": false
+    },
+    "fr": {
+     "article": "Thomas Edward Lawrence",
+     "v90": 17743,
+     "trend": 0.58,
+     "hot": false
+    },
+    "es": {
+     "article": "Thomas Edward Lawrence",
+     "v90": 15842,
+     "trend": 0.81,
+     "hot": false
+    }
+   }
+  },
+  {
+   "slug": "amelia-earhart",
+   "title": "Amelia Earhart",
+   "genre": "mystery",
+   "score": 4.425,
+   "demand": 4.634,
+   "momentum": -0.349,
+   "coverage": 4,
+   "langs": {
+    "en": {
+     "article": "Amelia Earhart",
+     "v90": 593270,
+     "trend": 0.46,
+     "hot": false
+    },
+    "ar": {
+     "article": "أميليا إيرهارت",
+     "v90": 1898,
+     "trend": 0.84,
+     "hot": false
+    },
+    "fr": {
+     "article": "Amelia Earhart",
+     "v90": 28659,
+     "trend": 1.15,
+     "hot": false
+    },
+    "es": {
+     "article": "Amelia Earhart",
+     "v90": 32491,
+     "trend": 0.69,
+     "hot": false
+    }
+   }
+  },
+  {
+   "slug": "andes-flight-571",
+   "title": "Uruguayan Air Force Flight 571",
+   "genre": "survival",
+   "score": 4.329,
+   "demand": 4.364,
+   "momentum": -0.059,
+   "coverage": 4,
+   "langs": {
+    "en": {
+     "article": "Uruguayan Air Force Flight 571",
+     "v90": 200802,
+     "trend": 1.42,
+     "hot": false
+    },
+    "ar": {
+     "article": "رحلة سلاح الجو الأوروغواياني رقم 571",
+     "v90": 1031,
+     "trend": 0.76,
+     "hot": false
+    },
+    "fr": {
+     "article": "Vol Fuerza Aérea Uruguaya 571",
+     "v90": 15593,
+     "trend": 0.8,
+     "hot": false
+    },
+    "es": {
+     "article": "Vuelo 571 de la Fuerza Aérea Uruguaya",
+     "v90": 38043,
+     "trend": 0.86,
+     "hot": false
+    }
+   }
+  },
+  {
+   "slug": "ibn-battuta",
+   "title": "Ibn Battuta",
+   "genre": "adventure",
+   "score": 4.293,
+   "demand": 4.384,
+   "momentum": -0.152,
+   "coverage": 4,
+   "langs": {
+    "en": {
+     "article": "Ibn Battuta",
+     "v90": 95963,
+     "trend": 0.83,
+     "hot": false
+    },
+    "ar": {
+     "article": "ابن بطوطة",
+     "v90": 17688,
+     "trend": 1.07,
+     "hot": false
+    },
+    "fr": {
+     "article": "Ibn Battûta",
+     "v90": 14093,
+     "trend": 0.9,
+     "hot": false
+    },
+    "es": {
+     "article": "Ibn Battuta",
+     "v90": 5521,
+     "trend": 0.8,
+     "hot": false
+    }
+   }
+  },
+  {
+   "slug": "garbo-spy",
+   "title": "Juan Pujol García",
+   "genre": "espionage",
+   "score": 4.212,
+   "demand": 3.912,
+   "momentum": 0.5,
+   "coverage": 4,
+   "langs": {
+    "en": {
+     "article": "Juan Pujol García",
+     "v90": 83426,
+     "trend": 2.54,
+     "hot": false
+    },
+    "ar": {
+     "article": "خوان بوجول غارثيا",
+     "v90": 440,
+     "trend": 1.06,
+     "hot": false
+    },
+    "fr": {
+     "article": "Joan Pujol Garcia",
+     "v90": 2983,
+     "trend": 1.02,
+     "hot": false
+    },
+    "es": {
+     "article": "Joan Pujol",
+     "v90": 14713,
+     "trend": 1.89,
+     "hot": false
+    }
+   }
+  },
+  {
+   "slug": "harry-houdini",
+   "title": "Harry Houdini",
+   "genre": "showman",
+   "score": 4.206,
+   "demand": 4.506,
+   "momentum": -0.5,
+   "coverage": 4,
+   "langs": {
+    "en": {
+     "article": "Harry Houdini",
+     "v90": 415955,
+     "trend": 0.48,
+     "hot": false
+    },
+    "ar": {
+     "article": "هاري هوديني",
+     "v90": 1214,
+     "trend": 0.79,
+     "hot": false
+    },
+    "fr": {
+     "article": "Harry Houdini",
+     "v90": 21372,
+     "trend": 0.79,
+     "hot": false
+    },
+    "es": {
+     "article": "Harry Houdini",
+     "v90": 32498,
+     "trend": 0.71,
+     "hot": false
+    }
+   }
+  },
+  {
+   "slug": "hiroo-onoda",
+   "title": "Hiroo Onoda",
+   "genre": "survival",
+   "score": 4.188,
+   "demand": 4.246,
+   "momentum": -0.097,
+   "coverage": 4,
+   "langs": {
+    "en": {
+     "article": "Hiroo Onoda",
+     "v90": 137606,
+     "trend": 1.07,
+     "hot": false
+    },
+    "ar": {
+     "article": "هيرو أونودا",
+     "v90": 2140,
+     "trend": 0.88,
+     "hot": false
+    },
+    "fr": {
+     "article": "Hirō Onoda",
+     "v90": 9541,
+     "trend": 0.65,
+     "hot": false
+    },
+    "es": {
+     "article": "Hirō Onoda",
+     "v90": 12500,
+     "trend": 1.14,
+     "hot": false
+    }
+   }
+  },
+  {
+   "slug": "tutankhamun-tomb",
+   "title": "KV62",
+   "genre": "discovery",
+   "score": 4.156,
+   "demand": 3.856,
+   "momentum": 0.5,
+   "coverage": 4,
+   "langs": {
+    "en": {
+     "article": "Tomb of Tutankhamun",
+     "v90": 54571,
+     "trend": 0.91,
+     "hot": false
+    },
+    "ar": {
+     "article": "مقبرة توت عنخ آمون",
+     "v90": 352,
+     "trend": 68.6,
+     "hot": false
+    },
+    "fr": {
+     "article": "Tombeau de Toutânkhamon",
+     "v90": 9038,
+     "trend": 0.88,
+     "hot": false
+    },
+    "es": {
+     "article": "KV62",
+     "v90": 7059,
+     "trend": 0.77,
+     "hot": false
+    }
+   }
+  },
+  {
+   "slug": "great-emu-war",
+   "title": "Emu War",
+   "genre": "oddity",
+   "score": 4.154,
+   "demand": 4.196,
+   "momentum": -0.07,
+   "coverage": 4,
+   "langs": {
+    "en": {
+     "article": "Emu War",
+     "v90": 179497,
+     "trend": 1.1,
+     "hot": false
+    },
+    "ar": {
+     "article": "حرب الإيمو",
+     "v90": 937,
+     "trend": 1.11,
+     "hot": false
+    },
+    "fr": {
+     "article": "Guerre des émeus",
+     "v90": 11319,
+     "trend": 0.93,
+     "hot": false
+    },
+    "es": {
+     "article": "Guerra del Emú",
+     "v90": 10422,
+     "trend": 0.67,
+     "hot": false
+    }
+   }
+  },
+  {
+   "slug": "harriet-tubman",
+   "title": "Harriet Tubman",
+   "genre": "escape",
+   "score": 4.144,
+   "demand": 4.177,
+   "momentum": -0.055,
+   "coverage": 4,
+   "langs": {
+    "en": {
+     "article": "Harriet Tubman",
+     "v90": 220998,
+     "trend": 0.95,
+     "hot": false
+    },
+    "ar": {
+     "article": "هاريت توبمان",
+     "v90": 668,
+     "trend": 1.04,
+     "hot": false
+    },
+    "fr": {
+     "article": "Harriet Tubman",
+     "v90": 12855,
+     "trend": 1.1,
+     "hot": false
+    },
+    "es": {
+     "article": "Harriet Tubman",
+     "v90": 7752,
+     "trend": 0.76,
+     "hot": false
+    }
+   }
+  },
+  {
+   "slug": "apollo-13",
+   "title": "Apollo 13",
+   "genre": "survival",
+   "score": 4.024,
+   "demand": 4.123,
+   "momentum": -0.164,
+   "coverage": 4,
+   "langs": {
+    "en": {
+     "article": "Apollo 13",
+     "v90": 158968,
+     "trend": 0.9,
+     "hot": false
+    },
+    "ar": {
+     "article": "أبولو 13",
+     "v90": 627,
+     "trend": 1.29,
+     "hot": false
+    },
+    "fr": {
+     "article": "Apollo 13",
+     "v90": 10069,
+     "trend": 0.74,
+     "hot": false
+    },
+    "es": {
+     "article": "Apolo 13",
+     "v90": 10270,
+     "trend": 0.64,
+     "hot": false
+    }
+   }
+  },
+  {
+   "slug": "zheng-he",
+   "title": "Zheng He",
+   "genre": "adventure",
+   "score": 4.005,
+   "demand": 4.061,
+   "momentum": -0.093,
+   "coverage": 4,
+   "langs": {
+    "en": {
+     "article": "Zheng He",
+     "v90": 77173,
+     "trend": 0.9,
+     "hot": false
+    },
+    "ar": {
+     "article": "تشنغ خه",
+     "v90": 3938,
+     "trend": 1.01,
+     "hot": false
+    },
+    "fr": {
+     "article": "Zheng He",
+     "v90": 5043,
+     "trend": 0.9,
+     "hot": false
+    },
+    "es": {
+     "article": "Zheng He",
+     "v90": 3574,
+     "trend": 0.94,
+     "hot": false
+    }
+   }
+  },
+  {
+   "slug": "escape-from-alcatraz",
+   "title": "June 1962 Alcatraz escape attempt",
+   "genre": "escape",
+   "score": 3.934,
+   "demand": 3.952,
+   "momentum": -0.029,
+   "coverage": 4,
+   "langs": {
+    "en": {
+     "article": "June 1962 Alcatraz escape",
+     "v90": 94896,
+     "trend": 1.18,
+     "hot": false
+    },
+    "ar": {
+     "article": "محاولة هروب ألكتراز في يونيو 1962",
+     "v90": 378,
+     "trend": 0.96,
+     "hot": false
+    },
+    "fr": {
+     "article": "Évasion d'Alcatraz",
+     "v90": 9208,
+     "trend": 0.7,
+     "hot": false
+    },
+    "es": {
+     "article": "Fuga de Alcatraz de junio de 1962",
+     "v90": 7247,
+     "trend": 1.08,
+     "hot": false
+    }
+   }
+  },
+  {
+   "slug": "dancing-plague",
+   "title": "Dancing plague of 1518",
+   "genre": "oddity",
+   "score": 3.889,
+   "demand": 4.164,
+   "momentum": -0.459,
+   "coverage": 4,
+   "langs": {
+    "en": {
+     "article": "Dancing plague of 1518",
+     "v90": 114310,
+     "trend": 0.87,
+     "hot": false
+    },
+    "ar": {
+     "article": "وباء الرقص",
+     "v90": 1231,
+     "trend": 0.59,
+     "hot": false
+    },
+    "fr": {
+     "article": "Épidémie dansante de 1518",
+     "v90": 11242,
+     "trend": 0.67,
+     "hot": false
+    },
+    "es": {
+     "article": "Epidemia de baile de 1518",
+     "v90": 11326,
+     "trend": 0.78,
+     "hot": false
+    }
+   }
+  },
+  {
+   "slug": "operation-mincemeat",
+   "title": "Operation Mincemeat",
+   "genre": "espionage",
+   "score": 3.844,
+   "demand": 3.93,
+   "momentum": -0.144,
+   "coverage": 4,
+   "langs": {
+    "en": {
+     "article": "Operation Mincemeat",
+     "v90": 173615,
+     "trend": 1.12,
+     "hot": false
+    },
+    "ar": {
+     "article": "عملية اللحم المفروم",
+     "v90": 400,
+     "trend": 0.88,
+     "hot": false
+    },
+    "fr": {
+     "article": "Opération Mincemeat",
+     "v90": 6527,
+     "trend": 0.87,
+     "hot": false
+    },
+    "es": {
+     "article": "Operación Mincemeat",
+     "v90": 2581,
+     "trend": 0.75,
+     "hot": false
+    }
+   }
+  },
+  {
+   "slug": "roanoke-colony",
+   "title": "Roanoke Colony",
+   "genre": "mystery",
+   "score": 3.844,
+   "demand": 4.079,
+   "momentum": -0.391,
+   "coverage": 4,
+   "langs": {
+    "en": {
+     "article": "Roanoke Colony",
+     "v90": 203177,
+     "trend": 0.73,
+     "hot": false
+    },
+    "ar": {
+     "article": "مستعمرة روانوك",
+     "v90": 417,
+     "trend": 1.01,
+     "hot": false
+    },
+    "fr": {
+     "article": "Colonie de Roanoke",
+     "v90": 6917,
+     "trend": 0.65,
+     "hot": false
+    },
+    "es": {
+     "article": "Colonia de Roanoke",
+     "v90": 9719,
+     "trend": 0.66,
+     "hot": false
+    }
+   }
+  },
+  {
+   "slug": "anna-anderson",
+   "title": "Anna Anderson",
+   "genre": "impostor",
+   "score": 3.816,
+   "demand": 3.821,
+   "momentum": -0.007,
+   "coverage": 4,
+   "langs": {
+    "en": {
+     "article": "Anna Anderson",
+     "v90": 58009,
+     "trend": 0.93,
+     "hot": false
+    },
+    "ar": {
+     "article": "آنا أندرسون",
+     "v90": 452,
+     "trend": 0.99,
+     "hot": false
+    },
+    "fr": {
+     "article": "Anna Anderson",
+     "v90": 5059,
+     "trend": 1.11,
+     "hot": false
+    },
+    "es": {
+     "article": "Anna Anderson",
+     "v90": 5524,
+     "trend": 0.95,
+     "hot": false
+    }
+   }
+  },
+  {
+   "slug": "tulip-mania",
+   "title": "Tulip mania",
+   "genre": "money",
+   "score": 3.754,
+   "demand": 3.732,
+   "momentum": 0.036,
+   "coverage": 4,
+   "langs": {
+    "en": {
+     "article": "Tulip mania",
+     "v90": 64280,
+     "trend": 1.09,
+     "hot": false
+    },
+    "ar": {
+     "article": "جنون التوليب",
+     "v90": 286,
+     "trend": 1.11,
+     "hot": false
+    },
+    "fr": {
+     "article": "Tulipomanie",
+     "v90": 4393,
+     "trend": 1.12,
+     "hot": false
+    },
+    "es": {
+     "article": "Tulipomanía",
+     "v90": 3411,
+     "trend": 0.78,
+     "hot": false
+    }
+   }
+  },
+  {
+   "slug": "frank-abagnale",
+   "title": "Frank Abagnale",
+   "genre": "con",
+   "note": "his own claims are disputed; would need a 'myth vs fact' angle",
+   "score": 3.751,
+   "demand": 4.395,
+   "momentum": -0.239,
+   "coverage": 4,
+   "langs": {
+    "en": {
+     "article": "Frank Abagnale",
+     "v90": 239479,
+     "trend": 0.84,
+     "hot": false
+    },
+    "ar": {
+     "article": "فرانك أباغنيل",
+     "v90": 2220,
+     "trend": 0.56,
+     "hot": false
+    },
+    "fr": {
+     "article": "Frank Abagnale, Jr.",
+     "v90": 13631,
+     "trend": 1.18,
+     "hot": false
+    },
+    "es": {
+     "article": "Frank Abagnale Jr.",
+     "v90": 17420,
+     "trend": 0.81,
+     "hot": false
+    }
+   }
+  },
+  {
+   "slug": "great-molasses-flood",
+   "title": "Great Molasses Flood",
+   "genre": "oddity",
+   "score": 3.745,
+   "demand": 3.776,
+   "momentum": -0.051,
+   "coverage": 4,
+   "langs": {
+    "en": {
+     "article": "Great Molasses Flood",
+     "v90": 156332,
+     "trend": 1.09,
+     "hot": false
+    },
+    "ar": {
+     "article": "كارثة دبس بوسطن",
+     "v90": 242,
+     "trend": 1.14,
+     "hot": false
+    },
+    "fr": {
+     "article": "Grande inondation de mélasse de Boston",
+     "v90": 3219,
+     "trend": 1.08,
+     "hot": false
+    },
+    "es": {
+     "article": "Gran inundación de melaza de Boston",
+     "v90": 1999,
+     "trend": 0.55,
+     "hot": false
+    }
+   }
+  },
+  {
+   "slug": "charles-ponzi",
+   "title": "Charles Ponzi",
+   "genre": "con",
+   "score": 3.738,
+   "demand": 3.773,
+   "momentum": -0.059,
+   "coverage": 4,
+   "langs": {
+    "en": {
+     "article": "Charles Ponzi",
+     "v90": 60338,
+     "trend": 0.92,
+     "hot": false
+    },
+    "ar": {
+     "article": "تشارلز بونزي",
+     "v90": 363,
+     "trend": 1.28,
+     "hot": false
+    },
+    "fr": {
+     "article": "Charles Ponzi",
+     "v90": 5183,
+     "trend": 0.8,
+     "hot": false
+    },
+    "es": {
+     "article": "Carlo Ponzi",
+     "v90": 3833,
+     "trend": 0.84,
+     "hot": false
+    }
+   }
+  },
+  {
+   "slug": "victor-lustig",
+   "title": "Victor Lustig",
+   "genre": "con",
+   "published": true,
+   "score": 3.736,
+   "demand": 3.634,
+   "momentum": 0.17,
+   "coverage": 4,
+   "langs": {
+    "en": {
+     "article": "Victor Lustig",
+     "v90": 28059,
+     "trend": 0.89,
+     "hot": false
+    },
+    "ar": {
+     "article": "فكتور لوستيج",
+     "v90": 635,
+     "trend": 0.99,
+     "hot": false
+    },
+    "fr": {
+     "article": "Victor Lustig",
+     "v90": 3922,
+     "trend": 1.25,
+     "hot": false
+    },
+    "es": {
+     "article": "Victor Lustig",
+     "v90": 1938,
+     "trend": 1.37,
+     "hot": false
+    }
+   }
+  },
+  {
+   "slug": "gregor-macgregor",
+   "title": "Gregor MacGregor",
+   "genre": "con",
+   "score": 3.657,
+   "demand": 3.357,
+   "momentum": 0.5,
+   "coverage": 4,
+   "langs": {
+    "en": {
+     "article": "Gregor MacGregor",
+     "v90": 21306,
+     "trend": 1.56,
+     "hot": false
+    },
+    "ar": {
+     "article": "غريغور ماكغريغور",
+     "v90": 124,
+     "trend": 1.18,
+     "hot": false
+    },
+    "fr": {
+     "article": "Gregor MacGregor",
+     "v90": 1121,
+     "trend": 2.2,
+     "hot": false
+    },
+    "es": {
+     "article": "Gregor MacGregor",
+     "v90": 3454,
+     "trend": 1.15,
+     "hot": false
+    }
+   }
+  },
+  {
+   "slug": "nellie-bly",
+   "title": "Nellie Bly",
+   "genre": "adventure",
+   "score": 3.65,
+   "demand": 3.865,
+   "momentum": -0.358,
+   "coverage": 4,
+   "langs": {
+    "en": {
+     "article": "Nellie Bly",
+     "v90": 80492,
+     "trend": 0.84,
+     "hot": false
+    },
+    "ar": {
+     "article": "نيللي بلي",
+     "v90": 248,
+     "trend": 0.88,
+     "hot": false
+    },
+    "fr": {
+     "article": "Nellie Bly",
+     "v90": 9206,
+     "trend": 0.88,
+     "hot": false
+    },
+    "es": {
+     "article": "Nellie Bly",
+     "v90": 6044,
+     "trend": 0.52,
+     "hot": false
+    }
+   }
+  },
+  {
+   "slug": "shackleton-endurance",
+   "title": "Imperial Trans-Antarctic Expedition",
+   "genre": "survival",
+   "score": 3.603,
+   "demand": 3.525,
+   "momentum": 0.131,
+   "coverage": 4,
+   "langs": {
+    "en": {
+     "article": "Imperial Trans-Antarctic Expedition",
+     "v90": 35932,
+     "trend": 1.73,
+     "hot": false
+    },
+    "ar": {
+     "article": "البعثة الإمبراطورية العابرة للقارة القطبية الجنوبية",
+     "v90": 183,
+     "trend": 0.37,
+     "hot": false
+    },
+    "fr": {
+     "article": "Expédition Endurance",
+     "v90": 3378,
+     "trend": 1.15,
+     "hot": false
+    },
+    "es": {
+     "article": "Expedición Imperial Transantártica",
+     "v90": 1952,
+     "trend": 1.13,
+     "hot": false
+    }
+   }
+  },
+  {
+   "slug": "cambridge-five",
+   "title": "Cambridge Five",
+   "genre": "espionage",
+   "score": 3.573,
+   "demand": 3.822,
+   "momentum": -0.415,
+   "coverage": 4,
+   "langs": {
+    "en": {
+     "article": "Cambridge Five",
+     "v90": 96268,
+     "trend": 0.9,
+     "hot": false
+    },
+    "ar": {
+     "article": "خماسي كامبريدج",
+     "v90": 363,
+     "trend": 0.53,
+     "hot": false
+    },
+    "fr": {
+     "article": "Cinq de Cambridge",
+     "v90": 4900,
+     "trend": 0.93,
+     "hot": false
+    },
+    "es": {
+     "article": "Los cinco de Cambridge",
+     "v90": 3135,
+     "trend": 0.64,
+     "hot": false
+    }
+   }
+  },
+  {
+   "slug": "great-train-robbery",
+   "title": "Great Train Robbery (1963)",
+   "genre": "heist",
+   "score": 3.459,
+   "demand": 3.419,
+   "momentum": 0.067,
+   "coverage": 4,
+   "langs": {
+    "en": {
+     "article": "Great Train Robbery (1963)",
+     "v90": 51021,
+     "trend": 1.04,
+     "hot": false
+    },
+    "ar": {
+     "article": "سرقة القطار الكبرى",
+     "v90": 128,
+     "trend": 1.21,
+     "hot": false
+    },
+    "fr": {
+     "article": "Attaque du train postal Glasgow-Londres",
+     "v90": 1533,
+     "trend": 0.72,
+     "hot": false
+    },
+    "es": {
+     "article": "Asalto al tren postal de Glasgow-Londres",
+     "v90": 1076,
+     "trend": 1.22,
+     "hot": false
+    }
+   }
+  },
+  {
+   "slug": "noor-inayat-khan",
+   "title": "Noor Inayat Khan",
+   "genre": "espionage",
+   "score": 3.415,
+   "demand": 3.434,
+   "momentum": -0.033,
+   "coverage": 4,
+   "langs": {
+    "en": {
+     "article": "Noor Inayat Khan",
+     "v90": 36532,
+     "trend": 0.87,
+     "hot": false
+    },
+    "ar": {
+     "article": "نور النساء عنايت خان",
+     "v90": 214,
+     "trend": 1.09,
+     "hot": false
+    },
+    "fr": {
+     "article": "Noor Inayat Khan",
+     "v90": 3529,
+     "trend": 0.83,
+     "hot": false
+    },
+    "es": {
+     "article": "Noor Inayat Khan",
+     "v90": 529,
+     "trend": 1.12,
+     "hot": false
+    }
+   }
+  },
+  {
+   "slug": "war-of-the-worlds-broadcast",
+   "title": "The War of the Worlds (1938 radio drama)",
+   "genre": "hoax",
+   "score": 3.404,
+   "demand": 3.471,
+   "momentum": -0.112,
+   "coverage": 4,
+   "langs": {
+    "en": {
+     "article": "The War of the Worlds (1938 radio drama)",
+     "v90": 71379,
+     "trend": 0.79,
+     "hot": false
+    },
+    "ar": {
+     "article": "حرب العوالم (مسلسل إذاعي 1938)",
+     "v90": 17,
+     "trend": 1.24,
+     "hot": false
+    },
+    "fr": {
+     "article": "La Guerre des mondes (radio, 1938)",
+     "v90": 3632,
+     "trend": 0.92,
+     "hot": false
+    },
+    "es": {
+     "article": "La guerra de los mundos (radio)",
+     "v90": 5404,
+     "trend": 0.75,
+     "hot": false
+    }
+   }
+  },
+  {
+   "slug": "piltdown-man",
+   "title": "Piltdown Man",
+   "genre": "hoax",
+   "score": 3.374,
+   "demand": 3.446,
+   "momentum": -0.12,
+   "coverage": 4,
+   "langs": {
+    "en": {
+     "article": "Piltdown Man",
+     "v90": 29990,
+     "trend": 1.24,
+     "hot": false
+    },
+    "ar": {
+     "article": "إنسان بلتداون",
+     "v90": 227,
+     "trend": 0.85,
+     "hot": false
+    },
+    "fr": {
+     "article": "Homme de Piltdown",
+     "v90": 1534,
+     "trend": 0.78,
+     "hot": false
+    },
+    "es": {
+     "article": "Hombre de Piltdown",
+     "v90": 1821,
+     "trend": 0.81,
+     "hot": false
+    }
+   }
+  },
+  {
+   "slug": "somerton-man",
+   "title": "Tamam Shud case",
+   "genre": "mystery",
+   "score": 3.358,
+   "demand": 3.648,
+   "momentum": -0.484,
+   "coverage": 4,
+   "langs": {
+    "en": {
+     "article": "Somerton Man",
+     "v90": 68698,
+     "trend": 0.69,
+     "hot": false
+    },
+    "ar": {
+     "article": "قضية تمام شد",
+     "v90": 244,
+     "trend": 0.67,
+     "hot": false
+    },
+    "fr": {
+     "article": "Affaire Taman Shud",
+     "v90": 1991,
+     "trend": 0.63,
+     "hot": false
+    },
+    "es": {
+     "article": "Caso Tamam Shud",
+     "v90": 3101,
+     "trend": 0.87,
+     "hot": false
+    }
+   }
+  },
+  {
+   "slug": "cottingley-fairies",
+   "title": "Cottingley Fairies",
+   "genre": "hoax",
+   "score": 3.297,
+   "demand": 3.251,
+   "momentum": 0.077,
+   "coverage": 4,
+   "langs": {
+    "en": {
+     "article": "Cottingley Fairies",
+     "v90": 37169,
+     "trend": 0.87,
+     "hot": false
+    },
+    "ar": {
+     "article": "الجنيات كوتينجلي",
+     "v90": 24,
+     "trend": 1.6,
+     "hot": false
+    },
+    "fr": {
+     "article": "Fées de Cottingley",
+     "v90": 2693,
+     "trend": 0.89,
+     "hot": false
+    },
+    "es": {
+     "article": "Las hadas de Cottingley",
+     "v90": 1194,
+     "trend": 0.86,
+     "hot": false
+    }
+   }
+  },
+  {
+   "slug": "mona-lisa-theft",
+   "title": "Vincenzo Peruggia",
+   "genre": "heist",
+   "score": 3.265,
+   "demand": 3.517,
+   "momentum": -0.42,
+   "coverage": 4,
+   "langs": {
+    "en": {
+     "article": "Vincenzo Peruggia",
+     "v90": 23205,
+     "trend": 0.83,
+     "hot": false
+    },
+    "ar": {
+     "article": "فينتشنزو بيروجي",
+     "v90": 379,
+     "trend": 0.9,
+     "hot": false
+    },
+    "fr": {
+     "article": "Vincenzo Peruggia",
+     "v90": 1509,
+     "trend": 0.42,
+     "hot": false
+    },
+    "es": {
+     "article": "Vincenzo Peruggia",
+     "v90": 3471,
+     "trend": 0.84,
+     "hot": false
+    }
+   }
+  },
+  {
+   "slug": "enigma-codebreakers",
+   "title": "Bletchley Park",
+   "genre": "espionage",
+   "score": 3.132,
+   "demand": 3.41,
+   "momentum": -0.464,
+   "coverage": 4,
+   "langs": {
+    "en": {
+     "article": "Bletchley Park",
+     "v90": 54599,
+     "trend": 0.8,
+     "hot": false
+    },
+    "ar": {
+     "article": "حديقة بلتشلي",
+     "v90": 70,
+     "trend": 0.71,
+     "hot": false
+    },
+    "fr": {
+     "article": "Bletchley Park",
+     "v90": 2293,
+     "trend": 0.75,
+     "hot": false
+    },
+    "es": {
+     "article": "Bletchley Park",
+     "v90": 1219,
+     "trend": 0.64,
+     "hot": false
+    }
+   }
+  },
+  {
+   "slug": "han-van-meegeren",
+   "title": "Han van Meegeren",
+   "genre": "forgery",
+   "score": 3.127,
+   "demand": 3.268,
+   "momentum": -0.234,
+   "coverage": 4,
+   "langs": {
+    "en": {
+     "article": "Han van Meegeren",
+     "v90": 13741,
+     "trend": 1.08,
+     "hot": false
+    },
+    "ar": {
+     "article": "هان فان ميغيرين",
+     "v90": 132,
+     "trend": 0.41,
+     "hot": false
+    },
+    "fr": {
+     "article": "Han van Meegeren",
+     "v90": 2403,
+     "trend": 1.12,
+     "hot": false
+    },
+    "es": {
+     "article": "Han van Meegeren",
+     "v90": 1150,
+     "trend": 0.79,
+     "hot": false
+    }
+   }
+  },
+  {
+   "slug": "antwerp-diamond-heist",
+   "title": "Antwerp diamond heist",
+   "genre": "heist",
+   "note": "2003, main figures alive",
+   "score": 2.974,
+   "demand": 3.382,
+   "momentum": 0.154,
+   "coverage": 4,
+   "langs": {
+    "en": {
+     "article": "Antwerp diamond heist",
+     "v90": 17837,
+     "trend": 1.04,
+     "hot": false
+    },
+    "ar": {
+     "article": "عملية سرقة الألماس في أنتويرب",
+     "v90": 228,
+     "trend": 1.32,
+     "hot": false
+    },
+    "fr": {
+     "article": "Vol du Diamond Centre",
+     "v90": 2346,
+     "trend": 1.01,
+     "hot": false
+    },
+    "es": {
+     "article": "Robo de diamantes de Amberes",
+     "v90": 1413,
+     "trend": 1.08,
+     "hot": false
+    }
+   }
+  },
+  {
+   "slug": "south-sea-bubble",
+   "title": "South Sea Company",
+   "genre": "money",
+   "score": 2.942,
+   "demand": 3.101,
+   "momentum": -0.264,
+   "coverage": 4,
+   "langs": {
+    "en": {
+     "article": "South Sea Company",
+     "v90": 33779,
+     "trend": 0.83,
+     "hot": false
+    },
+    "ar": {
+     "article": "شركة البحر الجنوبي",
+     "v90": 74,
+     "trend": 0.92,
+     "hot": false
+    },
+    "fr": {
+     "article": "Compagnie de la mer du Sud",
+     "v90": 312,
+     "trend": 0.78,
+     "hot": false
+    },
+    "es": {
+     "article": "Compañía del Mar del Sur",
+     "v90": 548,
+     "trend": 0.8,
+     "hot": false
+    }
+   }
+  },
+  {
+   "slug": "gardner-museum-theft",
+   "title": "Isabella Stewart Gardner Museum theft",
+   "genre": "heist",
+   "score": 2.325,
+   "demand": 2.842,
+   "momentum": 0.472,
+   "coverage": 3,
+   "langs": {
+    "en": {
+     "article": "Isabella Stewart Gardner Museum theft",
+     "v90": 47799,
+     "trend": 1.0,
+     "hot": false
+    },
+    "ar": {
+     "article": "سرقة في متحف إيزابيلا ستيوارت جاردنر",
+     "v90": 164,
+     "trend": 1.68,
+     "hot": false
+    },
+    "fr": {
+     "article": "Vol au musée Isabella-Stewart-Gardner de Boston en 1990",
+     "v90": 1770,
+     "trend": 1.48,
+     "hot": false
+    },
+    "es": {
+     "article": null,
+     "v90": 0,
+     "trend": null,
+     "hot": false
+    }
+   }
+  },
+  {
+   "slug": "princess-caraboo",
+   "title": "Princess Caraboo",
+   "genre": "impostor",
+   "score": 1.638,
+   "demand": 2.738,
+   "momentum": -0.5,
+   "coverage": 3,
+   "langs": {
+    "en": {
+     "article": "Princess Caraboo",
+     "v90": 26719,
+     "trend": 0.77,
+     "hot": false
+    },
+    "ar": {
+     "article": null,
+     "v90": 0,
+     "trend": null,
+     "hot": false
+    },
+    "fr": {
+     "article": "Princesse Caraboo",
+     "v90": 740,
+     "trend": 0.66,
+     "hot": false
+    },
+    "es": {
+     "article": "Princesa Caraboo",
+     "v90": 1181,
+     "trend": 0.64,
+     "hot": false
+    }
+   }
+  },
+  {
+   "slug": "great-escape",
+   "title": "Stalag Luft III",
+   "genre": "escape",
+   "score": 1.58,
+   "demand": 2.68,
+   "momentum": -0.5,
+   "coverage": 3,
+   "langs": {
+    "en": {
+     "article": "Stalag Luft III",
+     "v90": 51311,
+     "trend": 0.84,
+     "hot": false
+    },
+    "ar": {
+     "article": "شتالاج لوفت 3",
+     "v90": 38,
+     "trend": 0.84,
+     "hot": false
+    },
+    "fr": {
+     "article": "Stalag Luft III",
+     "v90": 1464,
+     "trend": 0.25,
+     "hot": false
+    },
+    "es": {
+     "article": null,
+     "v90": 0,
+     "trend": null,
+     "hot": false
+    }
+   }
+  },
+  {
+   "slug": "carl-tanzler",
+   "title": "Carl Tanzler",
+   "genre": "oddity",
+   "note": "macabre; brand-safety review needed",
+   "score": 1.447,
+   "demand": 3.047,
+   "momentum": -0.5,
+   "coverage": 3,
+   "langs": {
+    "en": {
+     "article": "Carl Tanzler",
+     "v90": 67474,
+     "trend": 0.66,
+     "hot": false
+    },
+    "ar": {
+     "article": null,
+     "v90": 0,
+     "trend": null,
+     "hot": false
+    },
+    "fr": {
+     "article": "Carl Tänzler",
+     "v90": 1034,
+     "trend": 0.83,
+     "hot": false
+    },
+    "es": {
+     "article": "Carl Tanzler",
+     "v90": 5851,
+     "trend": 0.57,
+     "hot": false
+    }
+   }
+  },
+  {
+   "slug": "ghost-army",
+   "title": "Ghost Army",
+   "genre": "espionage",
+   "score": -0.649,
+   "demand": 1.466,
+   "momentum": 0.475,
+   "coverage": 1,
+   "langs": {
+    "en": {
+     "article": "Ghost Army",
+     "v90": 15447,
+     "trend": 1.39,
+     "hot": false
+    },
+    "ar": {
+     "article": null,
+     "v90": 0,
+     "trend": null,
+     "hot": false
+    },
+    "fr": {
+     "article": null,
+     "v90": 0,
+     "trend": null,
+     "hot": false
+    },
+    "es": {
+     "article": null,
+     "v90": 0,
+     "trend": null,
+     "hot": false
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "date": "2026-12-10",
+ "based_on": "data/demand/2026-12-09.json",
+ "rule": "Top of the demand ranking, then editorial filters: a single clear story arc that fits 5-10 minutes; varied genres in the batch; brand-safe for TikTok/Instagram (no cannibalism, gore or living private persons); at least one topic with strong Arabic-market demand.",
+ "selected": [
+  {"rank": 2,  "slug": "mary-celeste",        "title": "Mary Celeste",              "why": "mystery; rising now (trend 1.41, in daily top lists)"},
+  {"rank": 3,  "slug": "voynich-manuscript",  "title": "Voynich manuscript",        "why": "mystery; very strong in Spanish (85k/90d)"},
+  {"rank": 4,  "slug": "db-cooper",           "title": "D. B. Cooper",              "why": "heist + unsolved; strong EN/ES"},
+  {"rank": 5,  "slug": "mata-hari",           "title": "Mata Hari",                 "why": "espionage; strong FR (40k/90d), rising 1.2"},
+  {"rank": 1,  "slug": "titanic",             "title": "Titanic",                   "why": "highest demand in all four languages; told through one human angle"},
+  {"rank": 10, "slug": "ibn-battuta",         "title": "Ibn Battuta",               "why": "highest Arabic demand in the pool (17.7k/90d)"},
+  {"rank": 11, "slug": "garbo-spy",           "title": "Juan Pujol García",         "why": "the con-man spy who fooled Hitler; fastest rising (1.63), on-brand with the first book"},
+  {"rank": 12, "slug": "harry-houdini",       "title": "Harry Houdini",             "why": "escapes and showmanship; 416k EN/90d"},
+  {"rank": 6,  "slug": "dyatlov-pass",        "title": "Dyatlov Pass incident",     "why": "mystery; strong ES/EN"}
+ ],
+ "held_back": [
+  {"title": "Uruguayan Air Force Flight 571", "why": "survival through cannibalism: brand-safety risk on social platforms"},
+  {"title": "Amelia Earhart", "why": "overlaps with Mary Celeste/D. B. Cooper 'vanished' arc in this batch; next batch"},
+  {"title": "T. E. Lawrence", "why": "strong Arabic demand but politically sensitive in Arab markets; needs a careful angle; next batch"},
+  {"title": "KV62 (Tutankhamun)", "why": "trend x17.8 suggests a news spike; re-check next run before committing"}
+ ]
+}
