@@ -4,7 +4,7 @@
  "subtitle": "The true story of Harry Houdini, the greatest escape artist who ever lived",
  "hook": "Police cells, chains, straitjackets, a sealed can of water — nothing could hold him. Then a few punches in a dressing room did what no lock ever could.",
  "era": "1890s to 1920s vaudeville theatres",
- "img_negative": "faces in close-up, gore, drowning bodies, modern objects",
+ "img_negative": "faces in close-up, gore, drowning bodies, modern objects, people, person, man, face, portrait",
  "cover_prompt": "an ornate 1910s vaudeville theatre stage under a single spotlight, heavy chains and open padlocks lying on the boards, a tall glass water tank glowing blue, red velvet curtains, smoke",
  "sources": [
   "Wikipedia: Harry Houdini"
@@ -31,7 +31,7 @@
    "facts": [
     3
    ],
-   "image": "a dimly lit 1890s dime museum sideshow stage with a small painted backdrop, a magician's top hat and playing cards on a stool, a wooden box"
+   "image": "a dimly lit 1890s dime museum sideshow stage with a small painted backdrop, a magician's top hat and a deck of playing cards resting on an empty wooden stool, no people"
   },
   {
    "title": "Lock Me Up",
@@ -65,7 +65,7 @@
     8,
     9
    ],
-   "image": "a 1920s séance room with a round table, candles, a trumpet and a tambourine, a man's shadow in a disguise hat at the doorway"
+   "image": "an empty 1920s seance parlour, round table with candles and a trumpet, a tambourine and a slate, an open notebook and a policeman's helmet on a chair, no people"
   },
   {
    "title": "The Last Escape",
@@ -78,5 +78,112 @@
    "image": "an empty 1920s theatre dressing room with a mirror ringed by bulbs, a couch, a crutch, a single red rose on the table, melancholy light"
   }
  ],
- "seed": 3300
+ "seed": 4000,
+ "en_edition": {
+  "title": "The Man No Lock Could Hold",
+  "subtitle": "The true story of Harry Houdini, the greatest escape artist who ever lived",
+  "hook": "Police cells, chains, straitjackets, a sealed can of water — nothing could hold him. Then a few punches in a dressing room did what no lock ever could.",
+  "chapters": [
+   {
+    "n": 1,
+    "title": "The Prince of the Air",
+    "text": "He was born Erik Weisz in Budapest on 24 March 1874, the son of a rabbi, Mayer Sámuel Weisz. The family was Jewish, and to escape discrimination they left Hungary for America. They arrived in the United States on 3 July 1878.\n\nTheir first home was Appleton, Wisconsin. There the family name became Weiss, and little Erik became Ehrich.\n\nAmerica did not make them rich. In Milwaukee the family fell into poverty, and later they moved to New York. Ehrich worked several jobs as a boy to help.\n\nBut he had a gift for the impossible. At just nine years old he made his first public appearance, swinging on a trapeze. He gave himself a grand name for it: \"Ehrich, the Prince of the Air.\"",
+    "qa_unsupported": [
+     "April rain tapped against the windowpane of Mayer Weisz’s modest apartment on Manhattan’s Lower East Side.",
+     "It was 1883—nine years since the young family had fled Budapest...",
+     "The boy, once Erik, now called Ehrich, had learned early how to rise.",
+     "Barely nine, he balanced on the wooden beam of a neighbor’s attic...",
+     "Below, a small crowd gasped as he leapt from one crate to another...",
+     "By summer’s end, he was performing in parks and backyards...",
+     "The neighbors called him 'the Prince of the Air.'",
+     "By twelve, he had a nickname and a bit of fame."
+    ]
+   },
+   {
+    "n": 2,
+    "title": "A New Name",
+    "text": "In 1890, the teenager read a book that changed his life: the autobiography of the great French magician Jean-Eugène Robert-Houdin.\n\nEhrich took a new name in his hero's honour. From now on he would be Harry Houdini.\n\nIn 1891 he began his career in magic, and at first it went badly. He performed in dime museums and sideshows, cheap halls where audiences paid a few cents to see curiosities. Success was slow to come.\n\nBut he was not alone. His wife, Bess, worked beside him as his stage assistant, and she would stay at his side for the rest of his career. Through the lean years, they kept going.",
+    "qa_unsupported": [
+     "By sixteen, he had traded the trapeze for top hats and vanishing coins",
+     "He performed in sideshows beside bearded ladies and fire-eaters",
+     "drawing curious crowds with sleight-of-hand and a boyish grin",
+     "He discovered magic in the pages of Jean-Eugène Robert-Houdin’s autobiography... traced each trick, each flourish, until he felt its rhythm in his bones",
+     "It was Robert-Houdin who gave him more than technique—he gave him a new identity"
+    ]
+   },
+   {
+    "n": 3,
+    "title": "Handcuff Houdini",
+    "text": "Fame came at last on a tour of Europe, and it came through locks.\n\nHoudini made the police an offer: lock me up, and I will get out. Police forces accepted the challenge, and again and again he freed himself from their jail cells and their handcuffs.\n\nSoon nothing seemed able to hold him: not chains, not ropes, not straitjackets. Often he escaped while hanging from a rope high above the street, in full view of the crowds gathered below.\n\nThe newspapers had a name for him now: Harry \"Handcuff\" Houdini. The boy from the poor streets of New York had become the most talked-about performer in Europe.",
+    "qa_unsupported": [
+     "“Lock me up,” he said with a grin, the challenge etched into his voice like a spell.",
+     "In Paris, he dangled from a balcony in a straitjacket, arms flailing like wings, as thousands below gasped and cheered.",
+     "In Vienna, he was shackled and submerged beneath a river’s surface, reappearing moments later slick and triumphant.",
+     "Kings and beggars alike watched in awe."
+    ]
+   },
+   {
+    "n": 4,
+    "title": "The Mirror Cuffs",
+    "text": "In 1904, London's Daily Mirror newspaper issued a challenge. It had a pair of special handcuffs which, it said, had taken a Birmingham locksmith five years to make. Could Houdini escape from them?\n\nOn 17 March, at the London Hippodrome, about 4,000 people and more than 100 journalists came to watch.\n\nThe minutes passed. Then more minutes. The great escape artist did not appear.\n\nAfter an hour and ten minutes, Houdini emerged, free. The crowd lifted him onto their shoulders and carried him, cheering, and the man who had never let a lock defeat him broke down and wept.\n\nHe would later call it one of the most difficult escapes of his career.",
+    "qa_unsupported": [
+     "The Daily Mirror’s special handcuffs gleamed cold and cruel under the gaslight",
+     "He nodded once to Bess, standing at the edge of the stage, her expression unreadable",
+     "Then he closed his eyes and began",
+     "His fingers moved like whispers against steel, his breathing slow and measured",
+     "The crowd leaned forward",
+     "Minutes passed. Then ten. And still he did not move",
+     "Before the applause could die, he dropped to his knees and wept—not the actor’s tearful flourish, but real, raw emotion",
+     "Carried aloft by strangers, he vanished into the roar",
+     "The legend had reached new heights. But this was only the beginning."
+    ]
+   },
+   {
+    "n": 5,
+    "title": "Hold Your Breath",
+    "text": "In 1908 Houdini introduced a new danger: the Milk Can Escape. Handcuffed, he was sealed inside an oversized milk can filled with water. Then a curtain was drawn, and he had to escape behind it.\n\nHe invited the audience to hold their breath along with him. Few could last. The posters outside the theatre gave the warning plainly: \"Failure Means A Drowning Death.\"\n\nSoon other performers began to copy it, so Houdini created something even more daring. On 21 September 1912, at the Circus Busch in Berlin, he first performed the Chinese Water Torture Cell in public.\n\nHis feet were locked in stocks, and he was lowered upside down into a glass-fronted tank of water. He held his breath for more than three minutes. He called it \"the Upside Down,\" and he performed it for the rest of his life.",
+    "qa_unsupported": []
+   },
+   {
+    "n": 6,
+    "title": "Sky and Séances",
+    "text": "Houdini's daring did not stop at the stage. He was also an aviator, and in 1910 he became the first man to fly a powered aircraft in Australia.\n\nBut his strangest battle was against fraud. In his time, many so-called spiritualist mediums claimed they could speak with the dead, and they took money from grieving families for it.\n\nHoudini, the master of illusion, knew a trick when he saw one. He began attending séances in disguise, together with a reporter and a police officer, and exposed the mediums' tricks.\n\nThe man who made a living from illusions became the scourge of those who used illusions to deceive. He knew the difference between a performance and a lie, and he wanted the public to know it too.",
+    "qa_unsupported": [
+     "A crowd gathered near a field outside Melbourne",
+     "April 17, 1910",
+     "hovered above the astonished crowd before landing smoothly",
+     "He returned home not to perform tricks with cards or chains, but to dismantle illusions of another kind.",
+     "Disguised as a grieving widow or a curious skeptic",
+     "with a reporter and a police officer hidden nearby",
+     "he documented the antics of mediums—sham rappings, phantom voices, ghostly apparitions conjured by mirrors and hidden helpers.",
+     "Each revelation shattered a lie. Each truth deepened his war against the charlatans."
+    ]
+   },
+   {
+    "n": 7,
+    "title": "The Last Act",
+    "text": "On 22 October 1926, Houdini was resting in his dressing room at the Princess Theatre in Montreal, lying on a couch with a broken ankle. A McGill University student, J. Gordon Whitehead, asked him whether it was true that punches to the stomach did not hurt him. Then, before Houdini could prepare himself, the student struck him several hard blows.\n\nThat evening Houdini performed in great pain. For two days he did not seek medical help. When a doctor finally examined him, he found a fever and acute appendicitis, and advised surgery at once. Houdini refused, and went on.\n\nOn 24 October, at the Garrick Theater in Detroit, he performed his last show with a fever of 104 °F. He died of peritonitis at Detroit's Grace Hospital on 31 October 1926, Halloween. He was 52. Some historians believe the appendicitis had begun before the blows.\n\nFor ten years, every Halloween, Bess held a séance, hoping for a message from the man who had spent years exposing false mediums. \"Rosabelle\" had been their favourite song. No message ever came. In 1943 she said: \"Ten years is long enough to wait for any man.\"",
+    "qa_unsupported": [
+     "Montreal’s Princess Theatre hummed with anticipation.",
+     "A student named J. Gordon Whitehead stood near him, asking if punches to the stomach were truly painless.",
+     "Before Houdini could respond, fists struck hard, again and again.",
+     "Bruises bloomed beneath his ribs. He gave no sign.",
+     "Three nights later, Detroit’s Garrick Theater darkened.",
+     "Feverish, breath labored, Houdini climbed onto the stage.",
+     "The Chinese Water Torture Cell loomed like a prison.",
+     "He lowered himself into the glass chamber, breath held, eyes closed.",
+     "The audience roared.",
+     "Behind the curtain, pain seared through him.",
+     "Grace Hospital’s sheets were cold.",
+     "Ten years passed.",
+     "Every year, on the same night, Bess Houdini lit a lamp and played 'Rosabelle.'",
+     "She waited. She listened. Not forever."
+    ]
+   }
+  ]
+ },
+ "img_only": [
+  "ch2",
+  "ch6"
+ ]
 }

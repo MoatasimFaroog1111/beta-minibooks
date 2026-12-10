@@ -35,5 +35,15 @@
    "ar"
   ],
   "tag": "tr"
+ },
+ {
+  "slug": "houdini",
+  "stages": [
+   "fr",
+   "es",
+   "ar",
+   "img"
+  ],
+  "tag": "tr"
  }
 ]
