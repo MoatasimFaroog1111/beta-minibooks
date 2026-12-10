@@ -1,0 +1,57 @@
+{
+ "title": "The Dancer They Shot at Dawn",
+ "subtitle": "The true story of Mata Hari — spy, scapegoat, or both?",
+ "hook": "Paris adored her as an exotic princess. In 1917 France put her before a firing squad as a German spy — on evidence that was never proven.",
+ "cover": "/books/mata-hari/cover.webp",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "The Hat-Maker's Daughter",
+   "text": "She was born Margaretha Geertruida Zelle on 7 August 1876, in Leeuwarden, in the north of the Netherlands. Her father owned a hat shop, and for a time her childhood was comfortable.\n\nThen, in 1889, her father went bankrupt. Her parents divorced, and in 1891 her mother died. The comfortable world of her early years was gone.\n\nAt eighteen she answered a newspaper advertisement. It had been placed by Rudolf MacLeod, a Dutch colonial army captain who was looking for a wife. They married in 1895 and moved to Java, in the Dutch East Indies.\n\nThe marriage was unhappy. Her husband drank and was violent. But in Java she found something that would outlast it all: a new name. Mata Hari, the local word for \"sun,\" literally \"the eye of the day.\"",
+   "image": "/books/mata-hari/ch1.webp"
+  },
+  {
+   "n": 2,
+   "title": "The Princess Who Wasn't",
+   "text": "In 1903 she went to Paris, alone, and started again with nothing.\n\nTo earn a living she rode horses in a circus and posed for artists. It was a hard, uncertain life, but she was determined to make something of herself.\n\nOn 13 March 1905, she appeared as a dancer at the Musée Guimet, a museum of Asian art, and became a success overnight. Paris wanted to know who she was.\n\nShe gave them a story. Like many performers of her time, she invented her origins. She presented herself as a Javanese princess, raised in the sacred dances of the temples.\n\nIt was not true. But for a while, all of Paris believed it.",
+   "image": "/books/mata-hari/ch2.webp"
+  },
+  {
+   "n": 3,
+   "title": "A Neutral Passport",
+   "text": "In 1914 the First World War tore Europe apart. The Netherlands stayed neutral, and that gave Mata Hari something rare: as a Dutch citizen, she could cross borders.\n\nShe travelled between France and the Netherlands, by way of Spain and Britain, at a time when almost everyone else was trapped on one side of the war or the other.\n\nA famous woman moving freely between warring nations was bound to be noticed. And she was. Her journeys attracted the attention of intelligence services.\n\nThey began to watch her. They began to wonder who she was really working for.",
+   "image": "/books/mata-hari/ch3.webp"
+  },
+  {
+   "n": 4,
+   "title": "The Price of a Visit",
+   "text": "During the war, Mata Hari fell in love with Vadim Maslov, a twenty-three-year-old Russian captain fighting for France. She called him the love of her life.\n\nIn 1916 Maslov was wounded and lost the sight of one eye. Mata Hari asked for permission to visit him near the front.\n\nAgents of France's intelligence service, the Deuxième Bureau, told her she could go, on one condition. She must agree to spy for France. She agreed.\n\nBut there was another side to her story. She later admitted that she had accepted 20,000 francs from a German diplomat. She said it was repayment for belongings that had been taken from her in Germany.\n\nTo French intelligence, that money would look very different.",
+   "image": "/books/mata-hari/ch4.webp"
+  },
+  {
+   "n": 5,
+   "title": "Arrest on the Champs-Élysées",
+   "text": "On 13 February 1917, Mata Hari was arrested in her room at the Hotel Elysée Palace, on the Champs-Élysées.\n\nHer interrogator, and later her prosecutor, was Captain Pierre Bouchardon. He set out to take her story apart, and he showed that her \"Javanese princess\" was an invention.\n\nAt her trial on 24 July 1917, she was accused of spying for Germany and of causing the deaths of at least 50,000 soldiers.\n\nYet neither French nor British intelligence could produce definite evidence against her.\n\nShe always denied being a traitor. To the Dutch ambassador she wrote: \"Because I really did not spy, it is terrible that I cannot defend myself.\"",
+   "image": "/books/mata-hari/ch5.webp"
+  },
+  {
+   "n": 6,
+   "title": "A Convenient Enemy",
+   "text": "To understand her fate, you must understand France in 1917.\n\nThe country was shaken. Its offensives had failed. Parts of its army had mutinied. The war was going badly, and people wanted someone to blame.\n\nMany historians believe Mata Hari was exactly that: a convenient scapegoat. \"They needed a scapegoat,\" said the historian Wesley Wark.\n\nThe historian Julie Wheelwright went further. Mata Hari, she said, \"really did not pass on anything that you couldn't find in the local newspapers in Spain.\"\n\nA foreign woman, famous, glamorous, with an invented past: she was easy to condemn. The court found her guilty.",
+   "image": "/books/mata-hari/ch6.webp"
+  },
+  {
+   "n": 7,
+   "title": "Dawn at Vincennes",
+   "text": "Just before dawn on 15 October 1917, Mata Hari was taken to the moat of the Château de Vincennes, outside Paris. A firing squad of twelve French soldiers was waiting. She was forty-one.\n\nAccording to the reporter Henry Wales, who was there, she was not tied, and she refused a blindfold. Facing the soldiers, she blew them a kiss.\n\nA hundred years later, in 2017, the French Army declassified 1,275 pages of her sealed trial files. Later biographers have argued that her conviction rested on falsified files, and some say she was innocent.\n\nHer name became a byword for the dangerous, mysterious woman. But the real Mata Hari may have been something simpler, and sadder: a woman who invented a story to survive, and then could not escape the story others invented about her.",
+   "image": "/books/mata-hari/ch7.webp"
+  }
+ ],
+ "provenance": {
+  "author_model": "Qwen/Qwen3-32B (Apache-2.0)",
+  "translation_model": null,
+  "images": "SDXL base 1.0 (OpenRAIL++)",
+  "factsheet": "factory/specs/mata-hari.json",
+  "editor": "editorial review, see editorial/mata-hari-en.json"
+ }
+}

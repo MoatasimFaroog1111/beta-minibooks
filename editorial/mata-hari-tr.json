@@ -1,0 +1,186 @@
+{
+ "slug": "mata-hari",
+ "reviewer": "Claude (editorial review)",
+ "fixes": [
+  {
+   "lang": "fr",
+   "where": "title",
+   "from": "Le danseur qu'on avait tiré à l'aube",
+   "to": "La danseuse fusillée à l'aube"
+  },
+  {
+   "lang": "fr",
+   "where": "hook",
+   "from": "la fit exécuter par un peloton de fusillade en tant que espionne allemande — sur la base d'éléments",
+   "to": "la fit fusiller comme espionne allemande, sur la foi d'éléments"
+  },
+  {
+   "lang": "fr",
+   "where": 1,
+   "from": "La Fille du Chapeleur",
+   "to": "La fille du chapelier"
+  },
+  {
+   "lang": "fr",
+   "where": 1,
+   "from": "qui surpasserait tout cela",
+   "to": "qui lui survivrait"
+  },
+  {
+   "lang": "fr",
+   "where": 2,
+   "from": "elle montait à cheval dans un cirque",
+   "to": "elle fit de l'équitation dans un cirque"
+  },
+  {
+   "lang": "fr",
+   "where": 3,
+   "from": "Un passeport neutre",
+   "to": "Un passeport neutre"
+  },
+  {
+   "lang": "fr",
+   "where": 3,
+   "from": "par la voie de l’Espagne et du Royaume-Uni",
+   "to": "en passant par l’Espagne et la Grande-Bretagne"
+  },
+  {
+   "lang": "fr",
+   "where": 4,
+   "from": "s'attacha à Vadim Maslov",
+   "to": "tomba amoureuse de Vadim Maslov"
+  },
+  {
+   "lang": "fr",
+   "where": 4,
+   "from": "le rendre visite",
+   "to": "lui rendre visite"
+  },
+  {
+   "lang": "fr",
+   "where": 4,
+   "from": "faire de l'espionnage pour la France",
+   "to": "espionner pour la France"
+  },
+  {
+   "lang": "fr",
+   "where": 4,
+   "from": "Pour la Sûreté française",
+   "to": "Pour le renseignement français"
+  },
+  {
+   "lang": "fr",
+   "where": 5,
+   "from": "d’avoir causé la mort de plus de 50 000 soldats",
+   "to": "d’avoir causé la mort d’au moins 50 000 soldats"
+  },
+  {
+   "lang": "fr",
+   "where": 5,
+   "from": "Ni la contre-espionnage française ni britannique ne parvinrent",
+   "to": "Ni le renseignement français ni le renseignement britannique ne parvinrent"
+  },
+  {
+   "lang": "fr",
+   "where": 5,
+   "from": "je ne puisse pas me défendre.",
+   "to": "je ne puisse pas me défendre. »"
+  },
+  {
+   "lang": "fr",
+   "where": 6,
+   "from": "une victime expiatoire commode",
+   "to": "un bouc émissaire commode"
+  },
+  {
+   "lang": "fr",
+   "where": 7,
+   "from": "la peloton d’exécution",
+   "to": "le peloton d’exécution"
+  },
+  {
+   "lang": "fr",
+   "where": 7,
+   "from": "Douze soldats français formaient déjà le peloton d’exécution.",
+   "to": "Un peloton de douze soldats français l’attendait."
+  },
+  {
+   "lang": "fr",
+   "where": 7,
+   "from": "sur des fichiers falsifiés",
+   "to": "sur des documents falsifiés"
+  },
+  {
+   "lang": "fr",
+   "where": 7,
+   "from": "et certains prétendent",
+   "to": "et certains affirment"
+  },
+  {
+   "lang": "es",
+   "where": "subtitle",
+   "from": "espía, chivo",
+   "to": "¿espía, chivo"
+  },
+  {
+   "lang": "es",
+   "where": "hook",
+   "from": "fusilamiento como espía alemana — con pruebas",
+   "to": "fusilamiento como espía alemana, con pruebas"
+  },
+  {
+   "lang": "es",
+   "where": 1,
+   "from": "algo que superaría a todo ello",
+   "to": "algo que le sobreviviría"
+  },
+  {
+   "lang": "es",
+   "where": 2,
+   "from": "montaba caballos en una feria",
+   "to": "montaba a caballo en un circo"
+  },
+  {
+   "lang": "es",
+   "where": 3,
+   "from": "Primavera Mundial",
+   "to": "Primera Guerra Mundial"
+  },
+  {
+   "lang": "es",
+   "where": 3,
+   "from": "España e Inglaterra",
+   "to": "España y Gran Bretaña"
+  },
+  {
+   "lang": "es",
+   "where": 5,
+   "from": "A la embajada holandesa escribió: «Como verdaderamente no espíe,",
+   "to": "Al embajador holandés le escribió: «Como de verdad no espié,"
+  },
+  {
+   "lang": "es",
+   "where": 6,
+   "from": "una víctima expiatoria cómoda",
+   "to": "un chivo expiatorio cómodo"
+  },
+  {
+   "lang": "es",
+   "where": 6,
+   "from": "se habían sublevado",
+   "to": "se habían amotinado"
+  },
+  {
+   "lang": "es",
+   "where": 7,
+   "from": "Un pelotón de francotiradores compuesto por doce soldados franceses la esperaba.",
+   "to": "Un pelotón de fusilamiento de doce soldados franceses la esperaba."
+  },
+  {
+   "lang": "es",
+   "where": 7,
+   "from": "afuera de París",
+   "to": "a las afueras de París"
+  }
+ ]
+}
