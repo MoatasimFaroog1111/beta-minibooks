@@ -17,5 +17,14 @@
    "img"
   ],
   "tag": "tr"
+ },
+ {
+  "slug": "dyatlov",
+  "stages": [
+   "fr",
+   "es",
+   "ar"
+  ],
+  "tag": "tr"
  }
 ]
