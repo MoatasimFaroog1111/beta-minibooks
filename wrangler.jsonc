@@ -9,6 +9,7 @@
   "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
   "assets": { "directory": "web/.open-next/assets", "binding": "ASSETS" },
   "workers_dev": true,
+  "keep_vars": true,
   "observability": { "enabled": true },
   "build": { "command": "cd web && npm ci && npx opennextjs-cloudflare build" }
 }
