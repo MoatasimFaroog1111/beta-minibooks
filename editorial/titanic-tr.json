@@ -1,0 +1,474 @@
+{
+ "slug": "titanic",
+ "reviewer": "Claude (editorial review)",
+ "fixes": [
+  {
+   "lang": "fr",
+   "where": "title",
+   "from": "La Nuit où l'Invaincu a Coulé",
+   "to": "La nuit où l'insubmersible a sombré"
+  },
+  {
+   "lang": "fr",
+   "where": "subtitle",
+   "from": "jusqu'à la dernière sauvegarde",
+   "to": "jusqu'au dernier sauvetage"
+  },
+  {
+   "lang": "fr",
+   "where": "hook",
+   "from": "Elle était la plus grande navire en mer, dite invulnérable, transportant des millionnaires et des immigrants",
+   "to": "C'était le plus grand navire à flot, qu'on disait insubmersible, transportant des millionnaires et des émigrants"
+  },
+  {
+   "lang": "fr",
+   "where": "hook",
+   "from": "un vigie",
+   "to": "une vigie"
+  },
+  {
+   "lang": "fr",
+   "where": 1,
+   "from": "la plus grande navire en service",
+   "to": "le plus grand navire à flot"
+  },
+  {
+   "lang": "fr",
+   "where": 1,
+   "from": "« inébranlable »",
+   "to": "« insubmersible »"
+  },
+  {
+   "lang": "fr",
+   "where": 1,
+   "from": "il était ancré à Southampton",
+   "to": "il était à quai à Southampton"
+  },
+  {
+   "lang": "fr",
+   "where": 1,
+   "from": "vers la flanc",
+   "to": "vers le flanc"
+  },
+  {
+   "lang": "fr",
+   "where": 1,
+   "from": "Une remorque se rua en direction, le saisit",
+   "to": "Un remorqueur accourut, le saisit"
+  },
+  {
+   "lang": "fr",
+   "where": 1,
+   "from": "C’était un échappé. Personne ne y prêta plus d’attention.",
+   "to": "On l’avait échappé belle. Presque personne n’y pensa plus."
+  },
+  {
+   "lang": "fr",
+   "where": 2,
+   "from": "La Chambre Sans Fil",
+   "to": "La cabine radio"
+  },
+  {
+   "lang": "fr",
+   "where": 2,
+   "from": "le lien de le Titanic",
+   "to": "le lien du Titanic"
+  },
+  {
+   "lang": "fr",
+   "where": 2,
+   "from": "Il y eut nombreux avertissements d'icebergs",
+   "to": "Il y eut de nombreux avertissements de glaces"
+  },
+  {
+   "lang": "fr",
+   "where": 2,
+   "from": "le navire voisin le Californian s’inséra sur la fréquence",
+   "to": "le Californian, un navire voisin, intervint sur la fréquence"
+  },
+  {
+   "lang": "fr",
+   "where": 2,
+   "from": "« Hey old man, on est arrêtés pour la nuit et entourés de glace.",
+   "to": "« Hé, vieux, nous sommes arrêtés pour la nuit et entourés de glace. »"
+  },
+  {
+   "lang": "fr",
+   "where": 2,
+   "from": "Pas longtemps après",
+   "to": "Peu après"
+  },
+  {
+   "lang": "fr",
+   "where": 3,
+   "from": "En haut de la dunette",
+   "to": "Dans le nid-de-pie"
+  },
+  {
+   "lang": "fr",
+   "where": 3,
+   "from": "Un iceber.",
+   "to": "Un iceberg."
+  },
+  {
+   "lang": "fr",
+   "where": 3,
+   "from": "Il ordonna de braquer le navire pour l’éloigner de l’iceberg",
+   "to": "Il ordonna de contourner l’iceberg"
+  },
+  {
+   "lang": "fr",
+   "where": 3,
+   "from": "le nez du navire",
+   "to": "la proue"
+  },
+  {
+   "lang": "fr",
+   "where": 3,
+   "from": "que l’on disait invulnérable",
+   "to": "que l’on disait insubmersible"
+  },
+  {
+   "lang": "fr",
+   "where": 4,
+   "from": "La nuit était glacial",
+   "to": "La nuit était glaciale"
+  },
+  {
+   "lang": "fr",
+   "where": 4,
+   "from": "commença à déployer les canots",
+   "to": "commença à découvrir les canots"
+  },
+  {
+   "lang": "fr",
+   "where": 4,
+   "from": "plusieurs s’en allaient à peine remplies",
+   "to": "beaucoup partirent à moitié vides"
+  },
+  {
+   "lang": "fr",
+   "where": 5,
+   "from": "Sur la passerelle, l'équipage",
+   "to": "Sur le pont, l'équipage"
+  },
+  {
+   "lang": "fr",
+   "where": 5,
+   "from": "Elle était encore arrêtée",
+   "to": "Il était encore arrêté"
+  },
+  {
+   "lang": "fr",
+   "where": 5,
+   "from": "où elle s’était tenue",
+   "to": "là où il s’était tenu"
+  },
+  {
+   "lang": "fr",
+   "where": 5,
+   "from": "Mais il était encore des heures de route.",
+   "to": "Mais il était encore à des heures de route."
+  },
+  {
+   "lang": "fr",
+   "where": 6,
+   "from": "Le souffle fut trop fort pour la coque.",
+   "to": "La contrainte fut trop forte pour la coque."
+  },
+  {
+   "lang": "fr",
+   "where": 6,
+   "from": "deuxième et troisième mât",
+   "to": "deuxième et troisième cheminées"
+  },
+  {
+   "lang": "fr",
+   "where": 7,
+   "from": "Carpathie",
+   "to": "Carpathia"
+  },
+  {
+   "lang": "fr",
+   "where": 7,
+   "from": "C’était la Carpathia",
+   "to": "C’était le Carpathia"
+  },
+  {
+   "lang": "fr",
+   "where": 7,
+   "from": "Elle avait fendu",
+   "to": "Il avait fendu"
+  },
+  {
+   "lang": "fr",
+   "where": 7,
+   "from": "à bord des petits canots",
+   "to": "depuis les petits canots"
+  },
+  {
+   "lang": "fr",
+   "where": 7,
+   "from": "la Carpathia entra au quai 54",
+   "to": "le Carpathia accosta au quai 54"
+  },
+  {
+   "lang": "fr",
+   "where": 7,
+   "from": "avait filé à pleine vitesse vers une zone dangereuse",
+   "to": "avait navigué trop vite dans une zone dangereuse"
+  },
+  {
+   "lang": "fr",
+   "where": 7,
+   "from": "était allé à la dérive en un seul morceau",
+   "to": "avait coulé d’un seul tenant"
+  },
+  {
+   "lang": "es",
+   "where": "title",
+   "from": "La Noche en Que el Insumergible Se Hundió",
+   "to": "La noche en que se hundió el insumergible"
+  },
+  {
+   "lang": "es",
+   "where": "subtitle",
+   "from": "la última rescate",
+   "to": "el último rescate"
+  },
+  {
+   "lang": "es",
+   "where": "hook",
+   "from": "Era el barco más grande que navegaba, llamado insinkable, llevando",
+   "to": "Era el barco más grande del mundo, al que llamaban insumergible, y llevaba"
+  },
+  {
+   "lang": "es",
+   "where": 1,
+   "from": "Lo Insumergible",
+   "to": "El insumergible"
+  },
+  {
+   "lang": "es",
+   "where": 1,
+   "from": "compartimentos estanques",
+   "to": "compartimentos estancos"
+  },
+  {
+   "lang": "es",
+   "where": 1,
+   "from": "desde la cubierta de mando",
+   "to": "desde el puente"
+  },
+  {
+   "lang": "es",
+   "where": 1,
+   "from": "Una tarjeta de tercera clase",
+   "to": "Un pasaje de tercera clase"
+  },
+  {
+   "lang": "es",
+   "where": 1,
+   "from": "la New York, atracada",
+   "to": "el New York, atracado"
+  },
+  {
+   "lang": "es",
+   "where": 1,
+   "from": "Había sido un milagro de poca monta. Pocos le dieron más vueltas.",
+   "to": "Se había evitado un choque por poco. Pocos volvieron a pensar en ello."
+  },
+  {
+   "lang": "es",
+   "where": 2,
+   "from": "La Sala Inalámbrica",
+   "to": "La sala de radio"
+  },
+  {
+   "lang": "es",
+   "where": 2,
+   "from": "Cerca de la cubierta superior",
+   "to": "En lo alto del barco"
+  },
+  {
+   "lang": "es",
+   "where": 2,
+   "from": "el barco cercano el Californian interrumpió la comunicación. El había detenido",
+   "to": "el Californian, un barco cercano, irrumpió en la frecuencia. Se había detenido"
+  },
+  {
+   "lang": "es",
+   "where": 2,
+   "from": "\"Hey viejo amigo, estamos parados",
+   "to": "\"Oye, viejo, estamos parados"
+  },
+  {
+   "lang": "es",
+   "where": 3,
+   "from": "en el mirador",
+   "to": "en la cofa"
+  },
+  {
+   "lang": "es",
+   "where": 3,
+   "from": "creciendo por segundo",
+   "to": "creciendo a cada segundo"
+  },
+  {
+   "lang": "es",
+   "where": 3,
+   "from": "alertó a la cubierta",
+   "to": "alertó al puente"
+  },
+  {
+   "lang": "es",
+   "where": 3,
+   "from": "Ordenó que se desviara la nave del témpano",
+   "to": "Ordenó rodear el témpano"
+  },
+  {
+   "lang": "es",
+   "where": 3,
+   "from": "el costado de babor",
+   "to": "el costado de estribor"
+  },
+  {
+   "lang": "es",
+   "where": 3,
+   "from": "Las placas de la cubierta",
+   "to": "Las planchas del casco"
+  },
+  {
+   "lang": "es",
+   "where": 3,
+   "from": "compartimentos estanques",
+   "to": "compartimentos estancos"
+  },
+  {
+   "lang": "es",
+   "where": 3,
+   "from": "y eso era demasiados",
+   "to": "y eso era demasiado"
+  },
+  {
+   "lang": "es",
+   "where": 4,
+   "from": "Demasiados barcos",
+   "to": "Botes insuficientes"
+  },
+  {
+   "lang": "es",
+   "where": 4,
+   "from": "La noche era heladora",
+   "to": "La noche era gélida"
+  },
+  {
+   "lang": "es",
+   "where": 4,
+   "from": "desplegar las balsas salvavidas",
+   "to": "destapar los botes salvavidas"
+  },
+  {
+   "lang": "es",
+   "where": 4,
+   "from": "las balsas estaban ocupadas alrededor del sesenta",
+   "to": "los botes iban ocupados en torno al sesenta"
+  },
+  {
+   "lang": "es",
+   "where": 4,
+   "from": "A algunos no les daba la gana abandonar",
+   "to": "Algunos no quisieron abandonar"
+  },
+  {
+   "lang": "es",
+   "where": 4,
+   "from": "descendieron junto a los ojos brillantes de los ojos de buey",
+   "to": "descendieron junto a los ojos de buey iluminados"
+  },
+  {
+   "lang": "es",
+   "where": 4,
+   "from": "quienes las poblaban",
+   "to": "quienes iban en ellas"
+  },
+  {
+   "lang": "es",
+   "where": 5,
+   "from": "Todavía estaba detenida",
+   "to": "Todavía estaba detenido"
+  },
+  {
+   "lang": "es",
+   "where": 5,
+   "from": "operador de radiotelefonía",
+   "to": "operador de radio"
+  },
+  {
+   "lang": "es",
+   "where": 6,
+   "from": "Dos en la mañana",
+   "to": "Las dos de la madrugada"
+  },
+  {
+   "lang": "es",
+   "where": 6,
+   "from": "Eran las dos de la tarde",
+   "to": "Eran las dos de la madrugada"
+  },
+  {
+   "lang": "es",
+   "where": 6,
+   "from": "En las balsas,",
+   "to": "En los botes,"
+  },
+  {
+   "lang": "es",
+   "where": 7,
+   "from": "Carpatia",
+   "to": "Carpathia"
+  },
+  {
+   "lang": "es",
+   "where": 7,
+   "from": "desde las balsas",
+   "to": "desde los botes"
+  },
+  {
+   "lang": "es",
+   "where": 7,
+   "from": "a las nueve y media,",
+   "to": "a las nueve y media de la noche,"
+  },
+  {
+   "lang": "es",
+   "where": 7,
+   "from": "balsas salvavidas estaban",
+   "to": "botes salvavidas estaban"
+  },
+  {
+   "lang": "es",
+   "where": 7,
+   "from": "suficientes balsas para",
+   "to": "suficientes botes para"
+  },
+  {
+   "lang": "es",
+   "where": 7,
+   "from": "servicio de radiotelefonía",
+   "to": "servicio de radio"
+  },
+  {
+   "lang": "es",
+   "where": 7,
+   "from": "encontró el casco a más",
+   "to": "encontró los restos a más"
+  },
+  {
+   "lang": "es",
+   "where": 7,
+   "from": "Hoy en día, el casco está protegido",
+   "to": "Hoy en día, los restos están protegidos"
+  }
+ ]
+}

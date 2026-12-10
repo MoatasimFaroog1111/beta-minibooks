@@ -80,5 +80,12 @@
    "es"
   ],
   "tag": "tr"
+ },
+ {
+  "slug": "titanic",
+  "stages": [
+   "img"
+  ],
+  "tag": "img2"
  }
 ]

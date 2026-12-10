@@ -4,7 +4,7 @@
  "subtitle": "The true story of the Titanic's last night, from the first warning to the last rescue",
  "hook": "She was the largest ship afloat, called unsinkable, carrying millionaires and emigrants toward a new life. At 11:40 pm on 14 April 1912, a lookout saw something in the dark.",
  "era": "1912 Edwardian ocean liner on the North Atlantic",
- "img_negative": "sinking people, drowning, bodies, faces in close-up, gore, modern ships, cartoon, text, letters, writing, sky iceberg, floating in sky, people, faces",
+ "img_negative": "sinking people, drowning, bodies, faces in close-up, gore, modern ships, cartoon, text, letters, writing, sky iceberg, floating in sky, people, faces, ship, boat, sailing ship, mast, moon, clouds",
  "cover_prompt": "a giant four-funnelled 1912 ocean liner gliding across a perfectly calm black Atlantic at night under countless stars, all portholes glowing gold, a pale iceberg faintly visible ahead",
  "sources": [
   "Wikipedia: Titanic (and the 1912 US and British inquiries it cites)"
@@ -41,7 +41,7 @@
    "facts": [
     6
    ],
-   "image": "a towering pale iceberg rising out of a calm black sea at night, seen at water level directly ahead of the bow of a large ship, starlight, no moon, no people"
+   "image": "a massive jagged white iceberg rising high out of a flat black ocean at night, seen close up at sea level, faint starlight on the ice, calm water, empty sea"
   },
   {
    "title": "Not Enough Boats",
@@ -78,7 +78,7 @@
    "image": "a rescue steamship with lights on arriving at dawn among scattered ice floes and small lifeboats on a calm pink sea, hopeful light"
   }
  ],
- "seed": 4300,
+ "seed": 4400,
  "en_edition": {
   "title": "The Night the Unsinkable Sank",
   "subtitle": "The true story of the Titanic's last night, from the first warning to the last rescue",
@@ -157,7 +157,6 @@
   ]
  },
  "img_only": [
-  "ch3",
-  "ch4"
+  "ch3"
  ]
 }
