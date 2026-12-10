@@ -39,14 +39,41 @@ def pull(slug):
         shutil.rmtree(d, ignore_errors=True); tmp.rename(d); note(f"pulled {slug}"); return True
     note(f"pull {slug}: no book.json"); return False
 
+def rework_jobs():
+    """factory/rework.json: [{"slug","stages","tag"}] — editor-requested reruns (e.g. re-translate from approved English).
+    They take priority over new books; output lands in out/<slug>/<tag>/."""
+    p = HERE / "rework.json"
+    return json.loads(p.read_text()) if p.exists() else []
+
+def pull_to(slug, dest):
+    tmp = HERE / "out" / f".{slug}.rw.tmp"; shutil.rmtree(tmp, ignore_errors=True); tmp.mkdir(parents=True)
+    sh("kaggle", "kernels", "output", kid(slug), "-p", str(tmp))
+    if (tmp / "book.json").exists():
+        shutil.rmtree(dest, ignore_errors=True); dest.parent.mkdir(parents=True, exist_ok=True); tmp.rename(dest); note(f"pulled rework {dest.relative_to(HERE)}"); return True
+    note(f"pull rework {slug}: no book.json"); return False
+
 def auto():
     while True:
+        st = state(); busy = []
+        for j in rework_jobs():
+            key, dest = f"{j['slug']}@{j['tag']}", HERE / "out" / j["slug"] / j["tag"]
+            if (dest / "book.json").exists(): continue
+            r = st.get(key, {})
+            if r.get("pushed"):
+                v = status(j["slug"])
+                if v == "COMPLETE": pull_to(j["slug"], dest) or r.update(failed=r.get("failed", 0) + 1, pushed=False)
+                elif v in ("ERROR", "CANCEL"): note(f"{key} {v}"); r.update(failed=r.get("failed", 0) + 1, pushed=False)
+                else: busy.append(key)
+                st[key] = r
+            elif r.get("failed", 0) < 2:   # Kaggle itself refuses a push beyond its GPU limit
+                if push(j["slug"], j["stages"]): st[key] = {**r, "pushed": True, "at": dt.datetime.utcnow().isoformat()}; busy.append(key)
+        put(st)
         specs = sorted(p.stem for p in (HERE / "specs").glob("*.json"))   # re-read: specs can be added while it runs
         st = state(); todo = [s for s in specs if not (HERE / "out" / s / "book.json").exists()]
         if not todo:
-            if (HERE / "QUEUE_OPEN").exists(): time.sleep(180); continue   # more specs still being written
+            if (HERE / "QUEUE_OPEN").exists() or busy or any(not (HERE / "out" / j["slug"] / j["tag"] / "book.json").exists() for j in rework_jobs()): time.sleep(180); continue   # more specs still being written
             note("ALL DONE"); return
-        running = []
+        running = list(busy)
         for s in todo:
             if st.get(s, {}).get("pushed"):
                 v = status(s)

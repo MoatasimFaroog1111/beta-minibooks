@@ -1,0 +1,21 @@
+[
+ {
+  "slug": "mary-celeste",
+  "stages": [
+   "fr",
+   "es",
+   "ar"
+  ],
+  "tag": "tr"
+ },
+ {
+  "slug": "db-cooper",
+  "stages": [
+   "fr",
+   "es",
+   "ar",
+   "img"
+  ],
+  "tag": "tr"
+ }
+]
