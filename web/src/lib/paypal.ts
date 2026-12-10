@@ -1,6 +1,6 @@
 // Read at request time (Workers populate env per request) and trim stray spaces/newlines pasted with the values.
 const env = (k: string) => (process.env[k] ?? "").trim().replace(/^["']|["']$/g, "");
-export const paypalMode = () => (env("PAYPAL_ENV").toLowerCase() === "live" ? "live" : "sandbox");
+export const paypalMode = () => (["live", "production", "prod"].includes(env("PAYPAL_ENV").toLowerCase()) ? "live" : "sandbox");
 const base = () => (paypalMode() === "live" ? "https://api-m.paypal.com" : "https://api-m.sandbox.paypal.com");
 export const paypalClientId = () => env("PAYPAL_CLIENT_ID") || env("NEXT_PUBLIC_PAYPAL_CLIENT_ID");
 
