@@ -1,0 +1,57 @@
+{
+ "title": "The Man Who Walked the World",
+ "subtitle": "The true story of Ibn Battuta, the greatest traveller of the medieval world",
+ "hook": "He left Tangier at twenty-one on a pilgrimage that should have taken sixteen months. He came home twenty-four years later, having crossed most of the known world.",
+ "cover": "/books/ibn-battuta/cover.webp",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "As Birds Leave Their Nests",
+   "text": "Ibn Battuta was born in Tangier, Morocco, on 24 February 1304, into a family of Islamic legal scholars, qadis. His name means \"son of a duckling.\"\n\nOn 14 June 1325, at the age of twenty-one, he set out alone from Tangier on the hajj, the pilgrimage to Mecca. The journey usually took about sixteen months.\n\nLeaving was not easy. His parents were still alive, and parting from them, he later wrote, \"weighed sorely\" on him. He described his departure in words that still carry the ache of it: he left, he said, \"as birds forsake their nests.\"\n\nHe did not know it yet, but he would not see Morocco again for twenty-four years.",
+   "image": "/books/ibn-battuta/ch1.webp"
+  },
+  {
+   "n": 2,
+   "title": "The Road to Mecca",
+   "text": "The road east across North Africa was long and dangerous. Robbers were a constant threat, so Ibn Battuta usually travelled with caravans, finding safety in numbers.\n\nHe passed through Cairo and Damascus, and at last he reached Mecca and completed his pilgrimage.\n\nFor most pilgrims, that would have been the end of the journey. For Ibn Battuta, it was only the beginning. Something in him wanted to see more of the world.\n\nHe explored the Red Sea and Yemen, and sailed down the coast of East Africa. There he came to the city of Kilwa, which he admired greatly. The young scholar from Tangier was becoming a traveller.",
+   "image": "/books/ibn-battuta/ch2.webp"
+  },
+  {
+   "n": 3,
+   "title": "The Sultan's Judge",
+   "text": "Ibn Battuta's road led next to India, to the court of Muhammad bin Tughluq, the Sultan of Delhi. The sultan was renowned as the wealthiest man in the Muslim world.\n\nIbn Battuta sought service with him, and the sultan appointed him a qadi, a judge.\n\nIt was a dazzling position, and a dangerous one. For six years Ibn Battuta's fortunes swung back and forth. At times he lived as a trusted favourite of the sultan. At other times he fell under suspicion of treason, and his life hung on the ruler's mood.\n\nThen, in 1341, the sultan gave him a remarkable task: to lead an embassy to the Mongol emperor of China.",
+   "image": "/books/ibn-battuta/ch3.webp"
+  },
+  {
+   "n": 4,
+   "title": "Robbed, Shipwrecked, Pursued",
+   "text": "The embassy never had an easy road. On the way to the coast, bandits attacked. Ibn Battuta was separated from his companions. He was robbed, kidnapped, and nearly lost his life.\n\nYet within ten days he had rejoined the group, and they sailed on to Calicut.\n\nHis adventures were far from over. In the Maldives he served as chief judge, until political intrigues pushed him to resign. Then, leaving Sri Lanka, his ship almost sank. He was rescued by another vessel, which was in turn attacked by pirates.\n\nThrough all of it, he kept going. The road, it seemed, was the only home he had left.",
+   "image": "/books/ibn-battuta/ch4.webp"
+  },
+  {
+   "n": 5,
+   "title": "The City With No Olives",
+   "text": "In 1345, Ibn Battuta reached Quanzhou in China. Muslim traders called the city \"Zaitun,\" which means olive. He noted, with some amusement, that he could not find a single olive tree there.\n\nChina amazed him. He praised its silk and its porcelain. He wondered at something he had never seen before: paper money, used in place of gold and silver.\n\nHe travelled to Hangzhou, a city beside a lake among green hills, and he called it one of the largest cities he had ever seen.\n\nHe had reached the far end of the known world. Now, at last, he began the long journey back.",
+   "image": "/books/ibn-battuta/ch5.webp"
+  },
+  {
+   "n": 6,
+   "title": "The Long Way Home",
+   "text": "In 1348, Ibn Battuta was back in Damascus. There he learned that his father had died fifteen years earlier, while he was far away.\n\nA terrible sickness was spreading across the region: the Black Death. Ibn Battuta reported that in Damascus the number of dead reached 2,400 in a single day.\n\nIn 1349 he travelled home to Tangier by way of Fez. He had left as a young man of twenty-one. Now, nearly a quarter of a century later, he came back, only to discover that his mother had died a few months before he arrived.\n\nThe parents whose farewell had weighed so heavily on him were both gone. And Ibn Battuta, the man who could not stop travelling, did not stay still for long.",
+   "image": "/books/ibn-battuta/ch6.webp"
+  },
+  {
+   "n": 7,
+   "title": "Houses of Salt",
+   "text": "He visited al-Andalus and Granada. Then, in February 1352, he set out across the Sahara with a camel caravan. At Taghaza, every building was made of slabs of salt. The crossing to Oualata took two months.\n\nHe reached the capital of the Mali Empire and its king, Mansa Suleyman, and travelled on toward Timbuktu and Gao. Then a message arrived from the Sultan of Morocco, ordering him home. He arrived early in 1354.\n\nAt the sultan's suggestion, he dictated his story to the scholar Ibn Juzayy, from memory, for he seems to have kept no notes. The book became known as the Rihla. In about thirty years, he had travelled around 117,000 kilometres, more than any other explorer before the modern age.\n\nIbn Battuta died in 1368 or 1369. Europe did not learn of his book until the early nineteenth century. Today it remains a precious window onto the world of the fourteenth century.",
+   "image": "/books/ibn-battuta/ch7.webp"
+  }
+ ],
+ "provenance": {
+  "author_model": "Qwen/Qwen3-32B (Apache-2.0)",
+  "translation_model": null,
+  "images": "SDXL base 1.0 (OpenRAIL++)",
+  "factsheet": "factory/specs/ibn-battuta.json",
+  "editor": "editorial review, see editorial/ibn-battuta-en.json"
+ }
+}

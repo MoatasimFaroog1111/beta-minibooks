@@ -1,0 +1,138 @@
+{
+ "slug": "ibn-battuta",
+ "langs": [
+  "fr",
+  "es",
+  "ar"
+ ],
+ "reviewer": "Claude (editorial review)",
+ "images": "ch4 redrawn as a lateen-sail dhow and approved",
+ "edits": [
+  {
+   "lang": "fr",
+   "chapter": 2,
+   "before": "La Route de la Mecque",
+   "after": "La Route de La Mecque"
+  },
+  {
+   "lang": "fr",
+   "chapter": 2,
+   "before": "Il explore la mer Rouge et le Yémen, puis descend par voie maritime le long de la côte de l'Afrique de l'Est. Là, il découvre la ville de Kilwa, qu'il admire profondément.",
+   "after": "Il explora la mer Rouge et le Yémen, puis longea par la mer la côte de l'Afrique de l'Est. Là, il découvrit la ville de Kilwa, qu'il admira profondément."
+  },
+  {
+   "lang": "fr",
+   "chapter": 3,
+   "before": "jusqu'au sérail de",
+   "after": "jusqu'à la cour de"
+  },
+  {
+   "lang": "fr",
+   "chapter": 3,
+   "before": "les destins d'Ibn Battûta oscillèrent",
+   "after": "le sort d'Ibn Battûta oscilla"
+  },
+  {
+   "lang": "fr",
+   "chapter": 4,
+   "before": "Roués, Naufragés, Traqués",
+   "after": "Dépouillé, naufragé, traqué"
+  },
+  {
+   "lang": "fr",
+   "chapter": 5,
+   "before": "d'arbre à olives",
+   "after": "un seul olivier"
+  },
+  {
+   "lang": "fr",
+   "chapter": 5,
+   "before": "l'argent de papier",
+   "after": "la monnaie de papier"
+  },
+  {
+   "lang": "fr",
+   "chapter": 7,
+   "before": "Il visita l'al-Andalus",
+   "after": "Il visita al-Andalus"
+  },
+  {
+   "lang": "fr",
+   "chapter": 7,
+   "before": "l'invitant à rentrer",
+   "after": "lui ordonnant de rentrer"
+  },
+  {
+   "lang": "fr",
+   "chapter": 5,
+   "before": "qu'il n'y trouvait pas un seul olivier",
+   "after": "qu'il n'y trouva pas un seul olivier"
+  },
+  {
+   "lang": "es",
+   "chapter": 0,
+   "before": "Salio de Tánger",
+   "after": "Salió de Tánger"
+  },
+  {
+   "lang": "es",
+   "chapter": 1,
+   "before": "jurisconsultas",
+   "after": "jurisconsultos"
+  },
+  {
+   "lang": "es",
+   "chapter": 2,
+   "before": "El Camino a Meca",
+   "after": "El camino a La Meca"
+  },
+  {
+   "lang": "es",
+   "chapter": 4,
+   "before": "dentro de diez días había reencontrado al grupo, y siguieron navegando hacia Calicut",
+   "after": "en diez días se había reunido de nuevo con el grupo, y navegaron hasta Calicut"
+  },
+  {
+   "lang": "es",
+   "chapter": 4,
+   "before": "la carretera era",
+   "after": "el camino era"
+  },
+  {
+   "lang": "es",
+   "chapter": 5,
+   "before": "ni un solo árbol de olivo allí",
+   "after": "ni un solo olivo allí"
+  },
+  {
+   "lang": "es",
+   "chapter": 5,
+   "before": "Loagradó",
+   "after": "Elogió"
+  },
+  {
+   "lang": "es",
+   "chapter": 6,
+   "before": "Ibn Battuta regresaba a Damasco",
+   "after": "Ibn Battuta estaba de vuelta en Damasco"
+  },
+  {
+   "lang": "es",
+   "chapter": 6,
+   "before": "cuyo despedirse",
+   "after": "cuya despedida"
+  },
+  {
+   "lang": "es",
+   "chapter": 7,
+   "before": "117,000",
+   "after": "117 000"
+  },
+  {
+   "lang": "ar",
+   "chapter": "all",
+   "before": "ALLaM translation",
+   "after": "editorial Arabic edition written from approved English; Rihla given its Arabic title"
+  }
+ ]
+}
