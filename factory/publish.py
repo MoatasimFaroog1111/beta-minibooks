@@ -13,11 +13,12 @@ gen = {**base.get("generator", {}), **{k: v for k, v in tr.get("generator", {}).
 (pub / "provenance.json").write_text(json.dumps(gen.get("images", {}), indent=1))
 cdir = R / "web" / "content" / "books" / slug; cdir.mkdir(parents=True, exist_ok=True)
 for lang in ("en", "fr", "es", "ar"):
-    e = base["editions"]["en"] if lang == "en" else tr["editions"][lang]
+    edited_ar = lang == "ar" and "ar_edition" in spec   # Arabic written by the editor from the approved English
+    e = base["editions"]["en"] if lang == "en" else spec["ar_edition"] if edited_ar else tr["editions"][lang]
     chs = [{"n": i, "title": c["title"], "text": c["text"].strip(), "image": f"/books/{slug}/ch{i}.webp"} for i, c in enumerate(e["chapters"], 1)]
     doc = {"title": e["title"], "subtitle": e.get("subtitle", ""), "hook": e.get("hook", ""), "cover": f"/books/{slug}/cover.webp", "chapters": chs,
            "provenance": {"author_model": "Qwen/Qwen3-32B (Apache-2.0)", "translation_model": None if lang == "en" else
-                          ("humain-ai/ALLaM-7B-Instruct-preview (Apache-2.0)" if lang == "ar" else "Qwen/Qwen3-32B (Apache-2.0)"),
+                          ("editor-written from the approved English" if edited_ar else "humain-ai/ALLaM-7B-Instruct-preview (Apache-2.0)" if lang == "ar" else "Qwen/Qwen3-32B (Apache-2.0)"),
                           "images": "SDXL base 1.0 (OpenRAIL++)", "factsheet": f"factory/specs/{slug}.json",
                           "editor": f"editorial review, see editorial/{slug}-{'en' if lang == 'en' else 'tr'}.json"}}
     (cdir / f"{lang}.json").write_text(json.dumps(doc, ensure_ascii=False, indent=1))
