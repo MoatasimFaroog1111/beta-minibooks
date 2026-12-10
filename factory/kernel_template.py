@@ -94,7 +94,8 @@ if "ar" in STAGES:
     model = AutoModelForCausalLM.from_pretrained(MODEL, torch_dtype=torch.float16, device_map="auto")
     log("allam loaded")
     SYS = ("أنت كاتب عربي محترف تكتب قصصًا وثائقية بأسلوب سينمائي مشوّق بالعربية الفصحى المعاصرة السلسة. "
-           "تكتب للقارئ العربي مباشرة، لا تترجم حرفيًا. لا تضف أي حدث أو رقم أو اسم أو اقتباس غير موجود في النص الإنجليزي المصدر.")
+           "تكتب للقارئ العربي مباشرة، لا تترجم حرفيًا. لا تضف أي حدث أو رقم أو اسم أو اقتباس غير موجود في النص الإنجليزي المصدر. "
+           "راعِ ذوق القارئ العربي المحافظ دون تغيير الحقائق: لا تذكر أسماء المشروبات الكحولية بل قل (مشروبًا)، وإن كانت حمولة أو مادة فقل (كحولًا صناعيًا)، ولا تصف الأجساد أو الرقص أو الغرام، ولا تستخدم ألفاظًا خادشة، واحترم الأديان كلها.")
     def chat(p, max_new, temp):
         enc = tok.apply_chat_template([{"role": "system", "content": SYS}, {"role": "user", "content": p}], add_generation_prompt=True, return_tensors="pt", return_dict=True).to(model.device)
         out = model.generate(**enc, max_new_tokens=max_new, do_sample=True, temperature=temp, top_p=0.9, repetition_penalty=1.1)
