@@ -26,5 +26,14 @@
    "ar"
   ],
   "tag": "tr"
+ },
+ {
+  "slug": "garbo",
+  "stages": [
+   "fr",
+   "es",
+   "ar"
+  ],
+  "tag": "tr"
  }
 ]
