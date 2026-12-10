@@ -28,7 +28,8 @@ if {"en", "fr", "es"} & set(STAGES):
         return tok.decode(out[0][enc["input_ids"].shape[1]:], skip_special_tokens=True).strip()
     AUTHOR = ("You are an award-winning narrative non-fiction author (think David Grann, Erik Larson). You write concrete, sensory SCENES, never vague summary. "
               "Banned: clichés ('stuff of legend', 'master of', 'a ghost in a suit'), rhetorical questions at paragraph ends, repeating an idea. "
-              "You never state anything not in the fact sheet: atmosphere is allowed; invented events, numbers, names, dialogue or quotes are not.")
+              "You never state anything not in the fact sheet: atmosphere is allowed; invented events, numbers, names, dialogue or quotes are not. "
+              "The book is family-friendly for readers of all cultures and faiths: no sexual or suggestive content, no descriptions of bodies, dances or romance beyond a plain mention, no profanity, and never mock any religion.")
     if "en" in STAGES:
         chapters = []
         for i, ch in enumerate(SPEC["plan"], 1):

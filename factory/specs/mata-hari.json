@@ -6,18 +6,76 @@
  "era": "1900s-1910s Belle Époque and World War I",
  "img_negative": "nudity, cleavage, modern clothing, cars after 1920, gore, blood, people's faces in close-up",
  "cover_prompt": "an elegant woman in a long dark 1917 coat and wide hat seen from behind, walking alone through misty Paris at dawn, Belle Époque street lamps, the Seine",
- "sources": ["Wikipedia: Mata Hari (citing Wheelwright, Wark, Henry Wales's eyewitness report, the 2017 French Army declassification)"],
- "names": {"fr": "Margaretha Zelle, Mata Hari, Leeuwarden, Rudolf MacLeod, Java, le musée Guimet, Vadim Maslov, le Deuxième Bureau, Pierre Bouchardon, Vincennes, Henry Wales",
-           "es": "Margaretha Zelle, Mata Hari, Leeuwarden, Rudolf MacLeod, Java, el Museo Guimet, Vadim Maslov, el Deuxième Bureau, Pierre Bouchardon, Vincennes, Henry Wales",
-           "ar": "مارغريتا زيله، ماتا هاري، ليوفاردن، رودولف ماكلويد، جاوة، متحف غيميه، فاديم ماسلوف، المكتب الثاني الفرنسي، بيير بوشاردون، فانسين، هنري ويلز"},
- "facts": "VERIFIED FACT SHEET — Mata Hari (use ONLY these facts; do not add others)\nSource: Wikipedia 'Mata Hari' and the historians it cites (Julie Wheelwright, Wesley Wark), Henry Wales's eyewitness report, the 2017 declassification.\n1. Born Margaretha Geertruida Zelle on 7 August 1876 in Leeuwarden, in the north of the Netherlands. Her father, a hat-shop owner, gave her a comfortable childhood, then went bankrupt in 1889; her parents divorced and her mother died in 1891.\n2. At 18 she answered a newspaper advertisement placed by Rudolf MacLeod, a Dutch colonial army captain looking for a wife. They married in 1895 and moved to Java in the Dutch East Indies. The marriage was unhappy: he drank and was violent. There she took the name Mata Hari — the local word for 'sun', literally 'eye of the day'.\n3. In 1903 she moved to Paris alone, first riding horses in a circus and posing for artists to earn a living.\n4. On 13 March 1905 she debuted as an exotic dancer at the Musée Guimet and became an overnight success. Like many performers of the era she invented her origins, presenting herself as a Javanese princess raised in sacred temple dance. Her stage act was famously daring.\n5. During World War I the Netherlands was neutral, so as a Dutch citizen she could cross borders, travelling between France and the Netherlands via Spain and Britain. Her movements attracted the attention of intelligence services.\n6. She fell deeply in love with Vadim Maslov, a 23-year-old Russian captain fighting for France, whom she called the love of her life. When he was wounded in 1916 and lost the sight of one eye, she asked to visit him near the front. Agents of France's Deuxième Bureau said she could — if she agreed to spy for France.\n7. She admitted to having accepted 20,000 francs from a German diplomat, saying it was reimbursement for belongings taken from her in Germany.\n8. On 13 February 1917 she was arrested in her room at the Hotel Elysée Palace on the Champs-Élysées. At her trial on 24 July she was accused of spying for Germany and of causing the deaths of at least 50,000 soldiers. Neither French nor British intelligence could produce definite evidence. Her interrogator and prosecutor was Captain Pierre Bouchardon, who showed that her 'Javanese princess' persona was invented.\n9. A line attributed to her at the time: 'A harlot? Yes, but a traitoress, never!' She wrote to the Dutch ambassador: 'Because I really did not spy, it is terrible that I cannot defend myself.'\n10. France in 1917 was shaken by failed offensives and army mutinies. Historians argue she was a convenient scapegoat: Wesley Wark: 'They needed a scapegoat'; Julie Wheelwright: 'She really did not pass on anything that you couldn't find in the local newspapers in Spain.'\n11. She was executed by a firing squad of 12 French soldiers in the moat of the Château de Vincennes just before dawn on 15 October 1917, aged 41. According to the eyewitness reporter Henry Wales, she was not bound and refused a blindfold; she blew a kiss to the firing squad.\n12. In 2017, one hundred years later, the French Army declassified 1,275 pages of her sealed trial files. Later biographers argue her conviction rested on falsified files; some say she was innocent. Her name became a byword for the femme fatale.\n",
+ "sources": [
+  "Wikipedia: Mata Hari (citing Wheelwright, Wark, Henry Wales's eyewitness report, the 2017 French Army declassification)"
+ ],
+ "names": {
+  "fr": "Margaretha Zelle, Mata Hari, Leeuwarden, Rudolf MacLeod, Java, le musée Guimet, Vadim Maslov, le Deuxième Bureau, Pierre Bouchardon, Vincennes, Henry Wales",
+  "es": "Margaretha Zelle, Mata Hari, Leeuwarden, Rudolf MacLeod, Java, el Museo Guimet, Vadim Maslov, el Deuxième Bureau, Pierre Bouchardon, Vincennes, Henry Wales",
+  "ar": "مارغريتا زيله، ماتا هاري، ليوفاردن، رودولف ماكلويد، جاوة، متحف غيميه، فاديم ماسلوف، المكتب الثاني الفرنسي، بيير بوشاردون، فانسين، هنري ويلز"
+ },
+ "facts": "VERIFIED FACT SHEET — Mata Hari (use ONLY these facts; do not add others)\nSource: Wikipedia 'Mata Hari' and the historians it cites (Julie Wheelwright, Wesley Wark), Henry Wales's eyewitness report, the 2017 declassification.\n1. Born Margaretha Geertruida Zelle on 7 August 1876 in Leeuwarden, in the north of the Netherlands. Her father, a hat-shop owner, gave her a comfortable childhood, then went bankrupt in 1889; her parents divorced and her mother died in 1891.\n2. At 18 she answered a newspaper advertisement placed by Rudolf MacLeod, a Dutch colonial army captain looking for a wife. They married in 1895 and moved to Java in the Dutch East Indies. The marriage was unhappy: he drank and was violent. There she took the name Mata Hari — the local word for 'sun', literally 'eye of the day'.\n3. In 1903 she moved to Paris alone, first riding horses in a circus and posing for artists to earn a living.\n4. On 13 March 1905 she debuted as an exotic dancer at the Musée Guimet and became an overnight success. Like many performers of the era she invented her origins, presenting herself as a Javanese princess raised in sacred temple dance.\n5. During World War I the Netherlands was neutral, so as a Dutch citizen she could cross borders, travelling between France and the Netherlands via Spain and Britain. Her movements attracted the attention of intelligence services.\n6. She fell deeply in love with Vadim Maslov, a 23-year-old Russian captain fighting for France, whom she called the love of her life. When he was wounded in 1916 and lost the sight of one eye, she asked to visit him near the front. Agents of France's Deuxième Bureau said she could — if she agreed to spy for France.\n7. She admitted to having accepted 20,000 francs from a German diplomat, saying it was reimbursement for belongings taken from her in Germany.\n8. On 13 February 1917 she was arrested in her room at the Hotel Elysée Palace on the Champs-Élysées. At her trial on 24 July she was accused of spying for Germany and of causing the deaths of at least 50,000 soldiers. Neither French nor British intelligence could produce definite evidence. Her interrogator and prosecutor was Captain Pierre Bouchardon, who showed that her 'Javanese princess' persona was invented.\n9. She always denied being a traitor. She wrote to the Dutch ambassador: 'Because I really did not spy, it is terrible that I cannot defend myself.'\n10. France in 1917 was shaken by failed offensives and army mutinies. Historians argue she was a convenient scapegoat: Wesley Wark: 'They needed a scapegoat'; Julie Wheelwright: 'She really did not pass on anything that you couldn't find in the local newspapers in Spain.'\n11. She was executed by a firing squad of 12 French soldiers in the moat of the Château de Vincennes just before dawn on 15 October 1917, aged 41. According to the eyewitness reporter Henry Wales, she was not bound and refused a blindfold; she blew a kiss to the firing squad.\n12. In 2017, one hundred years later, the French Army declassified 1,275 pages of her sealed trial files. Later biographers argue her conviction rested on falsified files; some say she was innocent. Her name became a byword for the femme fatale.\n",
  "plan": [
-  {"title": "The Hatmaker's Daughter", "beats": "Leeuwarden: a comfortable childhood that collapses; the marriage advertisement; Java, an unhappy marriage, and the new name, Mata Hari, eye of the day (facts 1-2).", "facts": [1,2], "image": "a tropical colonial veranda in 1890s Java at dusk, rattan chair, oil lamp, palm leaves, an empty teacup, melancholy mood"},
-  {"title": "The Princess Who Wasn't", "beats": "Paris 1903: the circus, posing for artists; the 1905 debut at the Musée Guimet; the invented Javanese princess; fame (facts 3-4).", "facts": [3,4], "image": "an ornate Belle Époque Paris museum hall at night lit for a performance, candles, silk drapes, Asian statues, an empty stage with scattered petals, no people"},
-  {"title": "A Neutral Passport", "beats": "War: the neutral Dutch traveller crossing borders through Spain and Britain, watched by spies (fact 5).", "facts": [5], "image": "a 1915 steamship deck at night crossing the English Channel, steamer trunks with travel labels, fog, a woman's gloved hand on the railing"},
-  {"title": "The Price of a Visit", "beats": "Maslov, the love of her life; his wound; the Deuxième Bureau's bargain: spy for France; the German money she admitted taking (facts 6-7).", "facts": [6,7], "image": "a World War I military hospital corridor in France, iron beds, soft window light, a bouquet of flowers on a chair, no faces"},
-  {"title": "Room at the Elysée Palace", "beats": "The arrest on 13 February 1917; the trial; the accusation of 50,000 deaths with no definite evidence; Bouchardon unmasking the invented princess; her protests of innocence (facts 8-9).", "facts": [8,9], "image": "a grand 1917 Paris hotel room with dark wood and velvet, an open steamer trunk, scattered letters and a feathered hat on the bed, morning light"},
-  {"title": "A Convenient Enemy", "beats": "France exhausted and mutinous; why a dancer made the perfect scapegoat, in the historians' words (fact 10).", "facts": [10], "image": "a 1917 Paris military courtroom, empty wooden benches, tall windows, a French tricolour, case files on a table, sombre light"},
-  {"title": "Dawn at Vincennes", "beats": "15 October 1917: the moat of Vincennes before dawn, no blindfold, the blown kiss; then 2017 and the 1,275 declassified pages; land the ending on the question history still argues about (facts 11-12).", "facts": [11,12], "image": "the stone moat of the Château de Vincennes at foggy dawn, bare trees, cold blue light, a single white glove on the wet ground"}
+  {
+   "title": "The Hatmaker's Daughter",
+   "beats": "Leeuwarden: a comfortable childhood that collapses; the marriage advertisement; Java, an unhappy marriage, and the new name, Mata Hari, eye of the day (facts 1-2).",
+   "facts": [
+    1,
+    2
+   ],
+   "image": "a tropical colonial veranda in 1890s Java at dusk, rattan chair, oil lamp, palm leaves, an empty teacup, melancholy mood"
+  },
+  {
+   "title": "The Princess Who Wasn't",
+   "beats": "Paris 1903: the circus, posing for artists; the 1905 debut at the Musée Guimet; the invented Javanese princess; fame (facts 3-4).",
+   "facts": [
+    3,
+    4
+   ],
+   "image": "an ornate Belle Époque Paris museum hall at night lit for a performance, candles, silk drapes, Asian statues, an empty stage with scattered petals, no people"
+  },
+  {
+   "title": "A Neutral Passport",
+   "beats": "War: the neutral Dutch traveller crossing borders through Spain and Britain, watched by spies (fact 5).",
+   "facts": [
+    5
+   ],
+   "image": "a 1915 steamship deck at night crossing the English Channel, steamer trunks with travel labels, fog, a woman's gloved hand on the railing"
+  },
+  {
+   "title": "The Price of a Visit",
+   "beats": "Maslov, the love of her life; his wound; the Deuxième Bureau's bargain: spy for France; the German money she admitted taking (facts 6-7).",
+   "facts": [
+    6,
+    7
+   ],
+   "image": "a World War I military hospital corridor in France, iron beds, soft window light, a bouquet of flowers on a chair, no faces"
+  },
+  {
+   "title": "Room at the Elysée Palace",
+   "beats": "The arrest on 13 February 1917; the trial; the accusation of 50,000 deaths with no definite evidence; Bouchardon unmasking the invented princess; her protests of innocence (facts 8-9).",
+   "facts": [
+    8,
+    9
+   ],
+   "image": "a grand 1917 Paris hotel room with dark wood and velvet, an open steamer trunk, scattered letters and a feathered hat on the bed, morning light"
+  },
+  {
+   "title": "A Convenient Enemy",
+   "beats": "France exhausted and mutinous; why a dancer made the perfect scapegoat, in the historians' words (fact 10).",
+   "facts": [
+    10
+   ],
+   "image": "a 1917 Paris military courtroom, empty wooden benches, tall windows, a French tricolour, case files on a table, sombre light"
+  },
+  {
+   "title": "Dawn at Vincennes",
+   "beats": "15 October 1917: the moat of Vincennes before dawn, no blindfold, the blown kiss; then 2017 and the 1,275 declassified pages; land the ending on the question history still argues about (facts 11-12).",
+   "facts": [
+    11,
+    12
+   ],
+   "image": "the stone moat of the Château de Vincennes at foggy dawn, bare trees, cold blue light, a single white glove on the wet ground"
+  }
  ]
 }
