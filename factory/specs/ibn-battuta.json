@@ -4,7 +4,7 @@
  "subtitle": "The true story of Ibn Battuta, the greatest traveller of the medieval world",
  "hook": "He left Tangier at twenty-one to make a pilgrimage that should have taken sixteen months. He came home twenty-four years later, having crossed most of the known world.",
  "era": "14th-century Islamic world, caravans, sailing ships and medieval cities",
- "img_negative": "nudity, faces in close-up, depiction of the Prophet, religious figures' faces, gore, modern objects",
+ "img_negative": "nudity, faces in close-up, depiction of the Prophet, religious figures' faces, gore, modern objects, galleon, square sails, cannons, european ship",
  "cover_prompt": "a lone traveller with a camel silhouetted on a vast golden desert ridge at sunrise, a distant medieval walled city with minarets on the horizon, long shadows, epic scale",
  "sources": [
   "Wikipedia: Ibn Battuta (and the translations of the Rihla it cites)"
@@ -48,7 +48,7 @@
     5,
     6
    ],
-   "image": "a wooden medieval sailing ship struggling in a storm on the Indian Ocean, torn sails, dark waves, a distant tropical island under lightning"
+   "image": "a 14th-century Indian Ocean dhow with a single triangular lateen sail in a violent storm, dark sea, lightning, no people visible"
   },
   {
    "title": "The City With No Olives",
@@ -78,5 +78,111 @@
    "image": "an ancient desert settlement built of glittering salt slabs under a blazing sun, camels resting, a vast empty Sahara horizon"
   }
  ],
- "seed": 3500
+ "seed": 4200,
+ "en_edition": {
+  "title": "The Man Who Walked the World",
+  "subtitle": "The true story of Ibn Battuta, the greatest traveller of the medieval world",
+  "hook": "He left Tangier at twenty-one on a pilgrimage that should have taken sixteen months. He came home twenty-four years later, having crossed most of the known world.",
+  "chapters": [
+   {
+    "n": 1,
+    "title": "As Birds Leave Their Nests",
+    "text": "Ibn Battuta was born in Tangier, Morocco, on 24 February 1304, into a family of Islamic legal scholars, qadis. His name means \"son of a duckling.\"\n\nOn 14 June 1325, at the age of twenty-one, he set out alone from Tangier on the hajj, the pilgrimage to Mecca. The journey usually took about sixteen months.\n\nLeaving was not easy. His parents were still alive, and parting from them, he later wrote, \"weighed sorely\" on him. He described his departure in words that still carry the ache of it: he left, he said, \"as birds forsake their nests.\"\n\nHe did not know it yet, but he would not see Morocco again for twenty-four years.",
+    "qa_unsupported": [
+     "Tangier pulsed with the rhythm of a thousand lives",
+     "Within its walls, a young man stood at the threshold of his home, the air thick with the expectations of family and faith",
+     "He had been summoned by duty—to perform the hajj",
+     "He carried the Quran, his guide and solace, but also the weight of a son’s farewell",
+     "The road ahead promised peril and discovery alike",
+     "Robbers lurked in the shadows",
+     "sixteen months lay between him and the holy city",
+     "With each step forward, history turned the page"
+    ]
+   },
+   {
+    "n": 2,
+    "title": "The Road to Mecca",
+    "text": "The road east across North Africa was long and dangerous. Robbers were a constant threat, so Ibn Battuta usually travelled with caravans, finding safety in numbers.\n\nHe passed through Cairo and Damascus, and at last he reached Mecca and completed his pilgrimage.\n\nFor most pilgrims, that would have been the end of the journey. For Ibn Battuta, it was only the beginning. Something in him wanted to see more of the world.\n\nHe explored the Red Sea and Yemen, and sailed down the coast of East Africa. There he came to the city of Kilwa, which he admired greatly. The young scholar from Tangier was becoming a traveller.",
+    "qa_unsupported": [
+     "Ibn Battuta rode northward along the great trade routes of North Africa",
+     "Bandits haunted the roads, and more than once he felt the cold edge of a dagger against his throat",
+     "Trust was scarce, and even within a caravan, men watched one another warily",
+     "Yet necessity bound them together—shared fear, shared purpose",
+     "Cairo welcomed him with its towering mosques and the pulse of a city that never slept",
+     "From there he pressed eastward, through the ruins of ancient civilizations and across the windswept plains of Syria",
+     "Damascus, with its fountains and fruit-sellers, impressed him deeply",
+     "It was here that he first saw the snow-capped peaks of Mount Lebanon, distant and serene amid the noise of human passage"
+    ]
+   },
+   {
+    "n": 3,
+    "title": "The Sultan's Judge",
+    "text": "Ibn Battuta's road led next to India, to the court of Muhammad bin Tughluq, the Sultan of Delhi. The sultan was renowned as the wealthiest man in the Muslim world.\n\nIbn Battuta sought service with him, and the sultan appointed him a qadi, a judge.\n\nIt was a dazzling position, and a dangerous one. For six years Ibn Battuta's fortunes swung back and forth. At times he lived as a trusted favourite of the sultan. At other times he fell under suspicion of treason, and his life hung on the ruler's mood.\n\nThen, in 1341, the sultan gave him a remarkable task: to lead an embassy to the Mongol emperor of China.",
+    "qa_unsupported": [
+     "He stepped off the caravan into Delhi, a city of elephants and gilded palaces, where the air shimmered with heat and the scent of jasmine and spice.",
+     "The Sultan Muhammad bin Tughluq awaited him—not merely a ruler but reputedly the wealthiest man in the Muslim world.",
+     "Ibn Battuta bowed low before the throne, his heart pounding.",
+     "At times, he sat in judgment beneath marble arches, his rulings shaping lives with the weight of divine law.",
+     "Other times, suspicion clouded the palace halls. Whispers followed him like shadows—accusations of treachery, perhaps jealousy.",
+     "One morning he found himself summoned abruptly, his fate hanging on the sultan’s mercurial will.",
+     "Yet just as swiftly, he was reinstated, a favorite once more.",
+     "In Delhi, he navigated the tightrope between honor and peril. The city thrived around him, a labyrinth of ambition and intrigue, where fortunes shifted like sand in the wind."
+    ]
+   },
+   {
+    "n": 4,
+    "title": "Robbed, Shipwrecked, Pursued",
+    "text": "The embassy never had an easy road. On the way to the coast, bandits attacked. Ibn Battuta was separated from his companions. He was robbed, kidnapped, and nearly lost his life.\n\nYet within ten days he had rejoined the group, and they sailed on to Calicut.\n\nHis adventures were far from over. In the Maldives he served as chief judge, until political intrigues pushed him to resign. Then, leaving Sri Lanka, his ship almost sank. He was rescued by another vessel, which was in turn attacked by pirates.\n\nThrough all of it, he kept going. The road, it seemed, was the only home he had left.",
+    "qa_unsupported": [
+     "The summons came with a promise: a mission to China, under imperial escort.",
+     "Battuta was separated from his party during the ambush, stripped of supplies, and left for dead.",
+     "For ten desperate days, he trudged alone through hostile terrain, surviving on roots and the kindness of strangers",
+     "He barely survived the sinking, only to board a rescue ship that was itself attacked by pirates."
+    ]
+   },
+   {
+    "n": 5,
+    "title": "The City With No Olives",
+    "text": "In 1345, Ibn Battuta reached Quanzhou in China. Muslim traders called the city \"Zaitun,\" which means olive. He noted, with some amusement, that he could not find a single olive tree there.\n\nChina amazed him. He praised its silk and its porcelain. He wondered at something he had never seen before: paper money, used in place of gold and silver.\n\nHe travelled to Hangzhou, a city beside a lake among green hills, and he called it one of the largest cities he had ever seen.\n\nHe had reached the far end of the known world. Now, at last, he began the long journey back.",
+    "qa_unsupported": [
+     "The ship scraped against stone, its belly spilling seawater.",
+     "Ibn Battuta clung to a splintered beam as dawn revealed a harbor alive with vessels, their masts thick as reeds in a marsh.",
+     "The air carried a scent unfamiliar to his nose—ink and sandalwood, spice and fish.",
+     "Traders lined the docks with bolts of silk, their threads catching the light like spun sunlight.",
+     "Porcelain glowed from wooden crates, delicate enough to shatter with a breath.",
+     "Yet the most curious thing was the money: thin sheets of paper stamped with characters, traded as if they were coins of silver.",
+     "He walked inland to Hangzhou, where a great lake lay nestled in green hills.",
+     "The city sprawled beside it, canals threading through neighborhoods like veins.",
+     "He noted the scale of it, the order of its markets, the quiet dignity of its people.",
+     "It was one of the greatest cities he had ever seen.",
+     "Now he turned his gaze westward, toward lands yet unnamed in his memory."
+    ]
+   },
+   {
+    "n": 6,
+    "title": "The Long Way Home",
+    "text": "In 1348, Ibn Battuta was back in Damascus. There he learned that his father had died fifteen years earlier, while he was far away.\n\nA terrible sickness was spreading across the region: the Black Death. Ibn Battuta reported that in Damascus the number of dead reached 2,400 in a single day.\n\nIn 1349 he travelled home to Tangier by way of Fez. He had left as a young man of twenty-one. Now, nearly a quarter of a century later, he came back, only to discover that his mother had died a few months before he arrived.\n\nThe parents whose farewell had weighed so heavily on him were both gone. And Ibn Battuta, the man who could not stop travelling, did not stay still for long.",
+    "qa_unsupported": [
+     "The dust had barely settled on his boots when he heard it — the first cry of mourning in Damascus.",
+     "Ibn Battuta pressed closer, heart slowing.",
+     "A letter, delivered weeks late, confirmed what the air already carried",
+     "He counted the dead himself one morning — twenty-four hundred souls claimed by death in a single day.",
+     "He lingered, hand resting on the threshold, before turning again to the road."
+    ]
+   },
+   {
+    "n": 7,
+    "title": "Houses of Salt",
+    "text": "He visited al-Andalus and Granada. Then, in February 1352, he set out across the Sahara with a camel caravan. At Taghaza, every building was made of slabs of salt. The crossing to Oualata took two months.\n\nHe reached the capital of the Mali Empire and its king, Mansa Suleyman, and travelled on toward Timbuktu and Gao. Then a message arrived from the Sultan of Morocco, ordering him home. He arrived early in 1354.\n\nAt the sultan's suggestion, he dictated his story to the scholar Ibn Juzayy, from memory, for he seems to have kept no notes. The book became known as the Rihla. In about thirty years, he had travelled around 117,000 kilometres, more than any other explorer before the modern age.\n\nIbn Battuta died in 1368 or 1369. Europe did not learn of his book until the early nineteenth century. Today it remains a precious window onto the world of the fourteenth century.",
+    "qa_unsupported": [
+     "He watched traders barter blocks of salt for mounds of gold dust",
+     "A message awaited him in Timbuktu: return.",
+     "He turned westward once more, across the dunes and the rivers, until he stood again in Tangier."
+    ]
+   }
+  ]
+ },
+ "img_only": [
+  "ch4"
+ ]
 }
