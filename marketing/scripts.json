@@ -1,0 +1,451 @@
+{
+ "_note": "Ad scripts. Every line comes from the approved book text / verified fact sheet. Arabic uses Arabic-Indic digits.",
+ "cta": {
+  "en": "A true story. The first three chapters are free. Link in bio.",
+  "ar": "قصة حقيقية. الفصول الثلاثة الأولى مجانًا. الرابط في الحساب.",
+  "fr": "Une histoire vraie. Les trois premiers chapitres sont gratuits. Lien en bio.",
+  "es": "Una historia real. Los tres primeros capítulos son gratis. Enlace en la bio."
+ },
+ "books": {
+  "victor-lustig": [
+   [
+    "cover",
+    "Paris, 1925.",
+    "باريس، عام ١٩٢٥.",
+    "Paris, 1925.",
+    "París, 1925."
+   ],
+   [
+    "ch1",
+    "A con man reads that the Eiffel Tower costs a fortune to maintain.",
+    "محتال يقرأ أن صيانة برج إيفل تكلّف ثروة.",
+    "Un escroc lit que l'entretien de la tour Eiffel coûte une fortune.",
+    "Un estafador lee que mantener la torre Eiffel cuesta una fortuna."
+   ],
+   [
+    "ch2",
+    "So he decides to sell it. For scrap.",
+    "فيقرر أن يبيعه… خردة.",
+    "Alors il décide de la vendre. À la ferraille.",
+    "Así que decide venderla. Como chatarra."
+   ],
+   [
+    "ch3",
+    "The buyer pays. Then pays a bribe on top.",
+    "يدفع المشتري الثمن، ثم يدفع رشوة فوقه.",
+    "L'acheteur paie. Puis il paie un pot-de-vin en plus.",
+    "El comprador paga. Y además paga un soborno."
+   ],
+   [
+    "ch4",
+    "And he is too ashamed to ever call the police.",
+    "ويخجل أن يبلّغ الشرطة أبدًا.",
+    "Et il a trop honte pour prévenir la police.",
+    "Y le da demasiada vergüenza llamar a la policía."
+   ],
+   [
+    "ch6",
+    "Later, he even fools Al Capone.",
+    "وبعدها يخدع حتى آل كابوني.",
+    "Plus tard, il dupe même Al Capone.",
+    "Más tarde, engaña incluso a Al Capone."
+   ]
+  ],
+  "mary-celeste": [
+   [
+    "cover",
+    "December 1872. A ship drifts across the Atlantic.",
+    "ديسمبر ١٨٧٢. سفينة تنجرف في المحيط الأطلسي.",
+    "Décembre 1872. Un navire dérive sur l'Atlantique.",
+    "Diciembre de 1872. Un barco va a la deriva en el Atlántico."
+   ],
+   [
+    "ch3",
+    "No one on deck. No answer to signals.",
+    "لا أحد على سطحها، ولا رد على الإشارات.",
+    "Personne sur le pont. Aucune réponse aux signaux.",
+    "Nadie en cubierta. Ninguna respuesta a las señales."
+   ],
+   [
+    "ch4",
+    "The sailors who board her find plenty of food and water.",
+    "يصعد إليها بحّارة، فيجدون طعامًا وماءً بوفرة.",
+    "Les marins qui montent à bord trouvent de la nourriture et de l'eau en abondance.",
+    "Los marineros que suben a bordo encuentran comida y agua de sobra."
+   ],
+   [
+    "ch5",
+    "Belongings left behind. The only lifeboat, gone.",
+    "أمتعة متروكة… وقارب النجاة الوحيد مفقود.",
+    "Des affaires abandonnées. Le seul canot, disparu.",
+    "Pertenencias abandonadas. El único bote salvavidas, desaparecido."
+   ],
+   [
+    "ch6",
+    "The captain, his wife, their two-year-old daughter and seven crew.",
+    "القبطان وزوجته وابنتهما ذات العامين وسبعة بحّارة.",
+    "Le capitaine, sa femme, leur fille de deux ans et sept marins.",
+    "El capitán, su esposa, su hija de dos años y siete marineros."
+   ],
+   [
+    "ch7",
+    "None of them was ever seen again.",
+    "لم يُرَ أحد منهم بعد ذلك أبدًا.",
+    "Aucun d'eux ne fut jamais revu.",
+    "Nunca volvió a verse a ninguno de ellos."
+   ]
+  ],
+  "dyatlov": [
+   [
+    "cover",
+    "Winter, 1959. Nine hikers in the Ural Mountains.",
+    "شتاء ١٩٥٩. تسعة متنزهين في جبال الأورال.",
+    "Hiver 1959. Neuf randonneurs dans l'Oural.",
+    "Invierno de 1959. Nueve excursionistas en los Urales."
+   ],
+   [
+    "ch4",
+    "They pitch their tent on a bare mountain slope.",
+    "ينصبون خيمتهم على سفح جبل مكشوف.",
+    "Ils plantent leur tente sur un versant nu.",
+    "Montan su tienda en una ladera desnuda."
+   ],
+   [
+    "ch5",
+    "Weeks later, searchers find it, cut open from the inside.",
+    "بعد أسابيع، يجدها فريق البحث مشقوقة من الداخل.",
+    "Des semaines plus tard, les secours la trouvent, ouverte de l'intérieur.",
+    "Semanas después, los rescatistas la encuentran rajada desde dentro."
+   ],
+   [
+    "ch6",
+    "Their boots are still inside.",
+    "وأحذيتهم ما زالت في داخلها.",
+    "Leurs chaussures sont encore à l'intérieur.",
+    "Sus botas siguen dentro."
+   ],
+   [
+    "ch7",
+    "Footprints in socks lead down into the dark.",
+    "آثار أقدام بالجوارب تنحدر نحو الظلام.",
+    "Des traces de pas en chaussettes descendent vers l'obscurité.",
+    "Huellas en calcetines bajan hacia la oscuridad."
+   ],
+   [
+    "ch2",
+    "What made nine experienced hikers run?",
+    "ما الذي جعل تسعة متنزهين متمرسين يفرّون؟",
+    "Qu'est-ce qui a fait fuir neuf randonneurs expérimentés ?",
+    "¿Qué hizo huir a nueve excursionistas experimentados?"
+   ]
+  ],
+  "db-cooper": [
+   [
+    "cover",
+    "November 1971. A quiet man boards a flight to Seattle.",
+    "نوفمبر ١٩٧١. رجل هادئ يصعد إلى رحلة نحو سياتل.",
+    "Novembre 1971. Un homme calme embarque pour Seattle.",
+    "Noviembre de 1971. Un hombre tranquilo sube a un vuelo a Seattle."
+   ],
+   [
+    "ch2",
+    "He hands the flight attendant a note: I have a bomb.",
+    "يعطي المضيفة ورقة: معي قنبلة.",
+    "Il tend une note à l'hôtesse : j'ai une bombe.",
+    "Le entrega una nota a la azafata: tengo una bomba."
+   ],
+   [
+    "ch3",
+    "He asks for two hundred thousand dollars and four parachutes.",
+    "يطلب مئتي ألف دولار وأربع مظلات.",
+    "Il exige deux cent mille dollars et quatre parachutes.",
+    "Pide doscientos mil dólares y cuatro paracaídas."
+   ],
+   [
+    "ch4",
+    "He gets them. Then the plane takes off again.",
+    "يحصل عليها، ثم تُقلع الطائرة من جديد.",
+    "Il les obtient. Puis l'avion redécolle.",
+    "Los consigue. Luego el avión despega de nuevo."
+   ],
+   [
+    "ch5",
+    "Somewhere over the forests, in the night, he jumps.",
+    "وفي مكان ما فوق الغابات، في الليل، يقفز.",
+    "Quelque part au-dessus des forêts, de nuit, il saute.",
+    "En algún lugar sobre los bosques, de noche, salta."
+   ],
+   [
+    "ch7",
+    "He was never found.",
+    "ولم يُعثر عليه أبدًا.",
+    "On ne l'a jamais retrouvé.",
+    "Nunca lo encontraron."
+   ]
+  ],
+  "garbo": [
+   [
+    "cover",
+    "The British turned him down as a spy.",
+    "رفضه البريطانيون جاسوسًا.",
+    "Les Britanniques refusèrent d'en faire un espion.",
+    "Los británicos lo rechazaron como espía."
+   ],
+   [
+    "ch2",
+    "So he became a German agent instead.",
+    "فصار عميلًا للألمان بدلًا من ذلك.",
+    "Alors il devint agent allemand.",
+    "Así que se hizo agente alemán."
+   ],
+   [
+    "ch3",
+    "And invented reports from a country he had never visited.",
+    "واخترع تقارير من بلد لم يزره قط.",
+    "Et inventa des rapports sur un pays où il n'était jamais allé.",
+    "E inventó informes de un país que nunca había visitado."
+   ],
+   [
+    "ch5",
+    "The Germans ended up paying for twenty-seven agents.",
+    "وانتهى الأمر بالألمان يموّلون سبعة وعشرين عميلًا.",
+    "Les Allemands finirent par payer vingt-sept agents.",
+    "Los alemanes acabaron pagando a veintisiete agentes."
+   ],
+   [
+    "ch6",
+    "Every one of them was imaginary.",
+    "كلهم من خياله.",
+    "Tous imaginaires.",
+    "Todos imaginarios."
+   ],
+   [
+    "ch7",
+    "And Germany awarded him the Iron Cross.",
+    "ومنحته ألمانيا وسام الصليب الحديدي.",
+    "Et l'Allemagne lui décerna la Croix de fer.",
+    "Y Alemania le concedió la Cruz de Hierro."
+   ]
+  ],
+  "houdini": [
+   [
+    "cover",
+    "Police cells. Chains. Straitjackets.",
+    "زنازين الشرطة. سلاسل. قمصان التقييد.",
+    "Cellules de police. Chaînes. Camisoles de force.",
+    "Celdas de policía. Cadenas. Camisas de fuerza."
+   ],
+   [
+    "ch3",
+    "He dared police across Europe to keep him locked up.",
+    "تحدّى الشرطة في أنحاء أوروبا أن تُبقيه محبوسًا.",
+    "Il défia les polices d'Europe de le garder enfermé.",
+    "Desafió a la policía de toda Europa a mantenerlo encerrado."
+   ],
+   [
+    "ch4",
+    "None of them could.",
+    "ولم تستطع أيٌّ منها.",
+    "Aucune n'y parvint.",
+    "Ninguna lo logró."
+   ],
+   [
+    "ch5",
+    "Then he locked himself upside down in a tank of water.",
+    "ثم حبس نفسه مقلوبًا في خزان مملوء بالماء.",
+    "Puis il s'enferma la tête en bas dans une cuve d'eau.",
+    "Luego se encerró boca abajo en un tanque de agua."
+   ],
+   [
+    "ch6",
+    "He spent his life exposing fake mediums.",
+    "وأمضى عمره يفضح الوسطاء الكاذبين.",
+    "Il passa sa vie à démasquer les faux médiums.",
+    "Pasó su vida desenmascarando a falsos médiums."
+   ],
+   [
+    "ch7",
+    "No lock could hold him. A few punches did.",
+    "لم يحبسه قفل، لكن بضع لكمات أوقفته.",
+    "Aucune serrure ne put le retenir. Quelques coups de poing, si.",
+    "Ningún cerrojo pudo retenerlo. Unos puñetazos, sí."
+   ]
+  ],
+  "ibn-battuta": [
+   [
+    "cover",
+    "Tangier, 1325. A young man of twenty-one sets out alone.",
+    "طنجة، ١٣٢٥. شاب في الحادية والعشرين يخرج وحده.",
+    "Tanger, 1325. Un jeune homme de vingt et un ans part seul.",
+    "Tánger, 1325. Un joven de veintiún años parte solo."
+   ],
+   [
+    "ch1",
+    "His goal: the pilgrimage to Mecca.",
+    "وجهته: الحج إلى مكة.",
+    "Son but : le pèlerinage à La Mecque.",
+    "Su meta: la peregrinación a La Meca."
+   ],
+   [
+    "ch3",
+    "He would not see Tangier again for twenty-four years.",
+    "ولن يرى طنجة مرة أخرى قبل أربعة وعشرين عامًا.",
+    "Il ne reverrait pas Tanger avant vingt-quatre ans.",
+    "No volvería a ver Tánger en veinticuatro años."
+   ],
+   [
+    "ch4",
+    "Judge in Delhi. Robbed by bandits. Nearly shipwrecked.",
+    "قاضٍ في دلهي، وسلبه قطّاع الطرق، وكاد يغرق.",
+    "Juge à Delhi. Dépouillé par des bandits. Presque naufragé.",
+    "Juez en Delhi. Asaltado por bandidos. Casi naufragó."
+   ],
+   [
+    "ch5",
+    "From China to the cities of salt in the Sahara.",
+    "من الصين إلى مدن الملح في الصحراء الكبرى.",
+    "De la Chine aux villes de sel du Sahara.",
+    "De China a las ciudades de sal del Sáhara."
+   ],
+   [
+    "ch7",
+    "About one hundred and seventeen thousand kilometres.",
+    "نحو مئة وسبعة عشر ألف كيلومتر.",
+    "Environ cent dix-sept mille kilomètres.",
+    "Unos ciento diecisiete mil kilómetros."
+   ]
+  ],
+  "mata-hari": [
+   [
+    "cover",
+    "Paris adored her as an exotic princess.",
+    "أحبتها باريس أميرةً قادمة من الشرق.",
+    "Paris l'adorait comme une princesse exotique.",
+    "París la adoraba como a una princesa exótica."
+   ],
+   [
+    "ch2",
+    "But the princess was an invention.",
+    "لكن الأميرة كانت قصة مخترعة.",
+    "Mais la princesse était une invention.",
+    "Pero la princesa era un invento."
+   ],
+   [
+    "ch3",
+    "In wartime, she crossed borders few others could.",
+    "وفي زمن الحرب، عبرت حدودًا لم يعبرها غيرها.",
+    "En pleine guerre, elle franchissait des frontières fermées aux autres.",
+    "En plena guerra, cruzaba fronteras que pocos podían cruzar."
+   ],
+   [
+    "ch5",
+    "In 1917, France arrested her as a German spy.",
+    "وفي عام ١٩١٧ اعتقلتها فرنسا جاسوسةً لألمانيا.",
+    "En 1917, la France l'arrêta comme espionne allemande.",
+    "En 1917, Francia la detuvo como espía alemana."
+   ],
+   [
+    "ch6",
+    "The evidence was never proven.",
+    "ولم تثبت الأدلة قط.",
+    "Les preuves n'ont jamais été établies.",
+    "Las pruebas nunca se demostraron."
+   ],
+   [
+    "ch7",
+    "Spy, scapegoat, or both?",
+    "جاسوسة، أم كبش فداء، أم الاثنان معًا؟",
+    "Espionne, bouc émissaire, ou les deux ?",
+    "¿Espía, chivo expiatorio, o ambas cosas?"
+   ]
+  ],
+  "titanic": [
+   [
+    "cover",
+    "They called her unsinkable.",
+    "قالوا إنها لا تغرق.",
+    "On la disait insubmersible.",
+    "La llamaban insumergible."
+   ],
+   [
+    "ch1",
+    "April 1912. The largest ship afloat leaves on her first voyage.",
+    "أبريل ١٩١٢. أكبر سفينة على الماء تنطلق في رحلتها الأولى.",
+    "Avril 1912. Le plus grand navire à flot part pour son premier voyage.",
+    "Abril de 1912. El barco más grande del mundo zarpa en su primer viaje."
+   ],
+   [
+    "ch2",
+    "A nearby ship warns: surrounded by ice.",
+    "سفينة قريبة تحذّر: الجليد يحيط بنا.",
+    "Un navire voisin prévient : entourés de glace.",
+    "Un barco cercano avisa: rodeados de hielo."
+   ],
+   [
+    "ch3",
+    "At 11:40 at night, a lookout sees something ahead.",
+    "في الساعة ١١:٤٠ ليلًا، يرى المراقب شيئًا أمامه.",
+    "À 23 h 40, une vigie aperçoit quelque chose devant.",
+    "A las 11:40 de la noche, un vigía ve algo delante."
+   ],
+   [
+    "ch4",
+    "Twenty lifeboats. Not nearly enough.",
+    "عشرون قارب نجاة… لا تكفي أبدًا.",
+    "Vingt canots de sauvetage. Bien trop peu.",
+    "Veinte botes salvavidas. Muy pocos."
+   ],
+   [
+    "ch5",
+    "And the closest ship never came.",
+    "وأقرب سفينة لم تأتِ أبدًا.",
+    "Et le navire le plus proche ne vint jamais.",
+    "Y el barco más cercano nunca llegó."
+   ]
+  ],
+  "voynich": [
+   [
+    "cover",
+    "Six hundred years old. Two hundred and forty pages.",
+    "عمره ستمئة عام، وفيه مئتان وأربعون صفحة.",
+    "Six cents ans. Deux cent quarante pages.",
+    "Seiscientos años. Doscientas cuarenta páginas."
+   ],
+   [
+    "ch3",
+    "Written in an alphabet no one has ever read.",
+    "مكتوب بأبجدية لم يقرأها أحد قط.",
+    "Écrit dans un alphabet que personne n'a jamais lu.",
+    "Escrito en un alfabeto que nadie ha leído jamás."
+   ],
+   [
+    "ch1",
+    "Plants no one can identify.",
+    "نباتات لا يعرفها أحد.",
+    "Des plantes que personne ne sait identifier.",
+    "Plantas que nadie logra identificar."
+   ],
+   [
+    "ch5",
+    "The greatest codebreakers of two world wars tried.",
+    "حاول معه أعظم محطّمي الشيفرات في حربين عالميتين.",
+    "Les plus grands décrypteurs de deux guerres mondiales s'y sont essayés.",
+    "Lo intentaron los mejores descifradores de dos guerras mundiales."
+   ],
+   [
+    "ch6",
+    "All of them failed.",
+    "وفشلوا جميعًا.",
+    "Tous ont échoué.",
+    "Todos fracasaron."
+   ],
+   [
+    "ch7",
+    "Today, anyone can open it. Can you read it?",
+    "اليوم يستطيع أي أحد أن يفتحه… فهل تقرؤه أنت؟",
+    "Aujourd'hui, tout le monde peut l'ouvrir. Saurez-vous le lire ?",
+    "Hoy cualquiera puede abrirlo. ¿Sabrías leerlo?"
+   ]
+  ]
+ }
+}
