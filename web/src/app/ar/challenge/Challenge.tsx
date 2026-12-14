@@ -15,14 +15,11 @@ export default function Challenge() {
   const [notice, setNotice] = useState("");
   const [manual, setManual] = useState("");
   const began = useRef(0);
-  const referred = useRef(false);
   const result = useRef<HTMLHeadingElement>(null);
   const start = useRef<HTMLHeadingElement>(null);
   const shareInput = useRef<HTMLTextAreaElement>(null);
   useEffect(() => {
     began.current = performance.now();
-    const refs = new URLSearchParams(window.location.search).getAll("r");
-    referred.current = refs.length === 1 && readRef(refs[0]) !== null;
   }, []);
   useEffect(() => { if (choice !== null) result.current?.focus(); }, [choice]);
   useEffect(() => { if (manual) { shareInput.current?.focus(); shareInput.current?.select(); } }, [manual]);
@@ -50,7 +47,7 @@ export default function Challenge() {
     if (window.crypto?.getRandomValues) {
       const bytes = window.crypto.getRandomValues(new Uint8Array(8));
       const opaque = Array.from(bytes, n => n.toString(16).padStart(2, "0")).join("");
-      url.searchParams.set("r", opaque);
+      if (readRef(opaque)) url.searchParams.set("r", opaque);
     }
     const message = shareMessage(includeTime ? seconds : null);
     if (useNative && navigator.share) {
