@@ -7,6 +7,9 @@
   "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
   "assets": { "directory": ".open-next/assets", "binding": "ASSETS" },
   "workers_dev": true,
+  // Custom domain: Wrangler adds the DNS record and certificate for this subdomain on deploy.
+  // workers_dev stays on so links already posted with the workers.dev address keep working.
+  "routes": [{ "pattern": "books.athmar-aisolution.net", "custom_domain": true }],
   "keep_vars": true,
   "observability": { "enabled": true },
   // Per-book view counts (the eye icon). No database_id: Wrangler creates the free D1 database on first deploy.
