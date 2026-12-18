@@ -58,9 +58,9 @@ def overlay(text, path, cta=False):
         y += 80
         for p in parts: y = centered(dr, wrap(dr, p, f2, W - 160), f2, y, GOLD + (255,) if p is parts[-1] else (255, 255, 255, 255)) + 18
         if lang != "ar":
-            u = LAT(30); ut = "beta-minibooks.moatasim1111.workers.dev"
+            u = LAT(30); ut = "books.athmar-aisolution.net"
         else:
-            u = LAT(30); ut = "beta-minibooks.moatasim1111.workers.dev"
+            u = LAT(30); ut = "books.athmar-aisolution.net"
         dr.text(((W - dr.textlength(ut, font=u)) / 2, H - 150), ut, font=u, fill=(230, 225, 215, 210))
     else:
         f = font(76 if not rtl else 84)
