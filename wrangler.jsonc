@@ -11,5 +11,10 @@
   "workers_dev": true,
   "keep_vars": true,
   "observability": { "enabled": true },
+  // Per-book view counts (the eye icon). No database_id: Wrangler creates the free D1 database on first deploy.
+  "d1_databases": [{ "binding": "VIEWS_DB", "database_name": "beta-minibooks-views" }],
+  // Branch preview builds run "npx wrangler preview", which needs this block. Left empty on purpose:
+  // previews get no production secrets (PayPal, unlock) and no views database, so test visits never touch live data.
+  "previews": {},
   "build": { "command": "cd web && npm ci && npx opennextjs-cloudflare build" }
 }

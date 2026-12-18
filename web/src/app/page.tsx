@@ -2,6 +2,7 @@ import Link from "next/link";
 import { listBooks, RTL } from "@/lib/books";
 import { T } from "@/lib/i18n";
 import RestoredNotice from "@/components/RestoredNotice";
+import ViewCount from "@/components/ViewCount";
 
 export default function Home() {
   const books = listBooks();
@@ -21,6 +22,7 @@ export default function Home() {
             className="group relative block aspect-[3/4] overflow-hidden rounded-lg bg-black ring-1 ring-white/10">
             {b.cover && <img src={b.cover} alt="" className="absolute inset-0 h-full w-full object-cover transition duration-700 group-hover:scale-105" />}
             <div className="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent" />
+            <ViewCount slug={b.slug} className="absolute top-3 end-3 rounded-full bg-black/60 px-2 py-0.5 text-xs text-paper/90 ring-1 ring-white/15" />
             <div className="absolute inset-x-0 bottom-0 p-5">
               <span className="rounded-full border border-gold/50 px-2 py-0.5 text-[10px] tracking-widest text-gold uppercase">{b.lang} · {b.minutes} {T[b.lang].min}</span>
               <h2 className="font-display mt-3 text-2xl leading-tight">{b.title}</h2>

@@ -2,6 +2,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { getEdition, LANGS, RTL, type Lang } from "@/lib/books";
 import BOOKS from "@/generated/books";
+import ViewCount from "@/components/ViewCount";
 
 export const metadata: Metadata = {
   title: "Beta MiniBooks · Links",
@@ -34,6 +35,7 @@ export default function Links() {
                 <div className="min-w-0">
                   <h2 className="font-display text-lg leading-tight">{en?.title}</h2>
                   {ar && <p className="mt-1 text-sm text-paper/70" dir="rtl">{ar.title}</p>}
+                  <ViewCount slug={slug} className="mt-2 text-xs text-paper/60" />
                 </div>
               </div>
               <div className="grid grid-cols-4 border-t border-white/10 text-center text-sm">
