@@ -8,5 +8,7 @@
   "assets": { "directory": ".open-next/assets", "binding": "ASSETS" },
   "workers_dev": true,
   "keep_vars": true,
-  "observability": { "enabled": true }
+  "observability": { "enabled": true },
+  // Per-book view counts (the eye icon). No database_id: Wrangler creates the free D1 database on first deploy.
+  "d1_databases": [{ "binding": "VIEWS_DB", "database_name": "beta-minibooks-views" }]
 }
